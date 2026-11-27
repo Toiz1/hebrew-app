@@ -1,0 +1,51 @@
+# Hebrew App 3
+
+A Hebrew speaking-practice app: read an English line, say it in Hebrew, get corrected.
+
+## What's in this folder
+
+```
+index.html            the page (buttons and boxes) + a small loader that loads the data, then app.js
+styles.css            colours and layout
+app.js                all the app's code (what happens when you tap)
+data/
+  verbs.json          the 500 verbs (from the "Hebrew verbs (500)" sheet)
+  topics.json         the 24 topics
+  constitution.txt    the rules Claude follows when it writes a sentence
+  bank/
+    index.json        which topics have ready-made sentences, and in which file
+    restaurant.json   56 ready-made Restaurant sentences
+local/
+  server.js           helper for running the app on your own computer
+  claude-local.js     connects the app to the helper when it runs on your computer
+```
+
+## Run it on your computer
+
+You need, once:
+- **Node.js** (free, nodejs.org): runs the helper.
+- **Claude Code**, logged in with your Claude Pro account (code.claude.com/docs/en/setup).
+  Check it works by typing `claude --version` in a terminal.
+
+Then, every time:
+1. Open this folder in VS Code.
+2. Open the terminal: **Terminal → New Terminal**.
+3. Type `node local/server.js` and press Enter.
+4. Open **http://localhost:5173** in Chrome.
+5. To stop, click in the terminal and press **Ctrl+C**.
+
+### How the AI works on your computer
+- **Restaurant** sentences come from `data/bank/restaurant.json`: instant, no AI.
+- Other topics, and **Check my sentence**, ask Claude through Claude Code on your Pro login.
+  No API key, no extra cost; it counts toward your normal Pro usage. Each request takes a few
+  seconds longer than on claude.ai, because Claude Code starts up for each one.
+- The helper removes any API key from its settings, so it can't accidentally bill an API account.
+- For your own testing only: it runs on your computer alone and isn't for sharing with others.
+
+### What's different from claude.ai
+- **My vocab** saves in this browser only (on claude.ai it saves to your account).
+- **The mic** uses Chrome's own speech recognition.
+
+## The live app
+https://claude.ai/artifact/FQArvhtqxQTpeUBUTrCUxp — the same files, published on claude.ai.
+Changes you make here don't reach it until they're published again.

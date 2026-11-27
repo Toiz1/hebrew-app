@@ -1,0 +1,186 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Hebrew App 3</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="styles.css">
+<div class="wrap">
+  <div class="sub" id="loadMsg">Loading…</div>
+  <div class="topbar" id="topbar" hidden>
+    <button class="backBtn" id="backHome" aria-label="Back to home">&#8249; Home</button>
+    <div class="topTitle" id="topTitle"></div>
+  </div>
+
+
+  <div id="homeSection">
+    <div class="hero">
+      <div class="heroHe">Hebrew App</div>
+      <div class="sub">Speak real Hebrew for real life in Israel. Say it, get corrected, and keep the words you learn.</div>
+    </div>
+    <div class="homeCards">
+      <button class="homeCard primary" id="homePractice">
+        <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z"/></svg></span>
+        <b>Start practicing</b><span class="hcSub">Pick a topic, say the sentence, get instant corrections</span>
+      </button>
+      <div class="homeRow">
+        <button class="homeCard" id="homeVocab">
+          <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z M5 17a3 3 0 0 1 3-3h11"/></svg></span>
+          <b>My vocab</b><span class="hcSub" id="homeVocabCount">0 words saved</span>
+        </button>
+        <button class="homeCard" id="homeShon">
+          <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg></span>
+          <b>Tsav Rishon</b><span class="hcSub">Coming soon</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="shonSection" style="display:none"></div>
+
+  <div id="verbSection" style="display:none">
+  <div class="sub">Pick a topic, read the English sentence, then say or type its Hebrew. Checking only happens when you tap Check my sentence.</div>
+
+  <!-- Verb lists tab hidden for now: verbs stay in the background and learners collect new ones as flashcards. -->
+  <div class="tabs" hidden>
+    <button id="tabPractice" class="active">Practice</button>
+    <button id="tabList">Verb lists</button>
+  </div>
+  <div class="topicPick"><label class="pickLabel" for="topicSel">Topic</label><div class="selWrap"><select id="topicSel" aria-label="Topic"></select></div></div>
+  <div class="levels" id="levels"></div>
+  <!-- "You speak as" picker hidden for now; sentences use masculine first-person forms. -->
+  <div class="label" style="margin-bottom:6px" hidden>You speak as</div>
+  <div class="levels" id="genderSel" hidden></div>
+
+  <div class="card" id="emptyView">
+    <div class="top"><span id="emptyTitle"></span><span id="emptyAvg"></span></div>
+    <div class="emptyMsg">Ready when you are. Tap the button to get an English sentence to say in Hebrew.</div>
+    <div class="row"><button class="primary" id="gen">Generate sentence</button></div>
+    <div id="emptyStatus" style="color:var(--muted);font-size:.84rem;margin-top:12px;line-height:1.4"></div>
+  </div>
+
+  <div class="card" id="practiceView" style="display:none">
+    <div class="top"><span id="count"></span><span id="avg"></span></div>
+
+    <div class="verbHe heb" id="verbHe"></div>
+    <div class="verbEn" id="verbEn"></div>
+    <div class="wordPop" id="verbPop" hidden></div>
+    <div class="who" id="who"></div>
+
+    <div class="ctx" id="ctx"></div>
+    <div class="engWrap">
+      <div class="english" id="english">Creating a sentence…</div>
+      <button class="regen" id="regen" type="button" title="New sentence, same verb" aria-label="New sentence with the same verb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg></button>
+    </div>
+    <div class="wordHint" id="wordHint" hidden>Tap a word to see it in Hebrew</div>
+    <div class="wordPop" id="wordPop" hidden></div>
+    <button id="shapedBtn" class="ghost" hidden>Hint: how Hebrew says it</button>
+    <div class="shaped" id="shaped" hidden></div>
+
+    <div class="label">Your Hebrew</div>
+    <div class="liveSpeech heb" id="liveSpeech" dir="rtl" hidden></div>
+    <textarea id="ans" dir="rtl" lang="he" placeholder="Tap Speak and say it in Hebrew, or type it"></textarea>
+    <button type="button" class="kbtoggle" id="kbToggle"></button>
+    <div class="hkb" id="hkb" style="display:none"></div>
+    <div class="kbhint">On a phone? Tap the microphone on your keyboard and pick Hebrew to speak into the box.</div>
+
+    <div class="row">
+      <button class="mic" id="mic" title="Hold to talk, or hold the space bar">Hold to talk</button>
+      <button class="primary" id="check">Check my sentence</button>
+    </div>
+    <div id="status"></div>
+
+    <div class="row">
+      <button id="next" class="ghost">Next sentence →</button>
+    </div>
+
+    <div class="fixbox" id="fixbox" dir="rtl">
+      <div class="fixtitle">Corrections</div>
+      <div id="fixbody" class="placeholder">Your corrections will appear here after you check your sentence.</div>
+    </div>
+
+    <div class="row">
+      <button id="clear" class="ghost">Clear</button>
+    </div>
+  </div>
+
+  <div class="card" id="listView" style="display:none">
+    <div class="listTitle" id="listTitle"></div>
+    <div id="vlist"></div>
+  </div>
+
+  <div class="tally" id="tally"></div>
+  </div>
+
+  <div id="vocabSection" style="display:none">
+    <div class="tabs" id="vTabs">
+      <button id="vTabList" class="active">Word list</button>
+      <button id="vTabCards">Flashcards</button>
+    </div>
+
+    <div id="cardsView" style="display:none">
+      <div class="srsStats" id="srsStats"></div>
+      <div class="card fcCard" id="fcBox"></div>
+      <div id="srsList"></div>
+    </div>
+
+    <div id="listView2">
+    <div class="sub">Your own word list. Add nouns, verbs, phrases, or anything you learn. It saves automatically.</div>
+    <div class="card">
+      <div class="label">Add a word</div>
+      <div class="vin"><input class="v" id="vHe" dir="rtl" lang="he" placeholder="Hebrew" autocomplete="off"><button class="vmic" id="vHeMic">Speak</button></div>
+      <button type="button" class="kbtoggle" id="vkbToggle"></button>
+      <div class="hkb" id="vhkb" style="display:none"></div>
+      <div class="vfield"><div class="vin"><input class="v" id="vEn" placeholder="English meaning" autocomplete="off"><button class="vmic" id="vEnMic">Speak</button></div></div>
+      <div class="vfield">
+        <select class="v" id="vType">
+          <option value="noun">Noun</option><option value="verb">Verb</option><option value="adjective">Adjective</option>
+          <option value="phrase">Phrase</option><option value="other">Other</option>
+        </select>
+      </div>
+      <div class="vfield"><input class="v" id="vNote" placeholder="Note (optional)" autocomplete="off"></div>
+      <div class="row"><button class="primary" id="vAdd">Add word</button></div>
+      <div id="vStatus" style="color:var(--muted);font-size:.84rem;margin-top:10px;line-height:1.4"></div>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <div class="vfield" style="margin-top:0"><input class="v" id="vSearch" placeholder="Search your words" autocomplete="off"></div>
+      <div class="chips" id="vChips" style="margin:12px 0 0"></div>
+      <div class="vcount" id="vCount"></div>
+      <div id="vList"></div>
+    </div>
+    </div>
+  </div>
+</div>
+<script>
+/* Load the app's data files, then start the app (app.js). */
+(async () => {
+  const get = async (file, asText) => {
+    const r = await fetch(file);
+    if (!r.ok) throw new Error(file + ' (' + r.status + ')');
+    return asText ? r.text() : r.json();
+  };
+  try {
+    const [verbs, topics, constitution, bankIndex] = await Promise.all([
+      get('data/verbs.json'), get('data/topics.json'), get('data/constitution.txt', true), get('data/bank/index.json')
+    ]);
+    /* One file per topic. A missing bank file only means that topic generates live. */
+    const bank = {};
+    await Promise.all(Object.entries(bankIndex).map(([topic, file]) =>
+      get('data/bank/' + file).then(list => { bank[topic] = list; }).catch(() => {})));
+    window.APP_DATA = {verbs, topics, constitution: constitution.trim(), bank};
+    const loadScript = src => new Promise((ok, fail) => {
+      const s = document.createElement('script');
+      s.src = src; s.onload = ok; s.onerror = fail;
+      document.body.appendChild(s);
+    });
+    /* On your own computer (localhost), connect to Claude through the local helper first. */
+    if (!window.claude && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      await loadScript('local/claude-local.js').catch(() => {});
+    }
+    await loadScript('app.js').catch(() => {
+      document.getElementById('loadMsg').textContent = 'The app could not start. Reload the page to try again.';
+    });
+  } catch (e) {
+    document.getElementById('loadMsg').textContent = 'The app could not load its data. Reload the page to try again.';
+  }
+})();
+</script>
+
+</body></html>

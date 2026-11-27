@@ -1,0 +1,1372 @@
+[
+  {
+    "level": 1,
+    "verb": "להזמין",
+    "person": "I",
+    "tense": "future",
+    "kind": "statement",
+    "context": "You tell the waiter your order",
+    "hebrew": "אני אזמין שקשוקה וסלט.",
+    "english": "I'll order the shakshuka and a salad.",
+    "hebrew_shaped": "I will order shakshuka and salad.",
+    "words": [
+      {
+        "en": "order",
+        "he": "לְהַזְמִין",
+        "type": "verb"
+      },
+      {
+        "en": "shakshuka",
+        "he": "שַׁקְשׁוּקָה",
+        "type": "noun"
+      },
+      {
+        "en": "salad",
+        "he": "סָלָט",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "לשתות",
+    "person": "you (masc.)",
+    "tense": "future",
+    "kind": "question",
+    "context": "The waiter asks a customer",
+    "hebrew": "מה תשתה?",
+    "english": "What would you like to drink?",
+    "hebrew_shaped": "What will you drink?",
+    "words": [
+      {
+        "en": "drink",
+        "he": "לִשְׁתּוֹת",
+        "type": "verb"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "לשלם",
+    "person": "we",
+    "tense": "present",
+    "kind": "question",
+    "context": "You ask the waiter about paying",
+    "hebrew": "אנחנו משלמים כאן או בקופה?",
+    "english": "Do we pay here or at the register?",
+    "hebrew_shaped": "We pay here or at the register?",
+    "words": [
+      {
+        "en": "pay",
+        "he": "לְשַׁלֵּם",
+        "type": "verb"
+      },
+      {
+        "en": "register",
+        "he": "קֻפָּה",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "לחכות",
+    "person": "I",
+    "tense": "past",
+    "kind": "statement",
+    "context": "You complain to the waiter",
+    "hebrew": "חיכיתי עשרים דקות לאוכל.",
+    "english": "I waited twenty minutes for the food.",
+    "hebrew_shaped": "I waited twenty minutes for the food.",
+    "words": [
+      {
+        "en": "waited",
+        "he": "לְחַכּוֹת",
+        "type": "verb"
+      },
+      {
+        "en": "food",
+        "he": "אֹכֶל",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "להמליץ",
+    "person": "you (masc.)",
+    "tense": "present",
+    "kind": "question",
+    "context": "You ask the waiter for advice",
+    "hebrew": "מה אתה ממליץ מהתפריט?",
+    "english": "What do you recommend from the menu?",
+    "hebrew_shaped": "What you recommend from the menu?",
+    "words": [
+      {
+        "en": "recommend",
+        "he": "לְהַמְלִיץ",
+        "type": "verb"
+      },
+      {
+        "en": "menu",
+        "he": "תַּפְרִיט",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "לשבת",
+    "person": "we",
+    "tense": "future",
+    "kind": "question",
+    "context": "You ask your friend at the entrance",
+    "hebrew": "נשב בחוץ או בפנים?",
+    "english": "Shall we sit outside or inside?",
+    "hebrew_shaped": "We will sit outside or inside?",
+    "words": [
+      {
+        "en": "sit",
+        "he": "לָשֶׁבֶת",
+        "type": "verb"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "לטעום",
+    "person": "I",
+    "tense": "past",
+    "kind": "statement",
+    "context": "You tell the waiter about the soup",
+    "hebrew": "טעמתי את המרק, והוא מלוח מדי.",
+    "english": "I tasted the soup, and it's too salty.",
+    "hebrew_shaped": "I tasted the soup, and it salty too much.",
+    "words": [
+      {
+        "en": "tasted",
+        "he": "לִטְעוֹם",
+        "type": "verb"
+      },
+      {
+        "en": "soup",
+        "he": "מָרָק",
+        "type": "noun"
+      },
+      {
+        "en": "salty",
+        "he": "מָלוּחַ",
+        "type": "adjective"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "לבחור",
+    "person": "you (fem.)",
+    "tense": "past",
+    "kind": "question",
+    "context": "You ask your friend at the table",
+    "hebrew": "כבר בחרת מה לאכול?",
+    "english": "Did you already choose what to eat?",
+    "hebrew_shaped": "Already you chose what to eat?",
+    "words": [
+      {
+        "en": "choose",
+        "he": "לִבְחוֹר",
+        "type": "verb"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "להביא",
+    "person": "you (masc.)",
+    "tense": "future",
+    "kind": "question",
+    "context": "You ask the waiter for something",
+    "hebrew": "תביא לנו עוד לחם, בבקשה?",
+    "english": "Will you bring us more bread, please?",
+    "hebrew_shaped": "You will bring to us more bread, please?",
+    "words": [
+      {
+        "en": "bring",
+        "he": "לְהָבִיא",
+        "type": "verb"
+      },
+      {
+        "en": "bread",
+        "he": "לֶחֶם",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "להגיש",
+    "person": "they",
+    "tense": "present",
+    "kind": "question",
+    "context": "You ask your friend about the café",
+    "hebrew": "מגישים פה ארוחת בוקר כל היום?",
+    "english": "Do they serve breakfast here all day?",
+    "hebrew_shaped": "(They) serve here breakfast all the day?",
+    "words": [
+      {
+        "en": "serve",
+        "he": "לְהַגִּישׁ",
+        "type": "verb"
+      },
+      {
+        "en": "breakfast",
+        "he": "אֲרוּחַת בֹּקֶר",
+        "type": "phrase"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "להעדיף",
+    "person": "I",
+    "tense": "present",
+    "kind": "statement",
+    "context": "You tell the host where to sit",
+    "hebrew": "אני מעדיף את השולחן ליד החלון.",
+    "english": "I prefer the table by the window.",
+    "hebrew_shaped": "I prefer the table near the window.",
+    "words": [
+      {
+        "en": "prefer",
+        "he": "לְהַעֲדִיף",
+        "type": "verb"
+      },
+      {
+        "en": "window",
+        "he": "חַלּוֹן",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "לאכול",
+    "person": "we",
+    "tense": "past",
+    "kind": "statement",
+    "context": "You tell the waiter you've been here",
+    "hebrew": "אכלנו פה בשבוע שעבר, והיה מעולה.",
+    "english": "We ate here last week, and it was great.",
+    "hebrew_shaped": "We ate here in the week that passed, and it was excellent.",
+    "words": [
+      {
+        "en": "ate",
+        "he": "לֶאֱכוֹל",
+        "type": "verb"
+      },
+      {
+        "en": "last week",
+        "he": "בַּשָּׁבוּעַ שֶׁעָבַר",
+        "type": "phrase"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "לרצות",
+    "person": "I",
+    "tense": "present",
+    "kind": "statement",
+    "context": "You order a drink at the counter",
+    "hebrew": "אני רוצה קפה עם חלב שיבולת שועל.",
+    "english": "I want a coffee with oat milk.",
+    "hebrew_shaped": "I want coffee with milk of oats.",
+    "words": [
+      {
+        "en": "want",
+        "he": "לִרְצוֹת",
+        "type": "verb"
+      },
+      {
+        "en": "oat milk",
+        "he": "חֲלַב שִׁבֹּלֶת שׁוּעָל",
+        "type": "phrase"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "לקחת",
+    "person": "I",
+    "tense": "future",
+    "kind": "statement",
+    "context": "You tell the waiter at the end",
+    "hebrew": "אני אקח את השאר הביתה, בבקשה.",
+    "english": "I'll take the rest home, please.",
+    "hebrew_shaped": "I will take the rest home, please.",
+    "words": [
+      {
+        "en": "take",
+        "he": "לָקַחַת",
+        "type": "verb"
+      },
+      {
+        "en": "rest",
+        "he": "שְׁאָר",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "להיות",
+    "person": "he",
+    "tense": "past",
+    "kind": "statement",
+    "context": "You thank the waiter as you leave",
+    "hebrew": "האוכל היה ממש מצוין, תודה.",
+    "english": "The food was really excellent, thank you.",
+    "hebrew_shaped": "The food was really excellent, thanks.",
+    "words": [
+      {
+        "en": "was",
+        "he": "לִהְיוֹת",
+        "type": "verb"
+      },
+      {
+        "en": "excellent",
+        "he": "מְצֻיָּן",
+        "type": "adjective"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "לחלק",
+    "person": "we",
+    "tense": "future",
+    "kind": "question",
+    "context": "You ask your friend about dessert",
+    "hebrew": "נחלק את הקינוח בינינו?",
+    "english": "Shall we split the dessert between us?",
+    "hebrew_shaped": "We will divide the dessert between us?",
+    "words": [
+      {
+        "en": "split",
+        "he": "לְחַלֵּק",
+        "type": "verb"
+      },
+      {
+        "en": "dessert",
+        "he": "קִנּוּחַ",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "לבקש",
+    "person": "I",
+    "tense": "past",
+    "kind": "statement",
+    "context": "You remind the waiter politely",
+    "hebrew": "ביקשתי את הרוטב בצד.",
+    "english": "I asked for the sauce on the side.",
+    "hebrew_shaped": "I asked the sauce on the side.",
+    "words": [
+      {
+        "en": "asked for",
+        "he": "לְבַקֵּשׁ",
+        "type": "verb"
+      },
+      {
+        "en": "sauce",
+        "he": "רֹטֶב",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "לבוא",
+    "person": "they",
+    "tense": "present",
+    "kind": "question",
+    "context": "The waiter asks about your group",
+    "hebrew": "החברים שלך באים בקרוב, או שנתחיל?",
+    "english": "Are your friends coming soon, or should we start?",
+    "hebrew_shaped": "The friends of you are coming soon, or that we will start?",
+    "words": [
+      {
+        "en": "coming",
+        "he": "לָבוֹא",
+        "type": "verb"
+      },
+      {
+        "en": "soon",
+        "he": "בְּקָרוֹב",
+        "type": "other"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "לגמור",
+    "person": "I",
+    "tense": "past",
+    "kind": "statement",
+    "context": "You tell the waiter you're done",
+    "hebrew": "גמרתי, אפשר לקחת את הצלחת.",
+    "english": "I've finished, you can take my plate.",
+    "hebrew_shaped": "I finished, possible to take the plate.",
+    "words": [
+      {
+        "en": "finished",
+        "he": "לִגְמוֹר",
+        "type": "verb"
+      },
+      {
+        "en": "plate",
+        "he": "צַלַּחַת",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 1,
+    "verb": "להתחיל",
+    "person": "we",
+    "tense": "future",
+    "kind": "question",
+    "context": "Your friend asks you at the table",
+    "hebrew": "נתחיל עם משהו לשתות?",
+    "english": "Shall we start with something to drink?",
+    "hebrew_shaped": "We will start with something to drink?",
+    "words": [
+      {
+        "en": "start",
+        "he": "לְהַתְחִיל",
+        "type": "verb"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "להזמין",
+    "person": "we",
+    "tense": "past",
+    "kind": "statement",
+    "context": "You complain politely to the waiter",
+    "hebrew": "הזמנו לפני עשרים דקות, והאוכל עדיין לא הגיע.",
+    "english": "We ordered twenty minutes ago, and the food still hasn't arrived.",
+    "hebrew_shaped": "We ordered before twenty minutes, and the food still didn't arrive.",
+    "words": [
+      {
+        "en": "ordered",
+        "he": "לְהַזְמִין",
+        "type": "verb"
+      },
+      {
+        "en": "still",
+        "he": "עֲדַיִן",
+        "type": "other"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "להמליץ",
+    "person": "he",
+    "tense": "past",
+    "kind": "statement",
+    "context": "You tell the waiter why you came",
+    "hebrew": "חבר שלי המליץ לי על המקום הזה בגלל החומוס.",
+    "english": "A friend of mine recommended this place because of the hummus.",
+    "hebrew_shaped": "A friend of mine recommended to me on the place this because of the hummus.",
+    "words": [
+      {
+        "en": "recommended",
+        "he": "לְהַמְלִיץ",
+        "type": "verb"
+      },
+      {
+        "en": "because of",
+        "he": "בִּגְלַל",
+        "type": "phrase"
+      },
+      {
+        "en": "hummus",
+        "he": "חוּמוּס",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "להחליף",
+    "person": "you (masc.)",
+    "tense": "future",
+    "kind": "question",
+    "context": "You ask the waiter for a change",
+    "hebrew": "תחליף לי את הצ'יפס בסלט, אם אפשר?",
+    "english": "Could you swap the fries for a salad, if possible?",
+    "hebrew_shaped": "You will swap to me the fries in salad, if possible?",
+    "words": [
+      {
+        "en": "swap",
+        "he": "לְהַחְלִיף",
+        "type": "verb"
+      },
+      {
+        "en": "fries",
+        "he": "צִ'יפְּס",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "למזוג",
+    "person": "you (masc.)",
+    "tense": "future",
+    "kind": "question",
+    "context": "You ask the waiter for water",
+    "hebrew": "תמזוג לי עוד קצת מים כשיהיה לך רגע?",
+    "english": "Will you pour me a little more water when you have a moment?",
+    "hebrew_shaped": "You will pour to me more a little water when there will be to you a moment?",
+    "words": [
+      {
+        "en": "pour",
+        "he": "לִמְזוֹג",
+        "type": "verb"
+      },
+      {
+        "en": "water",
+        "he": "מַיִם",
+        "type": "noun"
+      },
+      {
+        "en": "moment",
+        "he": "רֶגַע",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "להתלונן",
+    "person": "I",
+    "tense": "future",
+    "kind": "statement",
+    "context": "You tell your friend at the table",
+    "hebrew": "אם המרק שוב יהיה קר, אני אתלונן אצל המנהל.",
+    "english": "If the soup is cold again, I'm going to complain to the manager.",
+    "hebrew_shaped": "If the soup again will be cold, I will complain at the manager.",
+    "words": [
+      {
+        "en": "complain",
+        "he": "לְהִתְלוֹנֵן",
+        "type": "verb"
+      },
+      {
+        "en": "manager",
+        "he": "מְנַהֵל",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "להתיישב",
+    "person": "we",
+    "tense": "past",
+    "kind": "statement",
+    "context": "You explain to a friend who just arrived",
+    "hebrew": "התיישבנו ליד החלון כי בפנים היה רועש מדי.",
+    "english": "We sat down by the window because it was too noisy inside.",
+    "hebrew_shaped": "We sat down near the window because inside it was noisy too much.",
+    "words": [
+      {
+        "en": "sat down",
+        "he": "לְהִתְיַשֵּׁב",
+        "type": "verb"
+      },
+      {
+        "en": "noisy",
+        "he": "רוֹעֵשׁ",
+        "type": "adjective"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "לשלם",
+    "person": "I",
+    "tense": "future",
+    "kind": "statement",
+    "context": "You tell your friends at the table",
+    "hebrew": "אני אשלם על כולם הערב, כי היום יום ההולדת שלי.",
+    "english": "I'll pay for everyone tonight, because today is my birthday.",
+    "hebrew_shaped": "I will pay on everyone tonight, because today the birthday of me.",
+    "words": [
+      {
+        "en": "pay",
+        "he": "לְשַׁלֵּם",
+        "type": "verb"
+      },
+      {
+        "en": "birthday",
+        "he": "יוֹם הֻלֶּדֶת",
+        "type": "phrase"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "לחכות",
+    "person": "you (fem.)",
+    "tense": "present",
+    "kind": "question",
+    "context": "The host asks a woman at the door",
+    "hebrew": "את מחכה לשולחן, או שיש לך הזמנה?",
+    "english": "Are you waiting for a table, or do you have a reservation?",
+    "hebrew_shaped": "You are waiting to a table, or that there is to you a reservation?",
+    "words": [
+      {
+        "en": "waiting",
+        "he": "לְחַכּוֹת",
+        "type": "verb"
+      },
+      {
+        "en": "reservation",
+        "he": "הַזְמָנָה",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "לטעום",
+    "person": "I",
+    "tense": "past",
+    "kind": "statement",
+    "context": "You tell your friend what to order",
+    "hebrew": "טעמתי את עוגת הגבינה בפעם הקודמת, והיא הייתה הכי טובה שאכלתי.",
+    "english": "I tasted the cheesecake last time, and it was the best I've had.",
+    "hebrew_shaped": "I tasted the cake of the cheese in the time the previous, and it was the most good that I ate.",
+    "words": [
+      {
+        "en": "tasted",
+        "he": "לִטְעוֹם",
+        "type": "verb"
+      },
+      {
+        "en": "cheesecake",
+        "he": "עוּגַת גְּבִינָה",
+        "type": "phrase"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "לבחור",
+    "person": "we",
+    "tense": "future",
+    "kind": "question",
+    "context": "You ask your friend looking at the menu",
+    "hebrew": "אם לא נצליח להחליט, נבחר בתפריט הטעימות?",
+    "english": "If we can't decide, should we just choose the tasting menu?",
+    "hebrew_shaped": "If not we will succeed to decide, we will choose in the menu of the tastings?",
+    "words": [
+      {
+        "en": "choose",
+        "he": "לִבְחוֹר",
+        "type": "verb"
+      },
+      {
+        "en": "tasting menu",
+        "he": "תַּפְרִיט טְעִימוֹת",
+        "type": "phrase"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "לחלק",
+    "person": "we",
+    "tense": "future",
+    "kind": "statement",
+    "context": "You tell the waiter about paying",
+    "hebrew": "נחלק את החשבון לשלושה, כי כל אחד משלם בנפרד.",
+    "english": "We'll split the bill into three, because everyone is paying separately.",
+    "hebrew_shaped": "We will divide the bill to three, because each one pays separately.",
+    "words": [
+      {
+        "en": "split",
+        "he": "לְחַלֵּק",
+        "type": "verb"
+      },
+      {
+        "en": "bill",
+        "he": "חֶשְׁבּוֹן",
+        "type": "noun"
+      },
+      {
+        "en": "separately",
+        "he": "בְּנִפְרָד",
+        "type": "other"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "להגיש",
+    "person": "they",
+    "tense": "present",
+    "kind": "statement",
+    "context": "You tell a friend about the café",
+    "hebrew": "מגישים פה את האוכל מהר, גם כשיש ממש עומס.",
+    "english": "They serve the food quickly here, even when it's really busy.",
+    "hebrew_shaped": "(They) serve here the food fast, also when there is really a rush.",
+    "words": [
+      {
+        "en": "serve",
+        "he": "לְהַגִּישׁ",
+        "type": "verb"
+      },
+      {
+        "en": "busy",
+        "he": "עֹמֶס",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "לשתות",
+    "person": "I",
+    "tense": "present",
+    "kind": "statement",
+    "context": "You order from the waiter",
+    "hebrew": "אני לא שותה אלכוהול, אז אני אקח לימונענע.",
+    "english": "I don't drink alcohol, so I'll have a lemonade with mint.",
+    "hebrew_shaped": "I not drink alcohol, so I will take lemon-mint.",
+    "words": [
+      {
+        "en": "drink",
+        "he": "לִשְׁתּוֹת",
+        "type": "verb"
+      },
+      {
+        "en": "lemonade with mint",
+        "he": "לִימוֹנָעְנָע",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "להמתין",
+    "person": "you (masc.)",
+    "tense": "future",
+    "kind": "statement",
+    "context": "The host talks to a waiting guest",
+    "hebrew": "תמתין כאן בבקשה, שולחן יתפנה בעוד חמש דקות.",
+    "english": "Please wait here, a table will be free in five minutes.",
+    "hebrew_shaped": "You will wait here please, a table will become free in another five minutes.",
+    "words": [
+      {
+        "en": "wait",
+        "he": "לְהַמְתִּין",
+        "type": "verb"
+      },
+      {
+        "en": "be free",
+        "he": "לְהִתְפַּנּוֹת",
+        "type": "verb"
+      }
+    ],
+    "note": "להמתין is a little more formal than לחכות. Hosts and clerks use it; between friends you'd say תחכה."
+  },
+  {
+    "level": 2,
+    "verb": "לשאול",
+    "person": "I",
+    "tense": "future",
+    "kind": "statement",
+    "context": "You tell your friend before ordering",
+    "hebrew": "אני אשאל את המלצר אם יש במנה אגוזים, כי אני אלרגי.",
+    "english": "I'll ask the waiter if the dish has nuts, because I'm allergic.",
+    "hebrew_shaped": "I will ask the waiter if there is in the dish nuts, because I am allergic.",
+    "words": [
+      {
+        "en": "ask",
+        "he": "לִשְׁאוֹל",
+        "type": "verb"
+      },
+      {
+        "en": "nuts",
+        "he": "אֱגוֹז",
+        "type": "noun"
+      },
+      {
+        "en": "allergic",
+        "he": "אַלֶּרְגִּי",
+        "type": "adjective"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "להוסיף",
+    "person": "you (masc.)",
+    "tense": "future",
+    "kind": "question",
+    "context": "You ask the waiter for a change",
+    "hebrew": "תוסיף קצת לימון לסלט, אם זה לא מפריע?",
+    "english": "Could you add a little lemon to the salad, if it's no trouble?",
+    "hebrew_shaped": "You will add a little lemon to the salad, if it not bothers?",
+    "words": [
+      {
+        "en": "add",
+        "he": "לְהוֹסִיף",
+        "type": "verb"
+      },
+      {
+        "en": "lemon",
+        "he": "לִימוֹן",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "לחזור",
+    "person": "we",
+    "tense": "future",
+    "kind": "statement",
+    "context": "You tell the owner as you leave",
+    "hebrew": "אנחנו בטוח נחזור לפה בפעם הבאה שנהיה בירושלים.",
+    "english": "We'll definitely come back here next time we're in Jerusalem.",
+    "hebrew_shaped": "We surely will return to here in the next time that we will be in Jerusalem.",
+    "words": [
+      {
+        "en": "come back",
+        "he": "לַחֲזוֹר",
+        "type": "verb"
+      },
+      {
+        "en": "next time",
+        "he": "בַּפַּעַם הַבָּאָה",
+        "type": "phrase"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "להבין",
+    "person": "I",
+    "tense": "present",
+    "kind": "statement",
+    "context": "You ask the waiter for help",
+    "hebrew": "אני לא מבין את התפריט, כי הוא רק בעברית.",
+    "english": "I don't understand the menu, because it's only in Hebrew.",
+    "hebrew_shaped": "I not understand the menu, because it only in Hebrew.",
+    "words": [
+      {
+        "en": "understand",
+        "he": "לְהָבִין",
+        "type": "verb"
+      },
+      {
+        "en": "menu",
+        "he": "תַּפְרִיט",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "לסיים",
+    "person": "you (masc.)",
+    "tense": "past",
+    "kind": "question",
+    "context": "The waiter asks before clearing plates",
+    "hebrew": "סיימת, או שאתה עוד אוכל את המנה העיקרית?",
+    "english": "Have you finished, or are you still eating your main course?",
+    "hebrew_shaped": "You finished, or that you still eat the main dish?",
+    "words": [
+      {
+        "en": "finished",
+        "he": "לְסַיֵּם",
+        "type": "verb"
+      },
+      {
+        "en": "main course",
+        "he": "מָנָה עִקָּרִית",
+        "type": "phrase"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "verb": "לעלות",
+    "person": "he",
+    "tense": "present",
+    "kind": "question",
+    "context": "You ask the waiter about prices",
+    "hebrew": "כמה עולה הדג אם לוקחים אותו עם תוספות?",
+    "english": "How much does the fish cost if we get it with sides?",
+    "hebrew_shaped": "How much costs the fish if (one) takes it with sides?",
+    "words": [
+      {
+        "en": "cost",
+        "he": "לַעֲלוֹת",
+        "type": "verb"
+      },
+      {
+        "en": "sides",
+        "he": "תּוֹסֶפֶת",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "verb": "להמליץ",
+    "person": "he",
+    "tense": "past",
+    "kind": "statement",
+    "context": "You tell a friend about last night",
+    "hebrew": "המלצר המליץ על הטלה, למרות שבדרך כלל אני מעדיף דג, ובכנות זאת הייתה המנה הכי טובה שאכלתי מזה חודשים.",
+    "english": "The waiter recommended the lamb, although I usually prefer fish, and honestly it was the best dish I've had in months.",
+    "hebrew_shaped": "The waiter recommended on the lamb, despite that usually I prefer fish, and honestly this was the dish most good that I ate since months.",
+    "words": [
+      {
+        "en": "recommended",
+        "he": "לְהַמְלִיץ",
+        "type": "verb"
+      },
+      {
+        "en": "lamb",
+        "he": "טָלֶה",
+        "type": "noun"
+      },
+      {
+        "en": "although",
+        "he": "לַמְרוֹת שֶׁ",
+        "type": "phrase"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "verb": "להתלונן",
+    "person": "I",
+    "tense": "past",
+    "kind": "statement",
+    "context": "You tell a friend what happened",
+    "hebrew": "התלוננתי אצל המנהל כי אחרי שחיכינו כמעט שעה, אף אחד אפילו לא הביא לנו מים.",
+    "english": "I complained to the manager because, after waiting almost an hour, nobody had even brought us water.",
+    "hebrew_shaped": "I complained at the manager because after that we waited almost an hour, no one even not brought to us water.",
+    "words": [
+      {
+        "en": "complained",
+        "he": "לְהִתְלוֹנֵן",
+        "type": "verb"
+      },
+      {
+        "en": "manager",
+        "he": "מְנַהֵל",
+        "type": "noun"
+      },
+      {
+        "en": "nobody",
+        "he": "אַף אֶחָד",
+        "type": "phrase"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "verb": "להזמין",
+    "person": "we",
+    "tense": "future",
+    "kind": "question",
+    "context": "You ask the waiter about portions",
+    "hebrew": "אם נזמין את המגש הגדול לשולחן, אתה חושב שזה יספיק לשישה אנשים?",
+    "english": "If we order the large platter for the table, do you think it'll be enough for six people?",
+    "hebrew_shaped": "If we will order the platter the big for the table, you think that it will suffice for six people?",
+    "words": [
+      {
+        "en": "order",
+        "he": "לְהַזְמִין",
+        "type": "verb"
+      },
+      {
+        "en": "platter",
+        "he": "מַגָּשׁ",
+        "type": "noun"
+      },
+      {
+        "en": "be enough",
+        "he": "לְהַסְפִּיק",
+        "type": "verb"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "verb": "לשלם",
+    "person": "you (masc.)",
+    "tense": "past",
+    "kind": "question",
+    "context": "You ask your friend at the end",
+    "hebrew": "כבר שילמת את החשבון, או שנבקש מהמלצר לחלק אותו בינינו כדי שיהיה הוגן?",
+    "english": "Did you already pay the bill, or should we ask the waiter to split it between us so that it's fair?",
+    "hebrew_shaped": "Already you paid the bill, or that we will ask from the waiter to divide it between us so that it will be fair?",
+    "words": [
+      {
+        "en": "pay",
+        "he": "לְשַׁלֵּם",
+        "type": "verb"
+      },
+      {
+        "en": "bill",
+        "he": "חֶשְׁבּוֹן",
+        "type": "noun"
+      },
+      {
+        "en": "fair",
+        "he": "הוֹגֵן",
+        "type": "adjective"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "verb": "לחכות",
+    "person": "we",
+    "tense": "future",
+    "kind": "statement",
+    "context": "You tell the host at the door",
+    "hebrew": "נחכה בבר עד שיתפנה שולחן, בתנאי שזה לא ייקח יותר מחצי שעה.",
+    "english": "We'll wait at the bar until a table opens up, as long as it doesn't take more than half an hour.",
+    "hebrew_shaped": "We will wait in the bar until that a table will become free, on condition that it not will take more than half an hour.",
+    "words": [
+      {
+        "en": "wait",
+        "he": "לְחַכּוֹת",
+        "type": "verb"
+      },
+      {
+        "en": "opens up",
+        "he": "לְהִתְפַּנּוֹת",
+        "type": "verb"
+      },
+      {
+        "en": "as long as",
+        "he": "בִּתְנַאי שֶׁ",
+        "type": "phrase"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "verb": "להעדיף",
+    "person": "I",
+    "tense": "present",
+    "kind": "statement",
+    "context": "You tell a friend while ordering",
+    "hebrew": "למרות שכולם אומרים שההמבורגר פה מדהים, אני מעדיף את המנות הצמחוניות כי הן קלילות יותר ובדרך כלל טריות יותר.",
+    "english": "Although everyone says the burger here is amazing, I prefer the vegetarian options because they're lighter and usually fresher.",
+    "hebrew_shaped": "Despite that everyone say that the hamburger here amazing, I prefer the dishes the vegetarian because they lighter more and usually fresh more.",
+    "words": [
+      {
+        "en": "prefer",
+        "he": "לְהַעֲדִיף",
+        "type": "verb"
+      },
+      {
+        "en": "vegetarian",
+        "he": "צִמְחוֹנִי",
+        "type": "adjective"
+      },
+      {
+        "en": "lighter",
+        "he": "קַלִּיל",
+        "type": "adjective"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "verb": "להחליף",
+    "person": "you (masc.)",
+    "tense": "future",
+    "kind": "question",
+    "context": "You speak politely to the waiter",
+    "hebrew": "בגלל שהסטייק יצא וול דאן למרות שהזמנתי מדיום רייר, תחליף לי אותו בחדש, בבקשה?",
+    "english": "Since my steak came out well done even though I ordered it medium rare, could you please exchange it for a new one?",
+    "hebrew_shaped": "Because that the steak came out well done despite that I ordered medium rare, you will exchange to me it in new one, please?",
+    "words": [
+      {
+        "en": "exchange",
+        "he": "לְהַחְלִיף",
+        "type": "verb"
+      },
+      {
+        "en": "steak",
+        "he": "סְטֵייק",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "verb": "להגיש",
+    "person": "they",
+    "tense": "past",
+    "kind": "statement",
+    "context": "You review the meal with a friend",
+    "hebrew": "האוכל היה טעים, אבל הגישו את המנות העיקריות עוד לפני שסיימנו את המנות הראשונות, וזה היה קצת מעצבן.",
+    "english": "The food was delicious, but they served the main courses before we had even finished our starters, which was a bit annoying.",
+    "hebrew_shaped": "The food was tasty, but (they) served the main dishes even before that we finished the first dishes, and it was a bit annoying.",
+    "words": [
+      {
+        "en": "served",
+        "he": "לְהַגִּישׁ",
+        "type": "verb"
+      },
+      {
+        "en": "starters",
+        "he": "מָנָה רִאשׁוֹנָה",
+        "type": "phrase"
+      },
+      {
+        "en": "annoying",
+        "he": "מְעַצְבֵּן",
+        "type": "adjective"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "verb": "לבחור",
+    "person": "you (fem.)",
+    "tense": "future",
+    "kind": "question",
+    "context": "You ask a friend who knows the place",
+    "hebrew": "בגלל שכבר היית פה, תבחרי כמה מנות לשולחן כדי שנוכל לחלוק הכול?",
+    "english": "Since you've been here before, will you choose a few dishes for the table so that we can share everything?",
+    "hebrew_shaped": "Because that already you were here, you will choose a few dishes for the table so that we could share everything?",
+    "words": [
+      {
+        "en": "choose",
+        "he": "לִבְחוֹר",
+        "type": "verb"
+      },
+      {
+        "en": "dishes",
+        "he": "מָנָה",
+        "type": "noun"
+      },
+      {
+        "en": "share",
+        "he": "לַחֲלוֹק",
+        "type": "verb"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "verb": "לשבת",
+    "person": "we",
+    "tense": "past",
+    "kind": "statement",
+    "context": "You suggest a table to your friend",
+    "hebrew": "בפעם הקודמת ישבנו בחוץ במרפסת, וזה היה מקסים, למרות שנהיה די קר כשהשמש שקעה.",
+    "english": "Last time we sat outside on the terrace, and it was lovely, although it got pretty cold once the sun went down.",
+    "hebrew_shaped": "In the previous time we sat outside in the balcony, and it was lovely, despite that it became quite cold when the sun set.",
+    "words": [
+      {
+        "en": "sat",
+        "he": "לָשֶׁבֶת",
+        "type": "verb"
+      },
+      {
+        "en": "terrace",
+        "he": "מִרְפֶּסֶת",
+        "type": "noun"
+      },
+      {
+        "en": "went down",
+        "he": "לִשְׁקוֹעַ",
+        "type": "verb"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "verb": "לשתות",
+    "person": "you (masc.)",
+    "tense": "future",
+    "kind": "question",
+    "context": "You ask your friend while ordering",
+    "hebrew": "מה תשתה עם הדג, את היין הלבן שהמלצר הציע או משהו בלי אלכוהול?",
+    "english": "What will you drink with the fish, the white wine the waiter suggested or something without alcohol?",
+    "hebrew_shaped": "What you will drink with the fish, the wine the white that the waiter suggested or something without alcohol?",
+    "words": [
+      {
+        "en": "drink",
+        "he": "לִשְׁתּוֹת",
+        "type": "verb"
+      },
+      {
+        "en": "white wine",
+        "he": "יַיִן לָבָן",
+        "type": "phrase"
+      },
+      {
+        "en": "suggested",
+        "he": "לְהַצִּיעַ",
+        "type": "verb"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "verb": "לטעום",
+    "person": "I",
+    "tense": "future",
+    "kind": "statement",
+    "context": "You talk to your friend at the table",
+    "hebrew": "לפני שאני מחליט על מנה עיקרית, אטעם קצת מהמרק שלך, אם לא אכפת לך.",
+    "english": "Before I decide on a main course, I'll taste a little of your soup, if you don't mind.",
+    "hebrew_shaped": "Before that I decide on a main dish, I will taste a little from the soup of you, if not care to you.",
+    "words": [
+      {
+        "en": "taste",
+        "he": "לִטְעוֹם",
+        "type": "verb"
+      },
+      {
+        "en": "soup",
+        "he": "מָרָק",
+        "type": "noun"
+      },
+      {
+        "en": "don't mind",
+        "he": "לֹא אִכְפַּת",
+        "type": "phrase"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "verb": "להמתין",
+    "person": "we",
+    "tense": "past",
+    "kind": "statement",
+    "context": "You complain to a friend afterwards",
+    "hebrew": "המתנו בחוץ עשרים דקות עד שכל הקבוצה הגיעה, למרות שהמסעדה הייתה חצי ריקה.",
+    "english": "We waited outside for twenty minutes until the whole group arrived, even though the restaurant was half empty.",
+    "hebrew_shaped": "We waited outside twenty minutes until that all the group arrived, despite that the restaurant was half empty.",
+    "words": [
+      {
+        "en": "waited",
+        "he": "לְהַמְתִּין",
+        "type": "verb"
+      },
+      {
+        "en": "group",
+        "he": "קְבוּצָה",
+        "type": "noun"
+      },
+      {
+        "en": "empty",
+        "he": "רֵיק",
+        "type": "adjective"
+      }
+    ],
+    "note": "המתנו is a little more formal than חיכינו, which is what most Israelis would say to a friend."
+  },
+  {
+    "level": 3,
+    "verb": "לבקש",
+    "person": "I",
+    "tense": "future",
+    "kind": "statement",
+    "context": "You tell your friend at the table",
+    "hebrew": "כשהמלצר יחזור, אבקש את תפריט הקינוחים, כי שמעתי שעוגת השוקולד שלהם מדהימה.",
+    "english": "When the waiter comes back, I'll ask for the dessert menu, because I've heard their chocolate cake is incredible.",
+    "hebrew_shaped": "When the waiter will return, I will ask the menu of the desserts, because I heard that the cake of the chocolate of them amazing.",
+    "words": [
+      {
+        "en": "ask for",
+        "he": "לְבַקֵּשׁ",
+        "type": "verb"
+      },
+      {
+        "en": "dessert menu",
+        "he": "תַּפְרִיט קִנּוּחִים",
+        "type": "phrase"
+      },
+      {
+        "en": "chocolate cake",
+        "he": "עוּגַת שׁוֹקוֹלָד",
+        "type": "phrase"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "verb": "להחזיר",
+    "person": "you (masc.)",
+    "tense": "future",
+    "kind": "question",
+    "context": "You ask the waiter about your order",
+    "hebrew": "אם הקפה שוב יגיע קר, תחזיר אותו למטבח ותבקש שיכינו חדש?",
+    "english": "If the coffee arrives cold again, will you return it to the kitchen and ask them to make a new one?",
+    "hebrew_shaped": "If the coffee again will arrive cold, you will return it to the kitchen and you will ask that they will make new?",
+    "words": [
+      {
+        "en": "return",
+        "he": "לְהַחְזִיר",
+        "type": "verb"
+      },
+      {
+        "en": "kitchen",
+        "he": "מִטְבָּח",
+        "type": "noun"
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "verb": "להתיישב",
+    "person": "we",
+    "tense": "past",
+    "kind": "statement",
+    "context": "You tell a friend about the restaurant",
+    "hebrew": "ברגע שהתיישבנו, המלצר הביא לנו סלסלה של לחם חם וכמה סלטים קטנים, בלי שבכלל ביקשנו.",
+    "english": "As soon as we sat down, the waiter brought us a basket of warm bread and a few small salads, without us even asking.",
+    "hebrew_shaped": "In the moment that we sat down, the waiter brought to us a basket of bread warm and a few salads small, without that at all we asked.",
+    "words": [
+      {
+        "en": "sat down",
+        "he": "לְהִתְיַשֵּׁב",
+        "type": "verb"
+      },
+      {
+        "en": "basket",
+        "he": "סַלְסִלָּה",
+        "type": "noun"
+      },
+      {
+        "en": "as soon as",
+        "he": "בְּרֶגַע שֶׁ",
+        "type": "phrase"
+      }
+    ]
+  }
+]
