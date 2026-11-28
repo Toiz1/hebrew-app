@@ -9,7 +9,6 @@
     <div class="topTitle" id="topTitle"></div>
   </div>
 
-
   <div id="homeSection">
     <div class="hero">
       <div class="heroHe">Hebrew App</div>
@@ -149,7 +148,7 @@
   </div>
 </div>
 <script>
-/* Load the app's data files, then start the app (app.js). */
+/* Load the app's data files, then the app's code (the files in js/). */
 (async () => {
   const get = async (file, asText) => {
     const r = await fetch(file);
@@ -174,9 +173,18 @@
     if (!window.claude && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
       await loadScript('local/claude-local.js').catch(() => {});
     }
-    await loadScript('app.js').catch(() => {
+    /* The app's code, one file per job. Order matters: each file can use what the
+       files above it define, and main.js (last) wires up the buttons and starts the app. */
+    const APP_FILES = [
+      'helpers.js', 'state.js', 'verbs-and-topics.js', 'speech-input.js', 'sentences.js',
+      'word-help.js', 'grading.js', 'screens.js', 'vocab.js', 'flashcards.js',
+      'vocab-mic.js', 'keyboard.js', 'main.js'
+    ];
+    try {
+      for (const f of APP_FILES) await loadScript('js/' + f);
+    } catch (_) {
       document.getElementById('loadMsg').textContent = 'The app could not start. Reload the page to try again.';
-    });
+    }
   } catch (e) {
     document.getElementById('loadMsg').textContent = 'The app could not load its data. Reload the page to try again.';
   }

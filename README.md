@@ -5,9 +5,22 @@ A Hebrew speaking-practice app: read an English line, say it in Hebrew, get corr
 ## What's in this folder
 
 ```
-index.html            the page (buttons and boxes) + a small loader that loads the data, then app.js
+index.html            the page (buttons and boxes) + a small loader that loads the data, then the code
 styles.css            colours and layout
-app.js                all the app's code (what happens when you tap)
+js/                   the app's code, one file per job (loaded in this order):
+  helpers.js          small tools used everywhere
+  state.js            what the practice screen remembers (topic, level, current sentence, score)
+  verbs-and-topics.js each topic's verbs per level, binyanim, picking person and tense
+  speech-input.js     the answer box and the "Hold to talk" mic
+  sentences.js        getting the next sentence (ready-made bank, or Claude)
+  word-help.js        tapping a word in the English sentence
+  grading.js          "Check my sentence" and the corrections
+  screens.js          topic menu, levels, moving between screens
+  vocab.js            My vocab word list
+  flashcards.js       flashcards with spaced repetition
+  vocab-mic.js        the Speak buttons on "Add a word"
+  keyboard.js         the on-screen Hebrew keyboard
+  main.js             connects every button to the code above, then starts the app
 data/
   verbs.json          the 500 verbs (from the "Hebrew verbs (500)" sheet)
   topics.json         the 24 topics
