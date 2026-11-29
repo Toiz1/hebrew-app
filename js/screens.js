@@ -104,7 +104,7 @@ function renderGender(){
 
 /* ---------- main tabs ---------- */
 /* One way to each place: home has the three choices, every other screen has a Home button. */
-const SCREEN_TITLES = {verbs: 'Practice', vocab: 'My vocab', shon: 'Tsav Rishon'};
+const SCREEN_TITLES = {verbs: 'Practice', vocab: 'My vocab', shon: 'Tsav Rishon', binyan: 'Binyanim'};
 function showMain(m){
   if (m === 'home') fcReturn = false;
   if (listening) { pressing = false; micToggle(); }
@@ -113,6 +113,7 @@ function showMain(m){
   $('verbSection').style.display = m === 'verbs' ? '' : 'none';
   $('vocabSection').style.display = m === 'vocab' ? '' : 'none';
   $('shonSection').style.display = m === 'shon' ? '' : 'none';
+  $('binyanSection').style.display = m === 'binyan' ? '' : 'none';
   $('topbar').hidden = m === 'home';
   $('topTitle').textContent = SCREEN_TITLES[m] || '';
   window.scrollTo({top: 0});

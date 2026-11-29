@@ -19,6 +19,10 @@
         <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z"/></svg></span>
         <b>Start practicing</b><span class="hcSub">Pick a topic, say the sentence, get instant corrections</span>
       </button>
+      <button class="homeCard" id="homeBinyanim">
+        <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4z M13 4h7v7h-7z M4 13h7v7H4z M13 13h7v7h-7z"/></svg></span>
+        <b>Binyanim</b><span class="hcSub">The 7 verb patterns · practice every verb</span>
+      </button>
       <div class="homeRow">
         <button class="homeCard" id="homeVocab">
           <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z M5 17a3 3 0 0 1 3-3h11"/></svg></span>
@@ -31,6 +35,8 @@
       </div>
     </div>
   </div>
+
+  <div id="binyanSection" style="display:none"></div>
 
   <div id="shonSection" style="display:none">
     <div class="card">
@@ -167,7 +173,12 @@
     const bank = {};
     await Promise.all(Object.entries(bankIndex).map(([topic, file]) =>
       get('data/bank/' + file).then(list => { bank[topic] = list; }).catch(() => {})));
-    window.APP_DATA = {verbs, topics, constitution: constitution.trim(), bank};
+    /* Conjugation tables and roots (made by tools/make-conjugations.js). Missing files just mean "none yet". */
+    const [conjugations, binyanModels, roots] = await Promise.all([
+      get('data/conjugations.json').catch(() => ({})), get('data/binyan-models.json').catch(() => ({})),
+      get('data/roots.json').catch(() => ({}))
+    ]);
+    window.APP_DATA = {verbs, topics, constitution: constitution.trim(), bank, conjugations, binyanModels, roots};
     const loadScript = src => new Promise((ok, fail) => {
       const s = document.createElement('script');
       s.src = src; s.onload = ok; s.onerror = fail;
@@ -182,7 +193,7 @@
     const APP_FILES = [
       'helpers.js', 'state.js', 'verbs-and-topics.js', 'speech-input.js', 'sentences.js',
       'word-help.js', 'grading.js', 'screens.js', 'vocab.js', 'flashcards.js',
-      'vocab-mic.js', 'keyboard.js', 'main.js'
+      'vocab-mic.js', 'keyboard.js', 'conjugations.js', 'binyanim.js', 'main.js'
     ];
     try {
       for (const f of APP_FILES) await loadScript('js/' + f);

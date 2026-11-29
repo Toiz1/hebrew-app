@@ -20,6 +20,8 @@ js/                   the app's code, one file per job (loaded in this order):
   flashcards.js       flashcards with spaced repetition
   vocab-mic.js        the Speak buttons on "Add a word"
   keyboard.js         the on-screen Hebrew keyboard
+  conjugations.js     conjugation tables and conjugation practice
+  binyanim.js         the Binyanim screen: the 7 binyanim, their verbs, tables, practice
   main.js             connects every button to the code above, then starts the app
 data/
   verbs.json          the 500 verbs (from the "Hebrew verbs (500)" sheet)
@@ -28,6 +30,11 @@ data/
   bank/
     index.json        which topics have ready-made sentences, and in which file
     restaurant.json   56 ready-made Restaurant sentences
+  conjugations.json   every form of each verb (made by tools/make-conjugations.js)
+  binyan-models.json  each binyan's pattern with the root פ-ע-ל (same tool, --models)
+  roots.json          the root (שורש) of every verb (same tool, --roots)
+tools/
+  make-conjugations.js  asks Claude for the conjugation tables, checks them, saves them
 local/
   server.js           helper for running the app on your own computer
   claude-local.js     connects the app to the helper when it runs on your computer
