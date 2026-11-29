@@ -83,6 +83,7 @@ $('backHome').onclick = () => showMain('home');
 $('homePractice').onclick = () => showMain('verbs');
 $('homeVocab').onclick = () => showMain('vocab');
 $('homeShon').onclick = () => showMain('shon');
+$('homeBinyanim').onclick = () => { showMain('binyan'); showBinyanList(); };
 
 /* ---------- My vocab ---------- */
 $('vTabCards').onclick = () => showVocabView('cards');

@@ -45,7 +45,7 @@ button:active:not(:disabled),button.pressed:not(:disabled){transform:scale(.96);
 button.primary:active:not(:disabled),button.primary.pressed:not(:disabled),button.homeCard.primary.pressed:not(:disabled),.chip.active.pressed:not(:disabled){box-shadow:inset 0 0 0 999px rgba(255,255,255,.2)}
 .wordTip,.wordTip:hover,.wordTip:active,.wordTip.pressed{transform:none!important;box-shadow:none!important}
 button.mic.on,button.vmic.on{animation:pulse 1.4s ease-in-out infinite}
-#homeSection,#verbSection,#vocabSection,#shonSection,#practiceView,#emptyView,#listView,#cardsView,#listView2{animation:fadeUp .24s ease-out backwards}
+#homeSection,#verbSection,#vocabSection,#shonSection,#binyanSection,#practiceView,#emptyView,#listView,#cardsView,#listView2{animation:fadeUp .24s ease-out backwards}
 #fixbody>*{animation:fadeUp .26s ease-out backwards}
 .english.swap{animation:fadeIn .25s ease-out}
 .english.loading{animation:breathe 1.2s ease-in-out infinite}
@@ -191,6 +191,81 @@ button.vmic.on{background:var(--bad);border-color:var(--bad);color:#fff}
 .homeCard.primary .hcIcon{background:rgba(255,255,255,.18)}
 .hcIcon svg{width:20px;height:20px;fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 .homeCard.primary .hcIcon svg{stroke:#fff}
+/* Binyanim screen (js/binyanim.js) */
+.bynGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.bynHe{font-size:1.6rem;font-weight:700;color:var(--accent);line-height:1.2}
+.bynHe.big{font-size:2.4rem;text-align:center}
+.bynCount{font-size:.74rem;font-weight:700;color:var(--muted);letter-spacing:.03em;margin-top:auto}
+.bynAbout{text-align:center;margin-top:8px}
+.bynAbout p{line-height:1.55;margin:12px 0}
+.bynTitle{font-weight:700;margin-top:4px}
+.bynGo{display:block;width:100%;margin-top:14px}
+.bynTabs{margin:14px auto 0;max-width:420px}
+.bynPick{text-align:center;margin-bottom:10px}
+/* the tense row above the practice card: tap a tense you haven't answered; answered ones are locked */
+.bynTense .tabs{margin-bottom:12px}
+.bynTense .tabs button{min-width:0;padding:7px 2px;font-size:.8rem}
+.bynTense .tabs button.done{color:var(--ok)}
+.bynTense .tabs button.missed{color:var(--bad)}
+.bynTense .tabs button.locked:not(.active){cursor:default;box-shadow:none}
+/* the "which binyan is it?" quiz */
+.bynQuizVerb{background:none;border:0;padding:0;color:var(--ink);cursor:pointer}
+.bynQuiz{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.bynQuiz button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px;font-weight:600}
+.bynQuiz button .heb{font-size:1.15rem;color:var(--accent)}
+.bynQuiz button:disabled{opacity:1;cursor:default}
+.bynQuiz button.right{border-color:var(--ok);background:var(--ok);color:#fff}
+.bynQuiz button.wrong{border-color:var(--bad);background:var(--bad);color:#fff}
+.bynQuiz button.right .heb,.bynQuiz button.wrong .heb{color:#fff}
+/* "Same root: ..." under the verb (practice) and after a quiz answer */
+.drillFamily{font-size:.82rem;color:var(--muted);line-height:1.5;margin-top:4px}
+.drillFamilyHe{color:var(--accent);font-weight:700;cursor:pointer}
+.bynPanel{margin-top:12px;text-align:center}
+/* Conjugation tables (js/conjugations.js) */
+.conj{text-align:left;direction:ltr;margin-top:8px}
+.conjRow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 2px;border-bottom:1px solid var(--line)}
+.conjInf{border-bottom:0;background:var(--accent-soft);border-radius:12px;padding:8px 12px}
+.conjWho{display:flex;align-items:baseline;gap:8px;min-width:0}
+.conjPro{font-weight:700;font-size:1rem}
+.conjEn{color:var(--muted);font-size:.78rem}
+button.conjForm{flex:none;min-width:0;padding:4px 10px;border:0;background:transparent;color:var(--ink);font-size:1.3rem;font-weight:500;border-radius:10px}
+button.conjForm:hover{background:var(--accent-soft)}
+.conjNone{color:var(--muted);font-size:.8rem;font-style:italic}
+.conjNote{color:var(--muted);font-size:.85rem;line-height:1.5;margin-top:12px;text-align:center}
+.conjHint{color:var(--muted);font-size:.75rem;margin-top:10px;text-align:center}
+/* Conjugation practice */
+.drillCard{box-shadow:none;border:0;padding:4px 0;min-height:0}
+.drillVerb{display:flex;flex-direction:column;align-items:center;gap:2px}
+.drillInf{font-size:1.5rem;font-weight:700}
+.drillEn{color:var(--muted);font-size:.85rem}
+.drillTask{display:flex;flex-direction:column;align-items:center;gap:4px;background:var(--accent-soft);border-radius:14px;padding:10px}
+.drillPro{font-size:1.6rem;font-weight:700;color:var(--accent)}
+.drillWho{font-size:.85rem;font-weight:600;color:var(--accent)}
+.drillIn{font-size:1.3rem;direction:rtl}
+.drillResult{display:flex;flex-direction:column;align-items:center;gap:2px}
+.drillResult:empty{display:none}
+.drillMark{font-weight:700}
+/* "+ Add to My vocab" under the verb */
+button.drillVocab{flex:none;min-width:0;margin-top:6px;padding:5px 12px;border-radius:999px;font-size:.78rem;color:var(--accent);border-color:var(--accent);background:transparent}
+button.drillVocab.added{color:var(--ok);border-color:var(--ok);cursor:default}
+/* your answer vs the right answer, letter by letter */
+.drillCompare{display:flex;flex-direction:column;gap:4px;margin:8px 0 4px;padding:8px 14px;border-radius:12px;background:var(--seg)}
+.drillCmpRow{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.drillCmpLabel{color:var(--muted);font-size:.8rem;font-weight:600}
+.drillCmpWord{font-size:1.25rem;font-weight:700;letter-spacing:.04em}
+.drillCmpWord .cmpExtra{color:var(--bad);text-decoration:line-through}
+.drillCmpWord .cmpMissing{color:var(--ok);text-decoration:underline}
+.drillCmpKey{color:var(--muted);font-size:.74rem;text-align:center}
+.drillResult.ok .drillMark{color:var(--ok)} .drillResult.bad .drillMark{color:var(--bad)}
+button.drillAnswer{font-size:1.8rem}
+.drillPlain{color:var(--muted);font-size:.85rem}
+.drillRoot{color:var(--accent);font-size:.85rem;font-weight:600;margin-top:2px;direction:ltr}
+.drillRoot bdi.heb{direction:rtl}
+.conjRow.conjNow{background:var(--accent-soft);border-radius:10px}
+.conjRow.conjNow .conjPro{color:var(--accent)}
+.conjAsk{background:var(--accent-soft);color:var(--accent);border-radius:12px;padding:8px 12px;margin:8px 0 4px;font-size:.88rem;font-weight:600;direction:ltr}
+.drillButtons{margin-top:0}
+.drillButtons .drillSkip{flex:0 0 auto;min-width:0;padding:13px 16px}
 .topbar{display:flex;align-items:center;gap:10px;margin:0 0 16px}
 .topbar[hidden]{display:none}
 .backBtn{flex:none;min-width:0;padding:8px 14px;border-radius:999px;font-size:.9rem;color:var(--accent);background:var(--accent-soft);border-color:transparent}
