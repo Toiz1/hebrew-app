@@ -8,16 +8,42 @@
    Verbs: data/verbs.json, built from the master sheet "Hebrew verbs (500)". */
 const VERB_DATA = APP_DATA.verbs.map(v => ({inf: v.hebrew, en: v.english, binyan: v.binyan, tier: v.common, tags: v.tags, fits: v.fits}));
 const TOPIC_INFO = APP_DATA.topics;
+/* The 5 levels follow CEFR, the international scale for language fluency
+   (A1 beginner to C1 almost fluent).
+   Each level sets: which tenses come up, sentence length in English words,
+   which verbs are in the pool (own/core = highest "common" tier allowed;
+   3 = every verb), and the instruction Claude gets.
+   who: who the level is for and why (shown under the level buttons).
+   On screen a level is called by its number and CEFR code (Level 1 · A1); name is only used inside the prompt. */
+const LEVELS = [
+  {name: "Beginner", who: "For complete beginners: you know the alphabet and a handful of words, but can't build sentences yet. Sentences stay in the present tense with the most common verbs, so you lock in the basic Hebrew sentence pattern before anything else.", cefr: "A1", tenses: ["present"], words: [4, 7], own: 1, core: 1,
+   info: "Short, simple sentences. Present tense only, the most common verbs.",
+   rule: "a very short, basic English sentence of 4 to 7 words: one simple clause in the present tense with only the most common everyday words, the kind of line a learner says in their first weeks"},
+  {name: "Elementary", who: "For learners who can handle simple routine exchanges, like ordering food or asking a price. Sentences stay short but now use past and future too, because saying what you did and what you'll do is what daily life asks for next.", cefr: "A2", tenses: ["present", "past", "future"], words: [6, 9], own: 2, core: 1,
+   info: "Short everyday sentences in all three tenses, common verbs.",
+   rule: "a short, simple English sentence of 6 to 9 words with one clause and very common words; it may add a simple time word or join two ideas with \"and\" or \"but\""},
+  {name: "Intermediate", who: "For learners who get by in Israel but run out of words quickly. Sentences add a reason, a time or a condition (because, when, if): the step that turns survival Hebrew into real conversation.", cefr: "B1", tenses: ["present", "past", "future"], words: [9, 13], own: 2, core: 2,
+   info: "All three tenses. Adds a reason, a time or a condition.",
+   rule: "an everyday English sentence of 9 to 13 words that adds one extra detail, such as a reason, a time, or a condition (because, when, if)"},
+  {name: "Upper-intermediate", who: "For learners who already hold conversations and want to sound less basic. Longer sentences link ideas and give opinions and plans, so you practice the connecting words that make speech flow.", cefr: "B2", tenses: ["present", "past", "future"], words: [13, 18], own: 3, core: 2,
+   info: "Longer sentences with linked ideas, opinions and plans.",
+   rule: "a fuller English sentence of 13 to 18 words with a subordinate clause (that, which, so that, although, before, after) that expresses an opinion, a plan, a wish, or a cause, using wider everyday vocabulary"},
+  {name: "Advanced", who: "For near-fluent speakers. Complex sentences with richer words, idioms and a more formal tone, so you can handle work, offices and subtle conversations the way Israelis do.", cefr: "C1", tenses: ["present", "past", "future"], words: [16, 24], own: 3, core: 3,
+   info: "Almost fluent: complex, natural speech with richer, idiomatic words.",
+   rule: "a complex, natural English sentence of 16 to 24 words with one or two subordinate clauses, richer and more precise vocabulary, and, where it fits, a common Hebrew idiom, a hypothetical (would / would have), or a more formal register, the way a near-fluent speaker talks"}
+];
+const levelNames = LEVELS.map(l => l.name);
+
 /* A topic's verbs = its own tagged verbs + the core verbs that fit it.
-   Levels widen the pool: 1 = most common verbs, 2 = common, 3 = all. */
+   Each level widens the pool to less common verbs (see LEVELS). */
 function buildTopic(t){
   const byTier = (a, b) => a.tier - b.tier;
   const own = VERB_DATA.filter(v => v.tags.includes(t.id)).sort(byTier);
   const core = t.id === 'core' || t.id === 'weather' ? [] :
     VERB_DATA.filter(v => v.tags[0] === 'core' && !own.includes(v) && (v.fits === '*' || v.fits.includes(t.id))).sort(byTier);
   const upTo = (arr, n, min) => { const a = arr.filter(v => v.tier <= n); return a.length >= min ? a : arr.slice(0, Math.max(min, a.length)); };
-  const levels = [1, 2, 3].map(n => {
-    const lv = {own: n === 3 ? own : upTo(own, n === 1 ? 2 : 3, 6), core: upTo(core, n, 10)};
+  const levels = LEVELS.map(L => {
+    const lv = {own: upTo(own, L.own, 6), core: upTo(core, L.core, 10)};
     const all = lv.own.concat(lv.core);
     all.own = lv.own; all.core = lv.core;
     return all;
@@ -26,7 +52,6 @@ function buildTopic(t){
 }
 const topics = TOPIC_INFO.map(buildTopic);
 const VERB_BINYAN = Object.fromEntries(VERB_DATA.map(v => [v.inf, v.binyan]));
-const levelNames = ["Basic", "Medium", "Hard"];
 
 /* ---------- binyan ---------- */
 const BINYANIM = {paal: ["Pa'al", "פָּעַל"], nifal: ["Nif'al", "נִפְעַל"], piel: ["Pi'el", "פִּעֵל"], hifil: ["Hif'il", "הִפְעִיל"], hitpael: ["Hitpa'el", "הִתְפַּעֵל"]};
@@ -52,15 +77,13 @@ function binyanTag(inf){
   s.appendChild(el('span', 'bhe', he));
   return s;
 }
-const levelRule = () => [
-  "a basic, conversational English sentence of 6 to 9 words with one simple clause and very common words",
-  "an everyday English sentence of 10 to 14 words that adds one extra detail, such as a reason, a time, or a condition (because, when, if)",
-  "a more complex English sentence of 16 to 24 words with one or two subordinate clauses (although, which, so that, after) and richer, more formal vocabulary"
-][level - 1];
+const levelRule = () => LEVELS[level - 1].rule;
+const levelTenses = () => LEVELS[level - 1].tenses;
 const persons = ["I", "you (masc.)", "you (fem.)", "he", "she", "we", "they"];
 const tenses = ["past", "present", "future"];
 const pickPerson = () => { const r = Math.random(); return r < 0.28 ? "I" : r < 0.46 ? "you (masc.)" : r < 0.64 ? "you (fem.)" : r < 0.78 ? "we" : r < 0.86 ? "he" : r < 0.93 ? "she" : "they"; };
-const pickTense = () => { const r = Math.random(); return r < 0.4 ? "past" : r < 0.7 ? "present" : "future"; };
+/* Picks a tense this level allows, keeping the usual mix: 40% past, 30% present, 30% future. */
+const pickTense = () => { const ok = levelTenses(); let t; do { const r = Math.random(); t = r < 0.4 ? "past" : r < 0.7 ? "present" : "future"; } while (!ok.includes(t)); return t; };
 
 /* Topics grouped for the dropdown and the home screen. Every topic id appears once. */
 const TOPIC_GROUPS = [

@@ -14,8 +14,12 @@ js/                   the app's code, one file per job (loaded in this order):
   speech-input.js     the answer box and the "Hold to talk" mic
   sentences.js        getting the next sentence (ready-made bank, or Claude)
   word-help.js        tapping a word in the English sentence
+  words.js            the master word list (data/words.json) and looking words up
+  storage.js          saves sessions and word progress (cloud on claude.ai, this browser elsewhere)
+  progress.js         word strengths, picking each sentence's words, level progress and unlocking
   grading.js          "Check my sentence" and the corrections
-  screens.js          topic menu, levels, moving between screens
+  history.js          practice sessions: the setup screen (category + level) and Session history
+  screens.js          level buttons, moving between screens, the Back button
   vocab.js            My vocab word list
   flashcards.js       flashcards with spaced repetition
   vocab-mic.js        the Speak buttons on "Add a word"
@@ -25,6 +29,8 @@ js/                   the app's code, one file per job (loaded in this order):
   main.js             connects every button to the code above, then starts the app
 data/
   verbs.json          the 500 verbs (from the "Hebrew verbs (500)" sheet)
+  words.json          every word with its permanent id, level and categories (made by tools/make-words.js)
+  word-ids.csv        each sheet word's id, to paste into an "id" column of the sheet
   topics.json         the 24 topics
   constitution.txt    the rules Claude follows when it writes a sentence
   bank/
@@ -34,6 +40,8 @@ data/
   binyan-models.json  each binyan's pattern with the root פ-ע-ל (same tool, --models)
   roots.json          the root (שורש) of every verb (same tool, --roots)
 tools/
+  make-words.js       builds data/words.json from your word sheet (download it as .xlsx, then:
+                      node tools/make-words.js "Hebrew words (all types).xlsx"). Keeps every id.
   make-conjugations.js  asks Claude for the conjugation tables, checks them, saves them
 local/
   server.js           helper for running the app on your own computer

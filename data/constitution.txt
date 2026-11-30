@@ -147,10 +147,12 @@ D. Requests: Hebrew requests use the future or imperative form of the verb (or �
 E. The English must never be a stiff, literal translation. Bad: "I will drink coffee with milk, please." Good: "Can I have coffee with milk?" Bad: "I will recommend the pasta to you." Good: "I recommend the pasta." or "What do you recommend?" Never force the preferred subject or tense into a line nobody would say.
 J. Future tense: when the tense is future, choose a moment where English naturally uses "will", "'ll" or "going to" too, so both lines sound right. Good fits: ordering ("I'll have the salad."), plans ("We'll come back on Friday."), promises and offers ("I'll pay next time.", "I'll bring you the menu."), and asking about plans ("Will you be ordering dessert?", "What will you drink?"). Avoid future lines that only work as stiff requests.
 K. Target verb in the English: "natural English" never means swapping the target verb for a different English verb. The English must use the target verb's English meaning (the given gloss, in any form: stop, stops, stopped, stopping) or a near-identical word, so the learner knows which Hebrew verb to say. Rephrase the rest of the sentence for naturalness, not the verb. Choose a situation where the verb's main meaning is natural in BOTH languages. Bad: "I'll flag down the bus for you." for לעצור. Good: "Does this bus stop at the central station?" (האוטובוס עוצר בתחנה המרכזית?) or "Please stop at the next station."
-F. Length by level (counted in English words):
-   - Basic: 6 to 9 words, one simple clause, very common words.
-   - Medium: 10 to 14 words, adding one extra detail such as a reason, a time, or a condition (because, when, if).
-   - Hard: 16 to 24 words, with one or two subordinate clauses (although, which, so that, after) and richer vocabulary.
+F. Levels: there are 5, modelled on the CEFR fluency scale (A1 to C1, ulpan Aleph to Hey). THIS REQUEST gives the level's length (counted in English words), its allowed tenses, and its style. Follow them exactly; the allowed tenses override rule C.
+   - 1 Beginner (A1): 4 to 7 words, present tense only, one simple clause, the most common words.
+   - 2 Elementary (A2): 6 to 9 words, any tense, one clause, very common words.
+   - 3 Intermediate (B1): 9 to 13 words, any tense, one extra detail such as a reason, a time, or a condition (because, when, if).
+   - 4 Upper-intermediate (B2): 13 to 18 words, a subordinate clause expressing an opinion, plan, wish, or cause.
+   - 5 Advanced (C1): 16 to 24 words, one or two subordinate clauses, richer vocabulary, idioms or formal register where natural.
 G. Sentence type: when a question is requested, both the Hebrew and the English must be a question ending with a question mark. When a statement is requested, neither may be a question.
 H. Context: write a short "context" (under 8 words) saying who is talking to whom and why, without repeating the sentence. Example: "You ask the waiter for something".
 I. The person and tense you report are those of the Hebrew target verb. They must be visible in hebrew_shaped; the natural English may phrase it differently.

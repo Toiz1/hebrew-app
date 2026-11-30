@@ -4,47 +4,27 @@
    Home, Practice, My vocab and Tsav Rishon screens.
    ============================================================ */
 
-function chooseTopic(id){
-  if (id === topicId) return;
-  if (listening) { pressing = false; micToggle(); }
-  topicId = id;
-  renderChips();
-  renderList();
-  if (hasItem) nextItem(); else resetItem();
-}
-function renderChips(){
-  const sel = $('topicSel');
-  sel.textContent = '';
-  TOPIC_GROUPS.forEach(([label, ids]) => {
-    const g = document.createElement('optgroup');
-    g.label = label;
-    ids.forEach(id => {
-      const tp = topics.find(t => t.id === id);
-      if (!tp) return;
-      const o = document.createElement('option');
-      o.value = tp.id;
-      o.textContent = tp.name;
-      g.appendChild(o);
-    });
-    sel.appendChild(g);
-  });
-  sel.value = topicId;
-}
 function renderLevels(){
   const box = $('levels');
   box.textContent = '';
-  [1, 2, 3].forEach(n => {
-    const b = el('button', n === level ? 'active' : '', n + ' · ' + levelNames[n - 1]);
-    b.onclick = () => {
-      if (n === level) return;
-      if (listening) { pressing = false; micToggle(); }
-      level = n;
-      renderLevels();
-      renderList();
-      if (hasItem) nextItem(curVerb); else resetItem();
-    };
+  const open = unlockedLevel(); /* the same in every category */
+  LEVELS.forEach((L, i) => {
+    const n = i + 1, locked = n > open;
+    const b = el('button', (n === level ? 'active' : '') + (locked ? ' locked' : ''), String(n));
+    b.appendChild(el('span', 'lvName', L.cefr));
+    b.title = `Level ${n} · ${L.cefr}` + (locked ? ' (locked)' : '');
+    b.onclick = () => { level = n; renderLevels(); renderSetupSummary(); };
     box.appendChild(b);
   });
+  const L = LEVELS[level - 1];
+  $('levelInfo').textContent = '';
+  $('levelInfo').appendChild(el('b', '', `Level ${level} · ${L.cefr}`));
+  $('levelInfo').appendChild(el('div', '', L.who));
+  renderLevelProgress();
+  /* a locked level can be looked at, not practiced */
+  const locked = level > open;
+  $('startSession').disabled = locked;
+  $('startSession').textContent = locked ? `Locked: know ${Math.round(LEVEL_UP * 100)}% of the Level ${open} words first` : 'Start session';
 }
 function renderList(){
   $('listTitle').textContent = topic().name + ' · Level ' + level + ' (' + verbsNow().length + ' verbs)';
@@ -104,8 +84,24 @@ function renderGender(){
 
 /* ---------- main tabs ---------- */
 /* One way to each place: home has the three choices, every other screen has a Home button. */
-const SCREEN_TITLES = {verbs: 'Practice', vocab: 'My vocab', shon: 'Tsav Rishon', binyan: 'Binyanim'};
+const SCREEN_TITLES = {setup: 'New session', verbs: 'Practice', history: 'Session history', vocab: 'My vocab', shon: 'Tsav Rishon', binyan: 'Binyanim'};
+let mainNow = 'home'; /* the screen showing now */
+/* Where the Back button goes from each screen (anything not listed goes Home). */
+function backTarget(){
+  if (mainNow === 'verbs') return 'setup';
+  if (mainNow === 'history') return histReturn === 'ended' ? 'home' : histView && histReturn !== 'verbs' ? 'historyList' : histReturn;
+  return 'home';
+}
+function goBack(){
+  const t = backTarget();
+  if (t === 'historyList') { histView = null; renderHistory(); window.scrollTo({top: 0}); syncBack(); return; }
+  if (t === 'setup') { renderTopics(); renderLevels(); }
+  showMain(t);
+}
+const BACK_NAMES = {home: 'Home', setup: 'Setup', verbs: 'Practice', historyList: 'All sessions'};
+function syncBack(){ $('backHome').innerHTML = '&#8249; ' + BACK_NAMES[backTarget()]; }
 function showMain(m){
+  mainNow = m;
   if (m === 'home') fcReturn = false;
   if (listening) { pressing = false; micToggle(); }
   if (vRec) { try { vRec.stop(); } catch (_) {} }
@@ -114,7 +110,10 @@ function showMain(m){
   $('vocabSection').style.display = m === 'vocab' ? '' : 'none';
   $('shonSection').style.display = m === 'shon' ? '' : 'none';
   $('binyanSection').style.display = m === 'binyan' ? '' : 'none';
+  $('setupSection').style.display = m === 'setup' ? '' : 'none';
+  $('historySection').style.display = m === 'history' ? '' : 'none';
   $('topbar').hidden = m === 'home';
   $('topTitle').textContent = SCREEN_TITLES[m] || '';
+  syncBack();
   window.scrollTo({top: 0});
 }

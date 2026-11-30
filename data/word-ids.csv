@@ -1,0 +1,1689 @@
+id,type,Hebrew,With vowels,English
+v001,verb,להיות,לִהְיוֹת,to be
+v002,verb,לעשות,לַעֲשׂוֹת,to do / make
+v003,verb,לרצות,לִרְצוֹת,to want
+v004,verb,לדעת,לָדַעַת,to know
+v005,verb,לומר,לוֹמַר,to say
+v006,verb,להגיד,לְהַגִּיד,to say / tell
+v007,verb,לחשוב,לַחְשׁוֹב,to think
+v008,verb,לדבר,לְדַבֵּר,to talk / speak
+v009,verb,ללכת,לָלֶכֶת,to go / walk
+v010,verb,לבוא,לָבוֹא,to come
+v011,verb,לראות,לִרְאוֹת,to see
+v012,verb,לשמוע,לִשְׁמוֹעַ,to hear
+v013,verb,לתת,לָתֵת,to give
+v014,verb,לקחת,לָקַחַת,to take
+v015,verb,לאהוב,לֶאֱהוֹב,to love / like
+v016,verb,להבין,לְהָבִין,to understand
+v017,verb,לחכות,לְחַכּוֹת,to wait
+v018,verb,לעזור,לַעֲזוֹר,to help
+v019,verb,לצאת,לָצֵאת,to go out / leave
+v020,verb,לחזור,לַחֲזוֹר,to come back / return
+v021,verb,לשים,לָשִׂים,to put
+v022,verb,לאכול,לֶאֱכוֹל,to eat
+v023,verb,לשתות,לִשְׁתּוֹת,to drink
+v024,verb,לישון,לִישׁוֹן,to sleep
+v025,verb,לקום,לָקוּם,to get up
+v026,verb,לשבת,לָשֶׁבֶת,to sit
+v027,verb,לעמוד,לַעֲמוֹד,to stand
+v028,verb,לעבוד,לַעֲבוֹד,to work
+v029,verb,ללמוד,לִלְמוֹד,to learn / study
+v030,verb,לקנות,לִקְנוֹת,to buy
+v031,verb,לשלם,לְשַׁלֵּם,to pay
+v032,verb,להרגיש,לְהַרְגִּישׁ,to feel
+v033,verb,לנסות,לְנַסּוֹת,to try
+v034,verb,להתחיל,לְהַתְחִיל,to start
+v035,verb,לגמור,לִגְמוֹר,to finish
+v036,verb,לסיים,לְסַיֵּם,to finish / end
+v037,verb,לשאול,לִשְׁאוֹל,to ask (a question)
+v038,verb,לבקש,לְבַקֵּשׁ,to ask for / request
+v039,verb,לענות,לַעֲנוֹת,to answer
+v040,verb,לקרוא,לִקְרוֹא,to read / call
+v041,verb,לכתוב,לִכְתּוֹב,to write
+v042,verb,להכיר,לְהַכִּיר,to know (someone) / get to know
+v043,verb,לזכור,לִזְכּוֹר,to remember
+v044,verb,לשכוח,לִשְׁכּוֹחַ,to forget
+v045,verb,למצוא,לִמְצוֹא,to find
+v046,verb,לחפש,לְחַפֵּשׂ,to look for
+v047,verb,לקבל,לְקַבֵּל,to receive / get
+v048,verb,לשלוח,לִשְׁלוֹחַ,to send
+v049,verb,להביא,לְהָבִיא,to bring
+v050,verb,לפתוח,לִפְתּוֹחַ,to open
+v051,verb,לסגור,לִסְגּוֹר,to close
+v052,verb,להיכנס,לְהִיכָּנֵס,to enter / come in
+v053,verb,להגיע,לְהַגִּיעַ,to arrive / reach
+v054,verb,לנסוע,לִנְסוֹעַ,to travel / drive
+v055,verb,לטוס,לָטוּס,to fly
+v056,verb,לרוץ,לָרוּץ,to run
+v057,verb,לשחק,לְשַׂחֵק,to play
+v058,verb,לשיר,לָשִׁיר,to sing
+v059,verb,לצחוק,לִצְחוֹק,to laugh
+v060,verb,לבכות,לִבְכּוֹת,to cry
+v061,verb,לחיות,לִחְיוֹת,to live (be alive)
+v062,verb,לגור,לָגוּר,to live (reside)
+v063,verb,למות,לָמוּת,to die
+v064,verb,לפחד,לְפַחֵד,to be afraid
+v065,verb,לקוות,לְקַוּוֹת,to hope
+v066,verb,להאמין,לְהַאֲמִין,to believe
+v067,verb,להצליח,לְהַצְלִיחַ,to succeed
+v068,verb,להחליט,לְהַחְלִיט,to decide
+v069,verb,להסכים,לְהַסְכִּים,to agree
+v070,verb,להשאיר,לְהַשְׁאִיר,to leave (something)
+v071,verb,לעזוב,לַעֲזוֹב,to leave (a place or person)
+v072,verb,להישאר,לְהִישָּׁאֵר,to stay
+v073,verb,להתקשר,לְהִתְקַשֵּׁר,to call (on the phone)
+v074,verb,לספר,לְסַפֵּר,to tell (a story)
+v075,verb,להסביר,לְהַסְבִּיר,to explain
+v076,verb,ללמד,לְלַמֵּד,to teach
+v077,verb,להראות,לְהַרְאוֹת,to show
+v078,verb,להיראות,לְהֵירָאוֹת,to look / seem
+v079,verb,לשנות,לְשַׁנּוֹת,to change (something)
+v080,verb,לבחור,לִבְחוֹר,to choose
+v081,verb,להזמין,לְהַזְמִין,to order / invite
+v082,verb,לבשל,לְבַשֵּׁל,to cook
+v083,verb,לנקות,לְנַקּוֹת,to clean
+v084,verb,להתלבש,לְהִתְלַבֵּשׁ,to get dressed
+v085,verb,ללבוש,לִלְבּוֹשׁ,to wear
+v086,verb,להתקלח,לְהִתְקַלֵּחַ,to shower
+v087,verb,לרחוץ,לִרְחוֹץ,to wash
+v088,verb,לכבס,לְכַבֵּס,to do laundry
+v089,verb,לנוח,לָנוּחַ,to rest
+v090,verb,להתעורר,לְהִתְעוֹרֵר,to wake up
+v091,verb,להירדם,לְהֵירָדֵם,to fall asleep
+v092,verb,לפגוש,לִפְגּוֹשׁ,to meet
+v093,verb,להיפגש,לְהִיפָּגֵשׁ,to meet up
+v094,verb,לבקר,לְבַקֵּר,to visit
+v095,verb,לטייל,לְטַיֵּל,to travel / go on a trip
+v096,verb,לנהוג,לִנְהוֹג,to drive
+v097,verb,לחנות,לַחֲנוֹת,to park
+v098,verb,לעלות,לַעֲלוֹת,to go up / cost
+v099,verb,לרדת,לָרֶדֶת,to go down
+v100,verb,לעבור,לַעֲבוֹר,to pass / move
+v101,verb,לשמור,לִשְׁמוֹר,to keep / guard
+v102,verb,להחזיק,לְהַחְזִיק,to hold
+v103,verb,לאבד,לְאַבֵּד,to lose
+v104,verb,להפסיד,לְהַפְסִיד,to lose (a game) / miss out
+v105,verb,לנצח,לְנַצֵּחַ,to win
+v106,verb,לזכות,לִזְכּוֹת,to win (a prize)
+v107,verb,להרוויח,לְהַרְוִיחַ,to earn
+v108,verb,לחסוך,לַחְסוֹךְ,to save (money)
+v109,verb,לבזבז,לְבַזְבֵּז,to waste
+v110,verb,למכור,לִמְכּוֹר,to sell
+v111,verb,להחזיר,לְהַחְזִיר,to give back / return (something)
+v112,verb,להוריד,לְהוֹרִיד,to take down / remove
+v113,verb,להרים,לְהָרִים,to lift
+v114,verb,לסחוב,לִסְחוֹב,to carry / drag
+v115,verb,להעביר,לְהַעֲבִיר,to pass / transfer
+v116,verb,להוסיף,לְהוֹסִיף,to add
+v117,verb,להדליק,לְהַדְלִיק,to turn on / light
+v118,verb,לכבות,לְכַבּוֹת,to turn off / put out
+v119,verb,לצלם,לְצַלֵּם,to take a photo
+v120,verb,להדפיס,לְהַדְפִּיס,to print
+v121,verb,לתקן,לְתַקֵּן,to fix
+v122,verb,לשבור,לִשְׁבּוֹר,to break
+v123,verb,להישבר,לְהִישָּׁבֵר,to get broken
+v124,verb,לבנות,לִבְנוֹת,to build
+v125,verb,לצייר,לְצַיֵּר,to draw
+v126,verb,לתכנן,לְתַכְנֵן,to plan
+v127,verb,לארגן,לְאַרְגֵּן,to organize
+v128,verb,להכין,לְהָכִין,to prepare
+v129,verb,להתכונן,לְהִתְכּוֹנֵן,to get ready
+v130,verb,לחגוג,לַחְגּוֹג,to celebrate
+v131,verb,להתפלל,לְהִתְפַּלֵּל,to pray
+v132,verb,לברך,לְבָרֵךְ,to bless / make a bracha
+v133,verb,להודות,לְהוֹדוֹת,to thank / admit
+v134,verb,להתנצל,לְהִתְנַצֵּל,to apologize
+v135,verb,לסלוח,לִסְלוֹחַ,to forgive
+v136,verb,להבטיח,לְהַבְטִיחַ,to promise
+v137,verb,לשקר,לְשַׁקֵּר,to lie
+v138,verb,להתווכח,לְהִתְוַכֵּחַ,to argue
+v139,verb,לריב,לָרִיב,to fight / quarrel
+v140,verb,להתחתן,לְהִתְחַתֵּן,to get married
+v141,verb,להתגרש,לְהִתְגָּרֵשׁ,to get divorced
+v142,verb,להיוולד,לְהִיוָּלֵד,to be born
+v143,verb,לגדול,לִגְדּוֹל,to grow up
+v144,verb,לגדל,לְגַדֵּל,to raise
+v145,verb,לחלות,לַחֲלוֹת,to get sick
+v146,verb,להבריא,לְהַבְרִיא,to get well
+v147,verb,לכאוב,לִכְאוֹב,to hurt
+v148,verb,לבדוק,לִבְדּוֹק,to check
+v149,verb,לטפל,לְטַפֵּל,to take care of / treat
+v150,verb,לדאוג,לִדְאוֹג,to worry / take care
+v151,verb,להתרגל,לְהִתְרַגֵּל,to get used to
+v152,verb,להתגעגע,לְהִתְגַּעְגֵּעַ,to miss (someone)
+v153,verb,לשנוא,לִשְׂנוֹא,to hate
+v154,verb,לכעוס,לִכְעוֹס,to be angry
+v155,verb,להתרגש,לְהִתְרַגֵּשׁ,to get excited / moved
+v156,verb,להירגע,לְהֵירָגַע,to calm down
+v157,verb,להרגיע,לְהַרְגִּיעַ,to calm (someone)
+v158,verb,להפריע,לְהַפְרִיעַ,to bother / interrupt
+v159,verb,להתעניין,לְהִתְעַנְיֵן,to be interested
+v160,verb,להשתעמם,לְהִשְׁתַּעֲמֵם,to be bored
+v161,verb,להתבייש,לְהִתְבַּיֵּשׁ,to be embarrassed / ashamed
+v162,verb,להיזהר,לְהִיזָּהֵר,to be careful
+v163,verb,להזהיר,לְהַזְהִיר,to warn
+v164,verb,לסמוך,לִסְמוֹךְ,to rely on / trust
+v165,verb,להתכוון,לְהִתְכַּוֵּן,to mean / intend
+v166,verb,להציע,לְהַצִּיעַ,to offer / suggest
+v167,verb,להמליץ,לְהַמְלִיץ,to recommend
+v168,verb,להעדיף,לְהַעֲדִיף,to prefer
+v169,verb,להשוות,לְהַשְׁווֹת,to compare
+v170,verb,להמשיך,לְהַמְשִׁיךְ,to continue
+v171,verb,להפסיק,לְהַפְסִיק,to stop (doing something)
+v172,verb,לעצור,לַעֲצוֹר,to stop (moving) / arrest
+v173,verb,לבטל,לְבַטֵּל,to cancel
+v174,verb,לדחות,לִדְחוֹת,to postpone / reject
+v175,verb,להקדים,לְהַקְדִּים,to be early
+v176,verb,לאחר,לְאַחֵר,to be late
+v177,verb,להספיק,לְהַסְפִּיק,to manage (in time) / be enough
+v178,verb,למהר,לְמַהֵר,to hurry
+v179,verb,להתעכב,לְהִתְעַכֵּב,to be delayed
+v180,verb,לנחות,לִנְחוֹת,to land
+v181,verb,להמריא,לְהַמְרִיא,to take off
+v182,verb,להתקדם,לְהִתְקַדֵּם,to make progress / move forward
+v183,verb,להתקרב,לְהִתְקָרֵב,to come closer
+v184,verb,להתרחק,לְהִתְרַחֵק,to move away
+v185,verb,להזיז,לְהָזִיז,to move (something)
+v186,verb,לזוז,לָזוּז,to move (oneself)
+v187,verb,לקפוץ,לִקְפּוֹץ,to jump
+v188,verb,ליפול,לִיפּוֹל,to fall
+v189,verb,לשכב,לִשְׁכַּב,to lie down
+v190,verb,לשחות,לִשְׂחוֹת,to swim
+v191,verb,לרקוד,לִרְקוֹד,to dance
+v192,verb,לנגן,לְנַגֵּן,to play (music)
+v193,verb,לצפות,לְצַפּוֹת,to watch / expect
+v194,verb,להקשיב,לְהַקְשִׁיב,to listen
+v195,verb,להסתכל,לְהִסְתַּכֵּל,to look
+v196,verb,לגלות,לְגַלּוֹת,to discover / reveal
+v197,verb,להחביא,לְהַחְבִּיא,to hide (something)
+v198,verb,להתחבא,לְהִתְחַבֵּא,to hide (oneself)
+v199,verb,לנשק,לְנַשֵּׁק,to kiss
+v200,verb,לחבק,לְחַבֵּק,to hug
+v201,verb,לגעת,לָגַעַת,to touch
+v202,verb,להרביץ,לְהַרְבִּיץ,to hit
+v203,verb,לדחוף,לִדְחוֹף,to push
+v204,verb,למשוך,לִמְשׁוֹךְ,to pull / withdraw
+v205,verb,לזרוק,לִזְרוֹק,to throw
+v206,verb,לתפוס,לִתְפּוֹס,to catch
+v207,verb,לחתוך,לַחְתּוֹךְ,to cut
+v208,verb,לקפל,לְקַפֵּל,to fold
+v209,verb,לסדר,לְסַדֵּר,to arrange / tidy
+v210,verb,לשטוף,לִשְׁטוֹף,"to rinse / wash (dishes, floor)"
+v211,verb,לייבש,לְיַבֵּשׁ,to dry
+v212,verb,להשקות,לְהַשְׁקוֹת,to water
+v213,verb,לאפות,לֶאֱפוֹת,to bake
+v214,verb,לטגן,לְטַגֵּן,to fry
+v215,verb,לחמם,לְחַמֵּם,to heat up
+v216,verb,לקרר,לְקָרֵר,to cool / chill
+v217,verb,לטעום,לִטְעוֹם,to taste
+v218,verb,להגיש,לְהַגִּישׁ,to serve / hand in
+v219,verb,לחלק,לְחַלֵּק,to divide / hand out
+v220,verb,לשתף,לְשַׁתֵּף,to share
+v221,verb,להשתתף,לְהִשְׁתַּתֵּף,to participate
+v222,verb,להצטרף,לְהִצְטָרֵף,to join
+v223,verb,להירשם,לְהֵירָשֵׁם,to sign up / register
+v224,verb,להתאמן,לְהִתְאַמֵּן,to work out / train
+v225,verb,לתרגל,לְתַרְגֵּל,to practice
+v226,verb,לשנן,לְשַׁנֵּן,to memorize
+v227,verb,להיבחן,לְהִיבָּחֵן,to take an exam
+v228,verb,לנצל,לְנַצֵּל,to take advantage of / use
+v229,verb,להשתמש,לְהִשְׁתַּמֵּשׁ,to use
+v230,verb,להפעיל,לְהַפְעִיל,to operate / turn on
+v231,verb,לחבר,לְחַבֵּר,to connect / add up
+v232,verb,להתחבר,לְהִתְחַבֵּר,to connect / log in
+v233,verb,לטעון,לִטְעוֹן,to claim
+v234,verb,להטעין,לְהַטְעִין,to charge (a device)
+v235,verb,להעלות,לְהַעֲלוֹת,to raise / upload
+v236,verb,לנהל,לְנַהֵל,to manage
+v237,verb,לפטר,לְפַטֵּר,to fire (from a job)
+v238,verb,להתפטר,לְהִתְפַּטֵּר,to resign
+v239,verb,להעסיק,לְהַעֲסִיק,to employ
+v240,verb,לשכור,לִשְׂכּוֹר,to rent / hire
+v241,verb,להשכיר,לְהַשְׂכִּיר,to rent out
+v242,verb,לגייס,לְגַיֵּס,to recruit / raise (money)
+v243,verb,להתגייס,לְהִתְגַּיֵּס,to enlist
+v244,verb,לשרת,לְשָׁרֵת,to serve
+v245,verb,להגן,לְהָגֵן,to protect / defend
+v246,verb,לתקוף,לִתְקוֹף,to attack
+v247,verb,לברוח,לִבְרוֹחַ,to run away / escape
+v248,verb,לרדוף,לִרְדּוֹף,to chase
+v249,verb,להציל,לְהַצִּיל,to save / rescue
+v250,verb,לעקוב,לַעֲקוֹב,to follow / track
+v251,verb,להוביל,לְהוֹבִיל,to lead
+v252,verb,להצביע,לְהַצְבִּיעַ,to vote / point
+v253,verb,להחליף,לְהַחְלִיף,to change / swap / exchange
+v254,verb,לספור,לִסְפּוֹר,to count
+v255,verb,לחשב,לְחַשֵּׁב,to calculate
+v256,verb,למדוד,לִמְדּוֹד,to measure / try on
+v257,verb,לשקול,לִשְׁקוֹל,to weigh / consider
+v258,verb,לבחון,לִבְחוֹן,to examine / test
+v259,verb,להוכיח,לְהוֹכִיחַ,to prove
+v260,verb,להאשים,לְהַאֲשִׁים,to blame / accuse
+v261,verb,להתלונן,לְהִתְלוֹנֵן,to complain
+v262,verb,לסבול,לִסְבּוֹל,to suffer
+v263,verb,להעריך,לְהַעֲרִיךְ,to appreciate / estimate
+v264,verb,לכבד,לְכַבֵּד,to respect / honor
+v265,verb,להעליב,לְהַעֲלִיב,to insult
+v266,verb,להיעלב,לְהֵיעָלֵב,to be offended
+v267,verb,לצעוק,לִצְעוֹק,to shout
+v268,verb,ללחוש,לִלְחוֹשׁ,to whisper
+v269,verb,לשתוק,לִשְׁתּוֹק,to be quiet
+v270,verb,להזכיר,לְהַזְכִּיר,to remind / mention
+v271,verb,להיזכר,לְהִיזָּכֵר,to remember / recall
+v272,verb,להודיע,לְהוֹדִיעַ,to announce / inform
+v273,verb,לפרסם,לְפַרְסֵם,to publish / advertise
+v274,verb,לקרות,לִקְרוֹת,to happen
+v275,verb,להיגמר,לְהִיגָּמֵר,to run out / end
+v276,verb,להיפתח,לְהִיפָּתַח,to open (itself)
+v277,verb,להיסגר,לְהִיסָּגֵר,to close (itself)
+v278,verb,להתמלא,לְהִתְמַלֵּא,to fill up
+v279,verb,למלא,לְמַלֵּא,to fill / fill in
+v280,verb,לרוקן,לְרוֹקֵן,to empty
+v281,verb,להתקלקל,לְהִתְקַלְקֵל,to break down
+v282,verb,לקלקל,לְקַלְקֵל,to spoil / ruin
+v283,verb,להשתפר,לְהִשְׁתַּפֵּר,to improve (get better)
+v284,verb,לשפר,לְשַׁפֵּר,to improve (something)
+v285,verb,להתפתח,לְהִתְפַּתֵּחַ,to develop (itself)
+v286,verb,לפתח,לְפַתֵּחַ,to develop (something)
+v287,verb,לגרום,לִגְרוֹם,to cause
+v288,verb,להשפיע,לְהַשְׁפִּיעַ,to influence
+v289,verb,להצטער,לְהִצְטַעֵר,to be sorry
+v290,verb,להתחרט,לְהִתְחָרֵט,to regret
+v291,verb,לוותר,לְוַתֵּר,to give up / let go
+v292,verb,להתייאש,לְהִתְיָאֵשׁ,to despair
+v293,verb,להתמודד,לְהִתְמוֹדֵד,to cope
+v294,verb,להתגבר,לְהִתְגַּבֵּר,to overcome
+v295,verb,להיכשל,לְהִיכָּשֵׁל,to fail
+v296,verb,להתאמץ,לְהִתְאַמֵּץ,to make an effort
+v297,verb,להשתדל,לְהִשְׁתַּדֵּל,to try hard
+v298,verb,להתרכז,לְהִתְרַכֵּז,to concentrate
+v299,verb,להתבלבל,לְהִתְבַּלְבֵּל,to get confused
+v300,verb,לבלבל,לְבַלְבֵּל,to confuse
+v301,verb,להפתיע,לְהַפְתִּיעַ,to surprise
+v302,verb,להתפלא,לְהִתְפַּלֵּא,to be surprised
+v303,verb,להתלהב,לְהִתְלַהֵב,to get enthusiastic
+v304,verb,להתאכזב,לְהִתְאַכְזֵב,to be disappointed
+v305,verb,לאכזב,לְאַכְזֵב,to disappoint
+v306,verb,לקנא,לְקַנֵּא,to be jealous
+v307,verb,לרחם,לְרַחֵם,to pity
+v308,verb,לשמוח,לִשְׂמוֹחַ,to be happy
+v309,verb,ליהנות,לֵיהָנוֹת,to enjoy
+v310,verb,לבלות,לְבַלּוֹת,to have a good time / spend time
+v311,verb,להשתזף,לְהִשְׁתַּזֵּף,to sunbathe
+v312,verb,לנשום,לִנְשׁוֹם,to breathe
+v313,verb,להשתעל,לְהִשְׁתַּעֵל,to cough
+v314,verb,להתעטש,לְהִתְעַטֵּשׁ,to sneeze
+v315,verb,להקיא,לְהָקִיא,to vomit
+v316,verb,להתעלף,לְהִתְעַלֵּף,to faint
+v317,verb,לדמם,לְדַמֵּם,to bleed
+v318,verb,להיפצע,לְהִיפָּצַע,to get hurt
+v319,verb,להתרסק,לְהִתְרַסֵּק,to crash
+v320,verb,להרוג,לַהֲרוֹג,to kill
+v321,verb,לגנוב,לִגְנוֹב,to steal
+v322,verb,לשפוט,לִשְׁפּוֹט,to judge
+v323,verb,לפסוק,לִפְסוֹק,to rule (a decision)
+v324,verb,להרשות,לְהַרְשׁוֹת,to allow
+v325,verb,לאסור,לֶאֱסוֹר,to forbid
+v326,verb,לאפשר,לְאַפְשֵׁר,to enable / allow
+v327,verb,למנוע,לִמְנוֹעַ,to prevent
+v328,verb,לחייב,לְחַיֵּב,to oblige / charge
+v329,verb,להתחייב,לְהִתְחַיֵּב,to commit
+v330,verb,להסתדר,לְהִסְתַּדֵּר,to manage / get along
+v331,verb,להסתובב,לְהִסְתּוֹבֵב,to turn around / wander
+v332,verb,לסובב,לְסוֹבֵב,to turn (something)
+v333,verb,לפנות,לְפַנּוֹת,to turn / clear / approach
+v334,verb,להפנות,לְהַפְנוֹת,to refer / direct
+v335,verb,להתפנות,לְהִתְפַּנּוֹת,to become free
+v336,verb,לצלצל,לְצַלְצֵל,to ring
+v337,verb,לשלוט,לִשְׁלוֹט,to control
+v338,verb,לכוון,לְכַוֵּן,to aim / direct
+v339,verb,לנווט,לְנַוֵּט,to navigate
+v340,verb,להתמצא,לְהִתְמַצֵּא,to find one's way
+v341,verb,ללוות,לְלַוּוֹת,to accompany
+v342,verb,להלוות,לְהַלְווֹת,to lend (money)
+v343,verb,להשאיל,לְהַשְׁאִיל,to lend (an item)
+v344,verb,לדרוש,לִדְרוֹשׁ,to demand
+v345,verb,לסרב,לְסָרֵב,to refuse
+v346,verb,לקבוע,לִקְבּוֹעַ,to set / decide / schedule
+v347,verb,לתאם,לְתַאֵם,to coordinate
+v348,verb,לאשר,לְאַשֵּׁר,to approve / confirm
+v349,verb,להבהיר,לְהַבְהִיר,to clarify
+v350,verb,לפרש,לְפָרֵשׁ,to interpret
+v351,verb,לתרגם,לְתַרְגֵּם,to translate
+v352,verb,לצטט,לְצַטֵּט,to quote
+v353,verb,לסכם,לְסַכֵּם,to summarize
+v354,verb,לחקור,לַחְקוֹר,to research / investigate
+v355,verb,לנתח,לְנַתֵּחַ,to analyze / operate on
+v356,verb,להסיק,לְהַסִּיק,to conclude
+v357,verb,להבחין,לְהַבְחִין,to notice / distinguish
+v358,verb,להתבונן,לְהִתְבּוֹנֵן,to observe
+v359,verb,לחוש,לָחוּשׁ,to sense
+v360,verb,להריח,לְהָרִיחַ,to smell
+v361,verb,להשמיע,לְהַשְׁמִיעַ,to play (a sound) / voice
+v362,verb,להקליט,לְהַקְלִיט,to record
+v363,verb,לערוך,לַעֲרוֹךְ,to edit / arrange / hold (an event)
+v364,verb,לקשט,לְקַשֵּׁט,to decorate
+v365,verb,לצבוע,לִצְבּוֹעַ,to paint / color
+v366,verb,לתלות,לִתְלוֹת,to hang
+v367,verb,לפרק,לְפָרֵק,to take apart
+v368,verb,להרכיב,לְהַרְכִּיב,to assemble / put on (glasses)
+v369,verb,להתנתק,לְהִתְנַתֵּק,to disconnect / log out
+v370,verb,לארוז,לֶאֱרוֹז,to pack
+v371,verb,להכניס,לְהַכְנִיס,to put in / let in
+v372,verb,להוציא,לְהוֹצִיא,to take out / spend
+v373,verb,להתקבל,לְהִתְקַבֵּל,to be accepted
+v374,verb,להתנדב,לְהִתְנַדֵּב,to volunteer
+v375,verb,לתרום,לִתְרוֹם,to donate / contribute
+v376,verb,לשמח,לְשַׂמֵּחַ,to make happy
+v377,verb,לנחם,לְנַחֵם,to comfort
+v378,verb,לעודד,לְעוֹדֵד,to encourage
+v379,verb,לשכנע,לְשַׁכְנֵעַ,to persuade
+v380,verb,לרמות,לְרַמּוֹת,to cheat
+v381,verb,להצחיק,לְהַצְחִיק,to make laugh
+v382,verb,לדפוק,לִדְפּוֹק,to knock
+v383,verb,להתייחס,לְהִתְיַחֵס,to relate to / treat
+v384,verb,להתנהג,לְהִתְנַהֵג,to behave
+v385,verb,להתאים,לְהַתְאִים,to fit / suit
+v386,verb,להתלבט,לְהִתְלַבֵּט,to be undecided
+v387,verb,להעז,לְהָעֵז,to dare
+v388,verb,לנחש,לְנַחֵשׁ,to guess
+v389,verb,לדמיין,לְדַמְיֵן,to imagine
+v390,verb,לחלום,לַחֲלוֹם,to dream
+v391,verb,לזהות,לְזַהוֹת,to identify / recognize
+v392,verb,להתברר,לְהִתְבָּרֵר,to turn out
+v393,verb,להתפרסם,לְהִתְפַּרְסֵם,to become famous / be published
+v394,verb,להצטיין,לְהִצְטַיֵּן,to excel
+v395,verb,להתחרות,לְהִתְחָרוֹת,to compete
+v396,verb,להדריך,לְהַדְרִיךְ,to guide / instruct
+v397,verb,להופיע,לְהוֹפִיעַ,to appear / perform
+v398,verb,להיעלם,לְהֵיעָלֵם,to disappear
+v399,verb,להשתנות,לְהִשְׁתַּנּוֹת,to change (itself)
+v400,verb,להתאהב,לְהִתְאַהֵב,to fall in love
+v401,verb,להיפרד,לְהִיפָּרֵד,to say goodbye / break up
+v402,verb,לחבב,לְחַבֵּב,to like (someone)
+v403,verb,להעריץ,לְהַעֲרִיץ,to admire
+v404,verb,לשבח,לְשַׁבֵּחַ,to praise
+v405,verb,להחמיא,לְהַחְמִיא,to compliment
+v406,verb,להתייעץ,לְהִתְיָעֵץ,to consult
+v407,verb,לייעץ,לְיַעֵץ,to advise
+v408,verb,לקיים,לְקַיֵּם,to keep (a promise) / hold
+v409,verb,להתקיים,לְהִתְקַיֵּם,to take place
+v410,verb,להתארח,לְהִתְאָרֵחַ,to be a guest
+v411,verb,לארח,לְאָרֵחַ,to host
+v412,verb,להרוס,לַהֲרוֹס,to destroy
+v413,verb,לשרוף,לִשְׂרוֹף,to burn
+v414,verb,לשפוך,לִשְׁפּוֹךְ,to spill / pour
+v415,verb,למזוג,לִמְזוֹג,to pour (a drink)
+v416,verb,לערבב,לְעַרְבֵּב,to mix
+v417,verb,לקלף,לְקַלֵּף,to peel
+v418,verb,להקפיא,לְהַקְפִּיא,to freeze (something)
+v419,verb,לצלות,לִצְלוֹת,to roast / grill
+v420,verb,לנגב,לְנַגֵּב,to wipe
+v421,verb,לגהץ,לְגַהֵץ,to iron
+v422,verb,להשקיע,לְהַשְׁקִיעַ,to invest
+v423,verb,לחתום,לַחְתּוֹם,to sign
+v424,verb,להגיב,לְהָגִיב,to respond / react
+v425,verb,לגלוש,לִגְלוֹשׁ,to surf / browse / ski
+v426,verb,ללחוץ,לִלְחוֹץ,to press / pressure
+v427,verb,למחוק,לִמְחוֹק,to delete / erase
+v428,verb,לעדכן,לְעַדְכֵּן,to update
+v429,verb,לסמן,לְסַמֵּן,to mark
+v430,verb,להעתיק,לְהַעְתִּיק,to copy
+v431,verb,להדביק,לְהַדְבִּיק,to paste / stick / catch up
+v432,verb,לצרף,לְצָרֵף,to attach / add
+v433,verb,להיתקע,לְהִיתָּקַע,to get stuck
+v434,verb,לדווח,לְדַוֵּחַ,to report
+v435,verb,להתעלם,לְהִתְעַלֵּם,to ignore
+v436,verb,להיעזר,לְהֵיעָזֵר,to get help from / make use of
+v437,verb,להתפשר,לְהִתְפַּשֵּׁר,to compromise
+v438,verb,להימנע,לְהִימָּנַע,to avoid
+v439,verb,לחצות,לַחֲצוֹת,to cross
+v440,verb,לטפס,לְטַפֵּס,to climb
+v441,verb,להחליק,לְהַחְלִיק,to slip / slide
+v442,verb,להיתקל,לְהִיתָּקֵל,to bump into / come across
+v443,verb,לרכוב,לִרְכּוֹב,to ride
+v444,verb,לאסוף,לֶאֱסוֹף,to collect / pick up
+v445,verb,להמתין,לְהַמְתִּין,to wait
+v446,verb,לפספס,לְפַסְפֵס,to miss
+v447,verb,להשיג,לְהַשִּׂיג,to obtain / reach
+v448,verb,לקדש,לְקַדֵּשׁ,to sanctify / make kiddush
+v449,verb,להבדיל,לְהַבְדִּיל,to distinguish / make havdalah
+v450,verb,לצום,לָצוּם,to fast
+v451,verb,להתחזק,לְהִתְחַזֵּק,to get stronger
+v452,verb,להתנגד,לְהִתְנַגֵּד,to oppose
+v453,verb,לתמוך,לִתְמוֹךְ,to support
+v454,verb,להתעצבן,לְהִתְעַצְבֵּן,to get irritated
+v455,verb,לעצבן,לְעַצְבֵּן,to annoy
+v456,verb,להחלים,לְהַחְלִים,to recover
+v457,verb,להתחסן,לְהִתְחַסֵּן,to get vaccinated
+v458,verb,לרשום,לִרְשׁוֹם,to write down / prescribe
+v459,verb,לבלוע,לִבְלוֹעַ,to swallow
+v460,verb,לנשוך,לִנְשׁוֹךְ,to bite
+v461,verb,להצטנן,לְהִצְטַנֵּן,to catch a cold
+v462,verb,להתיישב,לְהִתְיַשֵּׁב,to sit down / settle
+v463,verb,להתגלח,לְהִתְגַּלֵּחַ,to shave
+v464,verb,לצחצח,לְצַחְצֵחַ,to brush (teeth) / polish
+v465,verb,לנעול,לִנְעוֹל,to lock / put on (shoes)
+v466,verb,לראיין,לְרַאְיֵן,to interview
+v467,verb,להשלים,לְהַשְׁלִים,to complete / make up
+v468,verb,להציג,לְהַצִּיג,to present / show
+v469,verb,לייצר,לְיַצֵּר,to produce
+v470,verb,לספק,לְסַפֵּק,to supply / satisfy
+v471,verb,לדון,לָדוּן,to discuss
+v472,verb,להתאסף,לְהִתְאַסֵּף,to gather (together)
+v473,verb,לקדם,לְקַדֵּם,to promote / advance
+v474,verb,לקצר,לְקַצֵּר,to shorten
+v475,verb,להאריך,לְהַאֲרִיךְ,to extend
+v476,verb,להגדיל,לְהַגְדִּיל,to enlarge
+v477,verb,להקטין,לְהַקְטִין,to reduce / make smaller
+v478,verb,להיבהל,לְהִיבָּהֵל,to get scared
+v479,verb,להפחיד,לְהַפְחִיד,to scare
+v480,verb,להשתגע,לְהִשְׁתַּגֵּעַ,to go crazy
+v481,verb,לסמס,לְסַמֵּס,to text
+v482,verb,לאיים,לְאַיֵּם,to threaten
+v483,verb,לברר,לְבָרֵר,to find out
+v484,verb,להסתיר,לְהַסְתִּיר,to hide (something) / conceal
+v485,verb,להכחיש,לְהַכְחִישׁ,to deny
+v486,verb,להצדיק,לְהַצְדִּיק,to justify
+v487,verb,להפוך,לַהֲפוֹךְ,to turn / become
+v488,verb,להישמע,לְהִישָּׁמַע,to sound
+v489,verb,לחייך,לְחַיֵּךְ,to smile
+v490,verb,להאכיל,לְהַאֲכִיל,to feed
+v491,verb,להעניש,לְהַעֲנִישׁ,to punish
+v492,verb,לפנק,לְפַנֵּק,to pamper / treat
+v493,verb,לשחרר,לְשַׁחְרֵר,to release
+v494,verb,לחטוף,לַחְטוֹף,to snatch / kidnap / catch (an illness)
+v495,verb,להתייבש,לְהִתְיַבֵּשׁ,to dry off
+v496,verb,להאיר,לְהָאִיר,to light up
+v497,verb,לקפוא,לִקְפּוֹא,to freeze
+v498,verb,להתקרר,לְהִתְקָרֵר,to cool down / catch a cold
+v499,verb,להתרחץ,לְהִתְרַחֵץ,to bathe
+v500,verb,להתחמם,לְהִתְחַמֵּם,to warm up
+n001,noun,איש,אִישׁ,man
+n002,noun,אישה,אִשָּׁה,woman / wife
+n003,noun,ילד,יֶלֶד,boy / child
+n004,noun,ילדה,יַלְדָּה,girl
+n005,noun,חבר,חָבֵר,friend (m) / boyfriend
+n006,noun,חברה,חֲבֵרָה,friend (f) / girlfriend
+n007,noun,חברה,חֶבְרָה,company / society
+n008,noun,שם,שֵׁם,name
+n009,noun,דבר,דָּבָר,thing
+n010,noun,משהו,מַשֶּׁהוּ,something
+n011,noun,מקום,מָקוֹם,place / seat
+n012,noun,עבודה,עֲבוֹדָה,work / job
+n013,noun,בית,בַּיִת,house / home
+n014,noun,דירה,דִּירָה,apartment
+n015,noun,חדר,חֶדֶר,room
+n016,noun,עיר,עִיר,city
+n017,noun,רחוב,רְחוֹב,street
+n018,noun,ארץ,אֶרֶץ,country / land
+n019,noun,עולם,עוֹלָם,world
+n020,noun,מדינה,מְדִינָה,state / country
+n021,noun,שפה,שָׂפָה,language
+n022,noun,עברית,עִבְרִית,Hebrew (language)
+n023,noun,אנגלית,אַנְגְּלִית,English (language)
+n024,noun,מילה,מִלָּה,word
+n025,noun,משפט,מִשְׁפָּט,sentence / trial
+n026,noun,שאלה,שְׁאֵלָה,question
+n027,noun,תשובה,תְּשׁוּבָה,answer
+n028,noun,בעיה,בְּעָיָה,problem
+n029,noun,רעיון,רַעְיוֹן,idea
+n030,noun,סיבה,סִבָּה,reason
+n031,noun,אפשרות,אֶפְשָׁרוּת,option / possibility
+n032,noun,עזרה,עֶזְרָה,help
+n033,noun,כסף,כֶּסֶף,money
+n034,noun,מחיר,מְחִיר,price
+n035,noun,זמן,זְמַן,time
+n036,noun,יום,יוֹם,day
+n037,noun,לילה,לַיְלָה,night
+n038,noun,בוקר,בֹּקֶר,morning
+n039,noun,צהריים,צָהֳרַיִם,noon / midday
+n040,noun,ערב,עֶרֶב,evening
+n041,noun,שעה,שָׁעָה,hour / o'clock
+n042,noun,דקה,דַּקָּה,minute
+n043,noun,שנייה,שְׁנִיָּה,second
+n044,noun,שבוע,שָׁבוּעַ,week
+n045,noun,חודש,חֹדֶשׁ,month
+n046,noun,שנה,שָׁנָה,year
+n047,noun,סוף שבוע,סוֹף שָׁבוּעַ,weekend
+n048,noun,תאריך,תַּאֲרִיךְ,date (calendar)
+n049,noun,פעם,פַּעַם,time (occurrence)
+n050,noun,רגע,רֶגַע,moment
+n051,noun,התחלה,הַתְחָלָה,beginning
+n052,noun,סוף,סוֹף,end
+n053,noun,חג,חַג,holiday / festival
+n054,noun,שבת,שַׁבָּת,Shabbat / Saturday
+n055,noun,יום הולדת,יוֹם הֻלֶּדֶת,birthday
+n056,noun,חופש,חֹפֶשׁ,vacation / freedom
+n057,noun,חופשה,חֻפְשָׁה,vacation / leave
+n058,noun,תור,תּוֹר,queue / appointment
+n059,noun,פגישה,פְּגִישָׁה,meeting
+n060,noun,משפחה,מִשְׁפָּחָה,family
+n061,noun,אבא,אַבָּא,dad
+n062,noun,אמא,אִמָּא,mom
+n063,noun,הורים,הוֹרִים,parents
+n064,noun,אח,אָח,brother
+n065,noun,אחות,אָחוֹת,sister / nurse
+n066,noun,בן,בֵּן,son
+n067,noun,בת,בַּת,daughter
+n068,noun,בעל,בַּעַל,husband
+n069,noun,סבא,סַבָּא,grandpa
+n070,noun,סבתא,סַבְתָּא,grandma
+n071,noun,תינוק,תִּינוֹק,baby
+n072,noun,דוד,דּוֹד,uncle
+n073,noun,דודה,דּוֹדָה,aunt
+n074,noun,בן דוד,בֶּן דּוֹד,cousin (m)
+n075,noun,נכד,נֶכֶד,grandson
+n076,noun,חתונה,חֲתֻנָּה,wedding
+n077,noun,שכן,שָׁכֵן,neighbor
+n078,noun,אורח,אוֹרֵחַ,guest
+n079,noun,גוף,גּוּף,body
+n080,noun,ראש,רֹאשׁ,head
+n081,noun,יד,יָד,hand / arm
+n082,noun,רגל,רֶגֶל,leg / foot
+n083,noun,עין,עַיִן,eye
+n084,noun,אוזן,אֹזֶן,ear
+n085,noun,אף,אַף,nose
+n086,noun,פה,פֶּה,mouth
+n087,noun,שן,שֵׁן,tooth
+n088,noun,לב,לֵב,heart
+n089,noun,בטן,בֶּטֶן,stomach / belly
+n090,noun,גב,גַּב,back
+n091,noun,גרון,גָּרוֹן,throat
+n092,noun,שיער,שֵׂעָר,hair
+n093,noun,פנים,פָּנִים,face
+n094,noun,אצבע,אֶצְבַּע,finger
+n095,noun,מקום עבודה,מְקוֹם עֲבוֹדָה,workplace
+n096,noun,משרד,מִשְׂרָד,office / ministry
+n097,noun,בית ספר,בֵּית סֵפֶר,school
+n098,noun,גן,גַּן,kindergarten / garden
+n099,noun,אוניברסיטה,אוּנִיבֶרְסִיטָה,university
+n100,noun,אולפן,אֻלְפָּן,ulpan (Hebrew school)
+n101,noun,בית חולים,בֵּית חוֹלִים,hospital
+n102,noun,קופת חולים,קֻפַּת חוֹלִים,health fund clinic
+n103,noun,מרפאה,מִרְפָּאָה,clinic
+n104,noun,בית מרקחת,בֵּית מִרְקַחַת,pharmacy
+n105,noun,בנק,בַּנְק,bank
+n106,noun,דואר,דֹּאַר,post office / mail
+n107,noun,סופר,סוּפֶּר,supermarket
+n108,noun,מכולת,מַכֹּלֶת,corner grocery store
+n109,noun,שוק,שׁוּק,market / shuk
+n110,noun,חנות,חֲנוּת,store
+n111,noun,קניון,קַנְיוֹן,mall
+n112,noun,מסעדה,מִסְעָדָה,restaurant
+n113,noun,בית קפה,בֵּית קָפֶה,café
+n114,noun,בית כנסת,בֵּית כְּנֶסֶת,synagogue
+n115,noun,פארק,פָּארְק,park
+n116,noun,ים,יָם,sea
+n117,noun,חוף,חוֹף,beach
+n118,noun,מלון,מָלוֹן,hotel
+n119,noun,שדה תעופה,שְׂדֵה תְּעוּפָה,airport
+n120,noun,תחנה,תַּחֲנָה,station / stop
+n121,noun,תחנה מרכזית,תַּחֲנָה מֶרְכָּזִית,central bus station
+n122,noun,עירייה,עִירִיָּה,municipality
+n123,noun,משטרה,מִשְׁטָרָה,police
+n124,noun,בסיס,בָּסִיס,base (army)
+n125,noun,מכון כושר,מְכוֹן כֹּשֶׁר,gym
+n126,noun,בריכה,בְּרֵכָה,swimming pool
+n127,noun,ספרייה,סִפְרִיָּה,library
+n128,noun,מספרה,מִסְפָּרָה,hair salon
+n129,noun,שכונה,שְׁכוּנָה,neighborhood
+n130,noun,כביש,כְּבִישׁ,road
+n131,noun,צומת,צֹמֶת,intersection
+n132,noun,רמזור,רַמְזוֹר,traffic light
+n133,noun,פינה,פִּנָּה,corner
+n134,noun,כיכר,כִּכָּר,square / roundabout
+n135,noun,גשר,גֶּשֶׁר,bridge
+n136,noun,אוטובוס,אוֹטוֹבּוּס,bus
+n137,noun,רכבת,רַכֶּבֶת,train
+n138,noun,מונית,מוֹנִית,taxi
+n139,noun,אוטו,אוֹטוֹ,car (casual)
+n140,noun,מכונית,מְכוֹנִית,car
+n141,noun,אופניים,אוֹפַנַּיִם,bicycle
+n142,noun,מטוס,מָטוֹס,airplane
+n143,noun,נהג,נֶהָג,driver
+n144,noun,כרטיס,כַּרְטִיס,ticket / card
+n145,noun,רב-קו,רַב־קַו,Rav-Kav transit card
+n146,noun,קו,קַו,line / bus route
+n147,noun,נסיעה,נְסִיעָה,ride / trip
+n148,noun,דרך,דֶּרֶךְ,way / road
+n149,noun,כיוון,כִּוּוּן,direction
+n150,noun,ימין,יָמִין,right (side)
+n151,noun,שמאל,שְׂמֹאל,left (side)
+n152,noun,מפה,מַפָּה,map / tablecloth
+n153,noun,חניה,חֲנָיָה,parking (spot)
+n154,noun,פקק,פְּקָק,traffic jam / cork
+n155,noun,רישיון,רִשָּׁיוֹן,license
+n156,noun,טיסה,טִיסָה,flight
+n157,noun,מזוודה,מִזְוָדָה,suitcase
+n158,noun,דרכון,דַּרְכּוֹן,passport
+n159,noun,טיול,טִיּוּל,trip / hike
+n160,noun,אוכל,אֹכֶל,food
+n161,noun,ארוחה,אֲרוּחָה,meal
+n162,noun,ארוחת בוקר,אֲרוּחַת בֹּקֶר,breakfast
+n163,noun,ארוחת צהריים,אֲרוּחַת צָהֳרַיִם,lunch
+n164,noun,ארוחת ערב,אֲרוּחַת עֶרֶב,dinner
+n165,noun,מים,מַיִם,water
+n166,noun,קפה,קָפֶה,coffee
+n167,noun,תה,תֵּה,tea
+n168,noun,חלב,חָלָב,milk
+n169,noun,מיץ,מִיץ,juice
+n170,noun,בירה,בִּירָה,beer
+n171,noun,יין,יַיִן,wine
+n172,noun,לחם,לֶחֶם,bread
+n173,noun,פיתה,פִּתָּה,pita
+n174,noun,חלה,חַלָּה,challah
+n175,noun,ביצה,בֵּיצָה,egg
+n176,noun,גבינה,גְּבִינָה,cheese
+n177,noun,חמאה,חֶמְאָה,butter
+n178,noun,בשר,בָּשָׂר,meat
+n179,noun,עוף,עוֹף,chicken (meat)
+n180,noun,דג,דָּג,fish
+n181,noun,אורז,אֹרֶז,rice
+n182,noun,פסטה,פַּסְטָה,pasta
+n183,noun,סלט,סָלָט,salad
+n184,noun,ירק,יָרָק,vegetable
+n185,noun,פרי,פְּרִי,fruit
+n186,noun,עגבנייה,עַגְבָנִיָּה,tomato
+n187,noun,מלפפון,מְלָפְפוֹן,cucumber
+n188,noun,בצל,בָּצָל,onion
+n189,noun,תפוח אדמה,תַּפּוּחַ אֲדָמָה,potato
+n190,noun,תפוח,תַּפּוּחַ,apple
+n191,noun,בננה,בָּנָנָה,banana
+n192,noun,לימון,לִימוֹן,lemon
+n193,noun,סוכר,סֻכָּר,sugar
+n194,noun,מלח,מֶלַח,salt
+n195,noun,פלפל,פִּלְפֵּל,pepper
+n196,noun,שמן,שֶׁמֶן,oil
+n197,noun,חומוס,חוּמוּס,hummus / chickpeas
+n198,noun,פלאפל,פָלָאפֶל,falafel
+n199,noun,שניצל,שְׁנִיצֶל,schnitzel
+n200,noun,עוגה,עוּגָה,cake
+n201,noun,שוקולד,שׁוֹקוֹלָד,chocolate
+n202,noun,גלידה,גְּלִידָה,ice cream
+n203,noun,מנה,מָנָה,dish / portion
+n204,noun,מנה עיקרית,מָנָה עִקָּרִית,main course
+n205,noun,קינוח,קִנּוּחַ,dessert
+n206,noun,תפריט,תַּפְרִיט,menu
+n207,noun,חשבון,חֶשְׁבּוֹן,bill / account
+n208,noun,טיפ,טִיפּ,tip
+n209,noun,שולחן,שֻׁלְחָן,table
+n210,noun,כיסא,כִּסֵּא,chair
+n211,noun,מלצר,מֶלְצַר,waiter
+n212,noun,מלצרית,מֶלְצָרִית,waitress
+n213,noun,טבח,טַבָּח,cook / chef
+n214,noun,הזמנה,הַזְמָנָה,order / reservation / invitation
+n215,noun,משלוח,מִשְׁלוֹחַ,delivery
+n216,noun,כוס,כּוֹס,glass / cup
+n217,noun,בקבוק,בַּקְבּוּק,bottle
+n218,noun,צלחת,צַלַּחַת,plate
+n219,noun,מזלג,מַזְלֵג,fork
+n220,noun,סכין,סַכִּין,knife
+n221,noun,כף,כַּף,spoon / tablespoon
+n222,noun,כפית,כַּפִּית,teaspoon
+n223,noun,מפית,מַפִּית,napkin
+n224,noun,סיר,סִיר,pot
+n225,noun,מחבת,מַחֲבַת,frying pan
+n226,noun,תנור,תַּנּוּר,oven
+n227,noun,מקרר,מְקָרֵר,refrigerator
+n228,noun,מטבח,מִטְבָּח,kitchen
+n229,noun,מתכון,מַתְכּוֹן,recipe
+n230,noun,טעם,טַעַם,taste / flavor
+n231,noun,רעב,רָעָב,hunger
+n232,noun,כשרות,כַּשְׁרוּת,kashrut
+n233,noun,קנייה,קְנִיָּה,purchase
+n234,noun,קניות,קְנִיּוֹת,shopping
+n235,noun,מוכר,מוֹכֵר,seller / salesman
+n236,noun,קופה,קֻפָּה,checkout / cash register
+n237,noun,קבלה,קַבָּלָה,receipt
+n238,noun,מבצע,מִבְצָע,sale / special offer
+n239,noun,הנחה,הֲנָחָה,discount
+n240,noun,שקית,שַׂקִּית,bag (plastic)
+n241,noun,תיק,תִּיק,bag / handbag / file
+n242,noun,מידה,מִדָּה,size
+n243,noun,בגד,בֶּגֶד,garment / clothes
+n244,noun,חולצה,חֻלְצָה,shirt
+n245,noun,מכנסיים,מִכְנָסַיִם,pants
+n246,noun,שמלה,שִׂמְלָה,dress
+n247,noun,נעל,נַעַל,shoe
+n248,noun,מעיל,מְעִיל,coat
+n249,noun,גרביים,גַּרְבַּיִם,socks
+n250,noun,כובע,כּוֹבַע,hat
+n251,noun,מוצר,מוּצָר,product
+n252,noun,סוג,סוּג,kind / type
+n253,noun,צבע,צֶבַע,color / paint
+n254,noun,החזרה,הַחְזָרָה,return (of item)
+n255,noun,דלת,דֶּלֶת,door
+n256,noun,חלון,חַלּוֹן,window
+n257,noun,קיר,קִיר,wall
+n258,noun,רצפה,רִצְפָּה,floor
+n259,noun,קומה,קוֹמָה,floor / story
+n260,noun,מעלית,מַעֲלִית,elevator
+n261,noun,מדרגות,מַדְרֵגוֹת,stairs
+n262,noun,מרפסת,מִרְפֶּסֶת,balcony
+n263,noun,סלון,סָלוֹן,living room
+n264,noun,חדר שינה,חֲדַר שֵׁנָה,bedroom
+n265,noun,שירותים,שֵׁרוּתִים,bathroom / toilet
+n266,noun,מקלחת,מִקְלַחַת,shower
+n267,noun,אמבטיה,אַמְבַּטְיָה,bath / bathroom
+n268,noun,"ממ""ד","מַמָ""ד",safe room
+n269,noun,מקלט,מִקְלָט,bomb shelter
+n270,noun,מיטה,מִטָּה,bed
+n271,noun,ספה,סַפָּה,sofa
+n272,noun,ארון,אָרוֹן,closet / cupboard
+n273,noun,מנורה,מְנוֹרָה,lamp
+n274,noun,אור,אוֹר,light
+n275,noun,חשמל,חַשְׁמַל,electricity
+n276,noun,מזגן,מַזְגָן,air conditioner
+n277,noun,דוד שמש,דּוּד שֶׁמֶשׁ,solar water heater
+n278,noun,מכונת כביסה,מְכוֹנַת כְּבִיסָה,washing machine
+n279,noun,כביסה,כְּבִיסָה,laundry
+n280,noun,כלים,כֵּלִים,dishes
+n281,noun,זבל,זֶבֶל,garbage
+n282,noun,פח,פַּח,trash can
+n283,noun,מפתח,מַפְתֵּחַ,key
+n284,noun,שעון,שָׁעוֹן,clock / watch
+n285,noun,מגבת,מַגֶּבֶת,towel
+n286,noun,כרית,כָּרִית,pillow
+n287,noun,שמיכה,שְׂמִיכָה,blanket
+n288,noun,תיקון,תִּקּוּן,repair
+n289,noun,שיפוץ,שִׁפּוּץ,renovation
+n290,noun,שכירות,שְׂכִירוּת,rent (renting)
+n291,noun,שכר דירה,שְׂכַר דִּירָה,rent (payment)
+n292,noun,בעל בית,בַּעַל בַּיִת,landlord
+n293,noun,חוזה,חוֹזֶה,contract
+n294,noun,שותף,שֻׁתָּף,roommate / partner
+n295,noun,ארנונה,אַרְנוֹנָה,municipal property tax
+n296,noun,ועד בית,וַעַד בַּיִת,building committee (fee)
+n297,noun,מתווך,מְתַוֵּךְ,real estate agent
+n298,noun,הובלה,הוֹבָלָה,moving (transport)
+n299,noun,ארגז,אַרְגָּז,box / crate
+n300,noun,רהיטים,רָהִיטִים,furniture
+n301,noun,חשבון בנק,חֶשְׁבּוֹן בַּנְק,bank account
+n302,noun,כרטיס אשראי,כַּרְטִיס אַשְׁרַאי,credit card
+n303,noun,מזומן,מְזֻמָּן,cash
+n304,noun,שקל,שֶׁקֶל,shekel
+n305,noun,אגורה,אֲגוֹרָה,agora (1/100 shekel)
+n306,noun,עודף,עֹדֶף,change (money back)
+n307,noun,משכורת,מַשְׂכֹּרֶת,salary
+n308,noun,תשלום,תַּשְׁלוּם,payment / installment
+n309,noun,העברה,הַעֲבָרָה,transfer
+n310,noun,הלוואה,הַלְוָאָה,loan
+n311,noun,מס,מַס,tax
+n312,noun,חוב,חוֹב,debt
+n313,noun,פקיד,פָּקִיד,clerk
+n314,noun,כספומט,כַּסְפּוֹמָט,ATM
+n315,noun,צ'ק,צֶ'ק,check (cheque)
+n316,noun,עמלה,עַמְלָה,fee / commission
+n317,noun,טופס,טֹפֶס,form
+n318,noun,מסמך,מִסְמָךְ,document
+n319,noun,תעודה,תְּעוּדָה,certificate
+n320,noun,תעודת זהות,תְּעוּדַת זֶהוּת,ID card
+n321,noun,אישור,אִשּׁוּר,approval / confirmation
+n322,noun,חתימה,חֲתִימָה,signature
+n323,noun,כתובת,כְּתֹבֶת,address
+n324,noun,מספר,מִסְפָּר,number
+n325,noun,מספר טלפון,מִסְפַּר טֶלֶפוֹן,phone number
+n326,noun,ביטוח,בִּטּוּחַ,insurance
+n327,noun,ביטוח לאומי,בִּטּוּחַ לְאֻמִּי,National Insurance
+n328,noun,משרד הפנים,מִשְׂרַד הַפְּנִים,Interior Ministry
+n329,noun,ויזה,וִיזָה,visa
+n330,noun,אזרחות,אֶזְרָחוּת,citizenship
+n331,noun,עולה חדש,עוֹלֶה חָדָשׁ,new immigrant
+n332,noun,בקשה,בַּקָּשָׁה,request / application
+n333,noun,רופא,רוֹפֵא,doctor
+n334,noun,רופאה,רוֹפְאָה,doctor (f)
+n335,noun,רופא שיניים,רוֹפֵא שִׁנַּיִם,dentist
+n336,noun,חולה,חוֹלֶה,patient / sick person
+n337,noun,כאב,כְּאֵב,pain
+n338,noun,כאב ראש,כְּאֵב רֹאשׁ,headache
+n339,noun,חום,חֹם,fever / heat
+n340,noun,שפעת,שַׁפַּעַת,flu
+n341,noun,הצטננות,הִצְטַנְּנוּת,cold (illness)
+n342,noun,תרופה,תְּרוּפָה,medicine
+n343,noun,מרשם,מִרְשָׁם,prescription
+n344,noun,כדור,כַּדּוּר,pill / ball
+n345,noun,בדיקה,בְּדִיקָה,test / checkup
+n346,noun,בדיקת דם,בְּדִיקַת דָּם,blood test
+n347,noun,זריקה,זְרִיקָה,injection
+n348,noun,חיסון,חִסּוּן,vaccine
+n349,noun,אלרגיה,אַלֶּרְגְּיָה,allergy
+n350,noun,מחלה,מַחֲלָה,illness
+n351,noun,בריאות,בְּרִיאוּת,health
+n352,noun,מיון,מִיּוּן,emergency room
+n353,noun,אמבולנס,אַמְבּוּלַנְס,ambulance
+n354,noun,בוס,בּוֹס,boss
+n355,noun,מנהל,מְנַהֵל,manager / principal
+n356,noun,עובד,עוֹבֵד,worker / employee
+n357,noun,לקוח,לָקוֹחַ,customer / client
+n358,noun,משמרת,מִשְׁמֶרֶת,shift
+n359,noun,ראיון עבודה,רֵאָיוֹן עֲבוֹדָה,job interview
+n360,noun,קורות חיים,קוֹרוֹת חַיִּים,CV / resume
+n361,noun,ניסיון,נִסָּיוֹן,experience / attempt
+n362,noun,פרויקט,פְּרוֹיֶקְט,project
+n363,noun,משימה,מְשִׂימָה,task
+n364,noun,ישיבה,יְשִׁיבָה,meeting / yeshiva
+n365,noun,מקצוע,מִקְצוֹעַ,profession / school subject
+n366,noun,תפקיד,תַּפְקִיד,role / position
+n367,noun,מחשב,מַחְשֵׁב,computer
+n368,noun,מייל,מֵייל,email
+n369,noun,מורה,מוֹרֶה,teacher
+n370,noun,תלמיד,תַּלְמִיד,student / pupil
+n371,noun,סטודנט,סְטוּדֶנְט,university student
+n372,noun,שיעור,שִׁעוּר,lesson / class
+n373,noun,שיעורי בית,שִׁעוּרֵי בַּיִת,homework
+n374,noun,כיתה,כִּתָּה,classroom / grade
+n375,noun,מבחן,מִבְחָן,exam
+n376,noun,ציון,צִיּוּן,grade / score
+n377,noun,ספר,סֵפֶר,book
+n378,noun,מחברת,מַחְבֶּרֶת,notebook
+n379,noun,עט,עֵט,pen
+n380,noun,עיפרון,עִפָּרוֹן,pencil
+n381,noun,דף,דַּף,page / sheet
+n382,noun,קורס,קוּרְס,course
+n383,noun,תואר,תֹּאַר,degree
+n384,noun,תפילה,תְּפִלָּה,prayer
+n385,noun,תורה,תּוֹרָה,Torah
+n386,noun,רב,רַב,rabbi
+n387,noun,קידוש,קִדּוּשׁ,kiddush
+n388,noun,נר,נֵר,candle
+n389,noun,סידור,סִדּוּר,prayer book / arrangement
+n390,noun,ראש השנה,רֹאשׁ הַשָּׁנָה,Rosh Hashana
+n391,noun,יום כיפור,יוֹם כִּפּוּר,Yom Kippur
+n392,noun,פסח,פֶּסַח,Passover
+n393,noun,חנוכה,חֲנֻכָּה,Hanukkah
+n394,noun,סוכה,סֻכָּה,sukkah
+n395,noun,צום,צוֹם,fast
+n396,noun,בר מצווה,בַּר מִצְוָה,bar mitzvah
+n397,noun,מצווה,מִצְוָה,commandment / good deed
+n398,noun,טלפון,טֶלֶפוֹן,phone
+n399,noun,פלאפון,פֶּלֶאפוֹן,cell phone (casual)
+n400,noun,הודעה,הוֹדָעָה,message
+n401,noun,שיחה,שִׂיחָה,call / conversation
+n402,noun,אפליקציה,אַפְּלִיקַצְיָה,app
+n403,noun,אינטרנט,אִינְטֶרְנֶט,internet
+n404,noun,סיסמה,סִסְמָה,password
+n405,noun,מטען,מַטְעֵן,charger
+n406,noun,סוללה,סוֹלְלָה,battery
+n407,noun,תמונה,תְּמוּנָה,picture / photo
+n408,noun,סרטון,סִרְטוֹן,video clip
+n409,noun,מסך,מָסָךְ,screen
+n410,noun,סרט,סֶרֶט,movie
+n411,noun,מוזיקה,מוּזִיקָה,music
+n412,noun,שיר,שִׁיר,song / poem
+n413,noun,הופעה,הוֹפָעָה,show / concert
+n414,noun,משחק,מִשְׂחָק,game / match
+n415,noun,כדורגל,כַּדּוּרֶגֶל,soccer
+n416,noun,ספורט,סְפּוֹרְט,sport
+n417,noun,קבוצה,קְבוּצָה,team / group
+n418,noun,מסיבה,מְסִבָּה,party
+n419,noun,תחביב,תַּחְבִּיב,hobby
+n420,noun,טלוויזיה,טֶלֶוִיזְיָה,television
+n421,noun,חדשות,חֲדָשׁוֹת,news
+n422,noun,צבא,צָבָא,army
+n423,noun,חייל,חַיָּל,soldier
+n424,noun,חיילת,חַיֶּלֶת,soldier (f)
+n425,noun,מפקד,מְפַקֵּד,commander
+n426,noun,מדים,מַדִּים,uniform
+n427,noun,יחידה,יְחִידָה,unit
+n428,noun,מילואים,מִלּוּאִים,reserve duty
+n429,noun,שמירה,שְׁמִירָה,guard duty
+n430,noun,צו ראשון,צַו רִאשׁוֹן,first IDF call-up
+n431,noun,גיוס,גִּיּוּס,enlistment / draft
+n432,noun,נשק,נֶשֶׁק,weapon
+n433,noun,אזעקה,אַזְעָקָה,siren / alarm
+n434,noun,סכנה,סַכָּנָה,danger
+n435,noun,תאונה,תְּאוּנָה,accident
+n436,noun,שריפה,שְׂרֵפָה,fire
+n437,noun,אש,אֵשׁ,fire / flame
+n438,noun,גנב,גַּנָּב,thief
+n439,noun,מקרה חירום,מִקְרֵה חֵרוּם,emergency
+n440,noun,הרגשה,הַרְגָּשָׁה,feeling
+n441,noun,אהבה,אַהֲבָה,love
+n442,noun,שמחה,שִׂמְחָה,joy / celebration
+n443,noun,פחד,פַּחַד,fear
+n444,noun,לחץ,לַחַץ,stress / pressure
+n445,noun,כעס,כַּעַס,anger
+n446,noun,עצב,עֶצֶב,sadness
+n447,noun,מצב רוח,מַצַּב רוּחַ,mood
+n448,noun,מצב,מַצָּב,situation / condition
+n449,noun,חיים,חַיִּים,life
+n450,noun,מזל,מַזָּל,luck
+n451,noun,אמת,אֱמֶת,truth
+n452,noun,שקר,שֶׁקֶר,lie
+n453,noun,סוד,סוֹד,secret
+n454,noun,חלום,חֲלוֹם,dream
+n455,noun,כוח,כֹּחַ,strength / power
+n456,noun,סבלנות,סַבְלָנוּת,patience
+n457,noun,דעה,דֵּעָה,opinion
+n458,noun,ויכוח,וִכּוּחַ,argument
+n459,noun,טעות,טָעוּת,mistake
+n460,noun,הבדל,הֶבְדֵּל,difference
+n461,noun,חלק,חֵלֶק,part
+n462,noun,צד,צַד,side
+n463,noun,מזג אוויר,מֶזֶג אֲוִיר,weather
+n464,noun,גשם,גֶּשֶׁם,rain
+n465,noun,שמש,שֶׁמֶשׁ,sun
+n466,noun,רוח,רוּחַ,wind / spirit
+n467,noun,ענן,עָנָן,cloud
+n468,noun,שרב,שָׁרָב,heat wave
+n469,noun,קיץ,קַיִץ,summer
+n470,noun,חורף,חֹרֶף,winter
+n471,noun,אביב,אָבִיב,spring
+n472,noun,סתיו,סְתָו,autumn
+n473,noun,עץ,עֵץ,tree / wood
+n474,noun,פרח,פֶּרַח,flower
+n475,noun,כלב,כֶּלֶב,dog
+n476,noun,חתול,חָתוּל,cat
+n477,noun,אוויר,אֲוִיר,air
+n478,noun,סבון,סַבּוֹן,soap
+n479,noun,שמפו,שַׁמְפּוֹ,shampoo
+n480,noun,מברשת שיניים,מִבְרֶשֶׁת שִׁנַּיִם,toothbrush
+n481,noun,משחת שיניים,מִשְׁחַת שִׁנַּיִם,toothpaste
+n482,noun,תספורת,תִּסְפֹּרֶת,haircut
+n483,noun,מראה,מַרְאָה,mirror
+n484,noun,בושם,בֹּשֶׂם,perfume
+n485,noun,בעל חיים,בַּעַל חַיִּים,animal
+n486,noun,מתנה,מַתָּנָה,gift
+n487,noun,מכתב,מִכְתָּב,letter (mail)
+n488,noun,חבילה,חֲבִילָה,package
+n489,noun,עיתון,עִתּוֹן,newspaper
+n490,noun,סיפור,סִפּוּר,story
+n491,noun,בדיחה,בְּדִיחָה,joke
+n492,noun,קול,קוֹל,voice / sound
+n493,noun,רעש,רַעַשׁ,noise
+n494,noun,שקט,שֶׁקֶט,quiet
+n495,noun,עניין,עִנְיָן,matter / issue
+n496,noun,החלטה,הַחְלָטָה,decision
+n497,noun,תוכנית,תָּכְנִית,plan / program
+n498,noun,מטרה,מַטָּרָה,goal
+n499,noun,הצלחה,הַצְלָחָה,success
+n500,noun,עזרה ראשונה,עֶזְרָה רִאשׁוֹנָה,first aid
+n501,noun,אנשי קשר,אַנְשֵׁי קֶשֶׁר,contacts
+n502,noun,קשר,קֶשֶׁר,connection / contact
+n503,noun,זוג,זוּג,couple / pair
+n504,noun,בן זוג,בֶּן זוּג,partner (m)
+n505,noun,בת זוג,בַּת זוּג,partner (f)
+n506,noun,דייט,דֵּייט,date (romantic)
+n507,noun,נשיקה,נְשִׁיקָה,kiss
+n508,noun,חיבוק,חִבּוּק,hug
+n509,noun,סבב,סֶבֶב,round (of turns)
+n510,noun,מקלדת,מִקְלֶדֶת,keyboard
+n511,noun,אוזניות,אָזְנִיּוֹת,headphones
+n512,noun,שקע,שֶׁקַע,socket / outlet
+n513,noun,נורה,נוּרָה,light bulb
+n514,noun,ברז,בֶּרֶז,faucet / tap
+a001,adjective,טוב,טוֹב,good
+a002,adjective,רע,רַע,bad
+a003,adjective,גדול,גָּדוֹל,big
+a004,adjective,קטן,קָטָן,small
+a005,adjective,חדש,חָדָשׁ,new
+a006,adjective,ישן,יָשָׁן,old (thing)
+a007,adjective,זקן,זָקֵן,old (person)
+a008,adjective,צעיר,צָעִיר,young
+a009,adjective,יפה,יָפֶה,beautiful / nice
+a010,adjective,מכוער,מְכֹעָר,ugly
+a011,adjective,חם,חַם,hot / warm
+a012,adjective,קר,קַר,cold
+a013,adjective,ארוך,אָרֹךְ,long
+a014,adjective,קצר,קָצָר,short
+a015,adjective,גבוה,גָּבוֹהַּ,tall / high
+a016,adjective,נמוך,נָמוּךְ,short (height) / low
+a017,adjective,יקר,יָקָר,expensive / dear
+a018,adjective,זול,זוֹל,cheap
+a019,adjective,קל,קַל,easy / light
+a020,adjective,קשה,קָשֶׁה,hard / difficult
+a021,adjective,מהיר,מָהִיר,fast
+a022,adjective,איטי,אִטִּי,slow
+a023,adjective,רחוק,רָחוֹק,far
+a024,adjective,קרוב,קָרוֹב,near / close
+a025,adjective,מלא,מָלֵא,full
+a026,adjective,ריק,רֵיק,empty
+a027,adjective,נקי,נָקִי,clean
+a028,adjective,מלוכלך,מְלֻכְלָךְ,dirty
+a029,adjective,פתוח,פָּתוּחַ,open
+a030,adjective,סגור,סָגוּר,closed
+a031,adjective,חשוב,חָשׁוּב,important
+a032,adjective,מעניין,מְעַנְיֵן,interesting
+a033,adjective,משעמם,מְשַׁעֲמֵם,boring
+a034,adjective,נכון,נָכוֹן,correct / true
+a035,adjective,לא נכון,לֹא נָכוֹן,wrong / untrue
+a036,adjective,אמיתי,אֲמִתִּי,real
+a037,adjective,אפשרי,אֶפְשָׁרִי,possible
+a038,adjective,ברור,בָּרוּר,clear / obvious
+a039,adjective,פשוט,פָּשׁוּט,simple
+a040,adjective,מסובך,מְסֻבָּךְ,complicated
+a041,adjective,מוכן,מוּכָן,ready
+a042,adjective,פנוי,פָּנוּי,free / available
+a043,adjective,תפוס,תָּפוּס,taken / busy (seat)
+a044,adjective,עסוק,עָסוּק,busy
+a045,adjective,ראשון,רִאשׁוֹן,first
+a046,adjective,אחרון,אַחֲרוֹן,last
+a047,adjective,אחר,אַחֵר,other / different
+a048,adjective,שונה,שׁוֹנֶה,different
+a049,adjective,דומה,דּוֹמֶה,similar
+a050,adjective,רגיל,רָגִיל,regular / usual
+a051,adjective,מיוחד,מְיֻחָד,special
+a052,adjective,ראשי,רָאשִׁי,main
+a053,adjective,מרכזי,מֶרְכָּזִי,central
+a054,adjective,שמח,שָׂמֵחַ,happy
+a055,adjective,עצוב,עָצוּב,sad
+a056,adjective,עייף,עָיֵף,tired
+a057,adjective,רעב,רָעֵב,hungry
+a058,adjective,צמא,צָמֵא,thirsty
+a059,adjective,שבע,שָׂבֵעַ,full (after eating)
+a060,adjective,חולה,חוֹלֶה,sick
+a061,adjective,בריא,בָּרִיא,healthy
+a062,adjective,כועס,כּוֹעֵס,angry
+a063,adjective,מפחד,מְפַחֵד,afraid
+a064,adjective,לחוץ,לָחוּץ,stressed
+a065,adjective,רגוע,רָגוּעַ,calm
+a066,adjective,עצבני,עַצְבָּנִי,nervous / irritated
+a067,adjective,מרוצה,מְרֻצֶּה,satisfied
+a068,adjective,מאוכזב,מְאֻכְזָב,disappointed
+a069,adjective,מופתע,מֻפְתָּע,surprised
+a070,adjective,גאה,גֵּאֶה,proud
+a071,adjective,מאושר,מְאֻשָּׁר,very happy
+a072,adjective,בודד,בּוֹדֵד,lonely
+a073,adjective,מבולבל,מְבֻלְבָּל,confused
+a074,adjective,מתרגש,מִתְרַגֵּשׁ,excited
+a075,adjective,מודאג,מֻדְאָג,worried
+a076,adjective,נחמד,נֶחְמָד,nice
+a077,adjective,חכם,חָכָם,smart / wise
+a078,adjective,טיפש,טִפֵּשׁ,stupid
+a079,adjective,מצחיק,מַצְחִיק,funny
+a080,adjective,רציני,רְצִינִי,serious
+a081,adjective,חזק,חָזָק,strong
+a082,adjective,חלש,חַלָּשׁ,weak
+a083,adjective,אמיץ,אַמִּיץ,brave
+a084,adjective,ביישן,בַּיְשָׁן,shy
+a085,adjective,מנומס,מְנֻמָּס,polite
+a086,adjective,גס,גַּס,rude
+a087,adjective,נשוי,נָשׂוּי,married
+a088,adjective,רווק,רַוָּק,single
+a089,adjective,גרוש,גָּרוּשׁ,divorced
+a090,adjective,דתי,דָּתִי,religious
+a091,adjective,חילוני,חִלּוֹנִי,secular
+a092,adjective,ישראלי,יִשְׂרְאֵלִי,Israeli
+a093,adjective,אמריקאי,אָמֶרִיקָאִי,American
+a094,adjective,עשיר,עָשִׁיר,rich
+a095,adjective,עני,עָנִי,poor
+a096,adjective,חופשי,חָפְשִׁי,free (not busy) / free-spirited
+a097,adjective,בטוח,בָּטוּחַ,sure / safe
+a098,adjective,מסוכן,מְסֻכָּן,dangerous
+a099,adjective,פצוע,פָּצוּעַ,injured
+a100,adjective,אבוד,אָבוּד,lost
+a101,adjective,מאוחר,מְאֻחָר,late
+a102,adjective,מוקדם,מֻקְדָּם,early
+a103,adjective,טעים,טָעִים,tasty
+a104,adjective,מתוק,מָתוֹק,sweet
+a105,adjective,מלוח,מָלוּחַ,salty
+a106,adjective,חריף,חָרִיף,spicy
+a107,adjective,חמוץ,חָמוּץ,sour
+a108,adjective,מר,מַר,bitter
+a109,adjective,טרי,טָרִי,fresh
+a110,adjective,צמחוני,צִמְחוֹנִי,vegetarian
+a111,adjective,טבעוני,טִבְעוֹנִי,vegan
+a112,adjective,כשר,כָּשֵׁר,kosher
+a113,adjective,חלבי,חֲלָבִי,dairy
+a114,adjective,בשרי,בְּשָׂרִי,meat (dish)
+a115,adjective,מבושל,מְבֻשָּׁל,cooked
+a116,adjective,חי,חַי,alive / raw
+a117,adjective,קפוא,קָפוּא,frozen
+a118,adjective,שרוף,שָׂרוּף,burnt
+a119,adjective,ביתי,בֵּיתִי,homemade
+a120,adjective,לבן,לָבָן,white
+a121,adjective,שחור,שָׁחֹר,black
+a122,adjective,אדום,אָדֹם,red
+a123,adjective,כחול,כָּחֹל,blue
+a124,adjective,ירוק,יָרֹק,green
+a125,adjective,צהוב,צָהֹב,yellow
+a126,adjective,כתום,כָּתֹם,orange
+a127,adjective,סגול,סָגֹל,purple
+a128,adjective,ורוד,וָרֹד,pink
+a129,adjective,אפור,אָפֹר,gray
+a130,adjective,חום,חוּם,brown
+a131,adjective,כהה,כֵּהֶה,dark (color)
+a132,adjective,בהיר,בָּהִיר,light (color) / bright
+a133,adjective,רחב,רָחָב,wide
+a134,adjective,צר,צַר,narrow / tight
+a135,adjective,כבד,כָּבֵד,heavy
+a136,adjective,שבור,שָׁבוּר,broken
+a137,adjective,מקולקל,מְקֻלְקָל,broken / out of order / spoiled
+a138,adjective,יפהפה,יְפֵהפֶה,gorgeous
+a139,adjective,נוח,נוֹחַ,comfortable / convenient
+a140,adjective,מרווח,מְרֻוָּח,spacious
+a141,adjective,מרוהט,מְרֹהָט,furnished
+a142,adjective,שקט,שָׁקֵט,quiet
+a143,adjective,רועש,רוֹעֵשׁ,noisy
+a144,adjective,חשוך,חָשׁוּךְ,dark
+a145,adjective,מואר,מוּאָר,bright / well lit
+a146,adjective,רטוב,רָטֹב,wet
+a147,adjective,יבש,יָבֵשׁ,dry
+a148,adjective,רך,רַךְ,soft
+a149,adjective,מוכר,מֻכָּר,familiar
+a150,adjective,מפורסם,מְפֻרְסָם,famous
+a151,adjective,מקורי,מְקוֹרִי,original
+a152,adjective,שמשי,שִׁמְשִׁי,sunny
+a153,adjective,מעונן,מְעֻנָּן,cloudy
+a154,adjective,גשום,גָּשׁוּם,rainy
+a155,adjective,לח,לַח,humid
+a156,adjective,נעים,נָעִים,pleasant
+a157,adjective,הבא,הַבָּא,next
+a158,adjective,קודם,קוֹדֵם,previous
+a159,adjective,שני,שֵׁנִי,second
+a160,adjective,שלישי,שְׁלִישִׁי,third
+a161,adjective,יומי,יוֹמִי,daily
+a162,adjective,שבועי,שְׁבוּעִי,weekly
+a163,adjective,חודשי,חָדְשִׁי,monthly
+a164,adjective,שנתי,שְׁנָתִי,yearly
+a165,adjective,עתידי,עֲתִידִי,future
+a166,adjective,נוכחי,נוֹכְחִי,current
+a167,adjective,קבוע,קָבוּעַ,permanent / fixed
+a168,adjective,זמני,זְמַנִּי,temporary
+a169,adjective,דחוף,דָּחוּף,urgent
+a170,adjective,אחראי,אַחְרַאי,responsible / in charge
+a171,adjective,מקצועי,מִקְצוֹעִי,professional
+a172,adjective,מצליח,מַצְלִיחַ,successful
+a173,adjective,חרוץ,חָרוּץ,hardworking
+a174,adjective,מוכשר,מֻכְשָׁר,talented
+a175,adjective,רשמי,רִשְׁמִי,official
+a176,adjective,פרטי,פְּרָטִי,private
+a177,adjective,ציבורי,צִבּוּרִי,public
+a178,adjective,חוקי,חֻקִּי,legal
+a179,adjective,חינם,חִנָּם,free (no cost)
+a180,adjective,תקין,תָּקִין,in working order / valid
+a181,adjective,בתוקף,בְּתֹקֶף,valid (in force)
+a182,adjective,כואב,כּוֹאֵב,painful / hurting
+a183,adjective,נפוח,נָפוּחַ,swollen
+a184,adjective,רזה,רָזֶה,thin
+a185,adjective,שמן,שָׁמֵן,fat
+a186,adjective,בהריון,בְּהֵרָיוֹן,pregnant
+a187,adjective,ער,עֵר,awake
+a188,adjective,ישן,יָשֵׁן,asleep / sleeping
+a189,adjective,מוזר,מוּזָר,strange
+a190,adjective,מושלם,מֻשְׁלָם,perfect
+a191,adjective,נהדר,נֶהְדָּר,wonderful
+a192,adjective,מדהים,מַדְהִים,amazing
+a193,adjective,גרוע,גָּרוּעַ,terrible / worse
+a194,adjective,נורא,נוֹרָא,awful
+a195,adjective,מגניב,מַגְנִיב,cool (slang)
+a196,adjective,חמוד,חָמוּד,cute
+a197,adjective,מתאים,מַתְאִים,suitable / fits
+a198,adjective,אהוב,אָהוּב,beloved / favorite
+a199,adjective,פופולרי,פּוֹפּוּלָרִי,popular
+a200,adjective,עמוס,עָמוּס,crowded / packed
+a201,adjective,עמוק,עָמֹק,deep
+d001,adverb,עכשיו,עַכְשָׁיו,now
+d002,adverb,היום,הַיּוֹם,today
+d003,adverb,מחר,מָחָר,tomorrow
+d004,adverb,אתמול,אֶתְמוֹל,yesterday
+d005,adverb,מחרתיים,מָחֳרָתַיִם,the day after tomorrow
+d006,adverb,שלשום,שִׁלְשׁוֹם,the day before yesterday
+d007,adverb,הלילה,הַלַּיְלָה,tonight
+d008,adverb,הבוקר,הַבֹּקֶר,this morning
+d009,adverb,הערב,הָעֶרֶב,this evening
+d010,adverb,השבוע,הַשָּׁבוּעַ,this week
+d011,adverb,החודש,הַחֹדֶשׁ,this month
+d012,adverb,השנה,הַשָּׁנָה,this year
+d013,adverb,בשבוע הבא,בַּשָּׁבוּעַ הַבָּא,next week
+d014,adverb,בשבוע שעבר,בַּשָּׁבוּעַ שֶׁעָבַר,last week
+d015,adverb,בשנה הבאה,בַּשָּׁנָה הַבָּאָה,next year
+d016,adverb,בשנה שעברה,בַּשָּׁנָה שֶׁעָבְרָה,last year
+d017,adverb,כבר,כְּבָר,already
+d018,adverb,עוד,עוֹד,still / more / another
+d019,adverb,עדיין,עֲדַיִן,still / yet
+d020,adverb,אחר כך,אַחַר כָּךְ,afterwards / later
+d021,adverb,אחרי זה,אַחֲרֵי זֶה,after that
+d022,adverb,לפני זה,לִפְנֵי זֶה,before that
+d023,adverb,קודם,קֹדֶם,first / earlier
+d024,adverb,אז,אָז,then / so
+d025,adverb,מיד,מִיָּד,immediately
+d026,adverb,תיכף,תֵּכֶף,in a moment
+d027,adverb,עוד מעט,עוֹד מְעַט,soon / in a little while
+d028,adverb,בקרוב,בְּקָרוֹב,soon
+d029,adverb,מאוחר,מְאֻחָר,late
+d030,adverb,מוקדם,מֻקְדָּם,early
+d031,adverb,בזמן,בַּזְּמַן,on time
+d032,adverb,באיחור,בְּאִחוּר,late (delayed)
+d033,adverb,בינתיים,בֵּינְתַיִם,meanwhile
+d034,adverb,לאחרונה,לָאַחֲרוֹנָה,recently
+d035,adverb,פעם,פַּעַם,once (in the past)
+d036,adverb,פתאום,פִּתְאוֹם,suddenly
+d037,adverb,בסוף,בַּסּוֹף,in the end
+d038,adverb,בהתחלה,בַּהַתְחָלָה,at first
+d039,adverb,לבסוף,לְבַסּוֹף,finally
+d040,adverb,סוף סוף,סוֹף סוֹף,finally (at last)
+d041,adverb,עד עכשיו,עַד עַכְשָׁיו,until now
+d042,adverb,מעכשיו,מֵעַכְשָׁיו,from now on
+d043,adverb,בעתיד,בֶּעָתִיד,in the future
+d044,adverb,בעבר,בֶּעָבָר,in the past
+d045,adverb,כרגע,כָּרֶגַע,at the moment
+d046,adverb,באותו זמן,בְּאוֹתוֹ זְמַן,at the same time
+d047,adverb,בבוקר,בַּבֹּקֶר,in the morning
+d048,adverb,בצהריים,בַּצָּהֳרַיִם,at noon
+d049,adverb,בערב,בָּעֶרֶב,in the evening
+d050,adverb,בלילה,בַּלַּיְלָה,at night
+d051,adverb,בסוף השבוע,בְּסוֹף הַשָּׁבוּעַ,on the weekend
+d052,adverb,עוד שעה,עוֹד שָׁעָה,in an hour
+d053,adverb,לפני שעה,לִפְנֵי שָׁעָה,an hour ago
+d054,adverb,מזמן,מִזְּמַן,a long time ago / for a long time
+d055,adverb,לאט לאט,לְאַט לְאַט,little by little
+d056,adverb,תמיד,תָּמִיד,always
+d057,adverb,אף פעם,אַף פַּעַם,never
+d058,adverb,לפעמים,לִפְעָמִים,sometimes
+d059,adverb,הרבה פעמים,הַרְבֵּה פְּעָמִים,often / many times
+d060,adverb,לעיתים קרובות,לְעִתִּים קְרוֹבוֹת,frequently
+d061,adverb,לעיתים רחוקות,לְעִתִּים רְחוֹקוֹת,rarely
+d062,adverb,בדרך כלל,בְּדֶרֶךְ כְּלָל,usually
+d063,adverb,כל יום,כָּל יוֹם,every day
+d064,adverb,כל הזמן,כָּל הַזְּמַן,all the time
+d065,adverb,כל שבוע,כָּל שָׁבוּעַ,every week
+d066,adverb,כל בוקר,כָּל בֹּקֶר,every morning
+d067,adverb,שוב,שׁוּב,again
+d068,adverb,עוד פעם,עוֹד פַּעַם,once more / again
+d069,adverb,פעם אחת,פַּעַם אַחַת,once
+d070,adverb,פעמיים,פַּעֲמַיִם,twice
+d071,adverb,פעם בשבוע,פַּעַם בְּשָׁבוּעַ,once a week
+d072,adverb,מדי פעם,מִדֵּי פַּעַם,from time to time
+d073,adverb,בכלל לא,בִּכְלָל לֹא,not at all
+d074,adverb,פה,פֹּה,here
+d075,adverb,כאן,כָּאן,here
+d076,adverb,שם,שָׁם,there
+d077,adverb,לשם,לְשָׁם,(to) there
+d078,adverb,לכאן,לְכָאן,(to) here
+d079,adverb,מפה,מִפֹּה,from here
+d080,adverb,משם,מִשָּׁם,from there
+d081,adverb,הביתה,הַבַּיְתָה,home (going home)
+d082,adverb,בבית,בַּבַּיִת,at home
+d083,adverb,בחוץ,בַּחוּץ,outside
+d084,adverb,בפנים,בִּפְנִים,inside
+d085,adverb,החוצה,הַחוּצָה,out (going out)
+d086,adverb,למעלה,לְמַעְלָה,up / upstairs
+d087,adverb,למטה,לְמַטָּה,down / downstairs
+d088,adverb,ימינה,יָמִינָה,to the right
+d089,adverb,שמאלה,שְׂמֹאלָה,to the left
+d090,adverb,ישר,יָשָׁר,straight (ahead)
+d091,adverb,קדימה,קָדִימָה,forward
+d092,adverb,אחורה,אֲחוֹרָה,backward
+d093,adverb,קרוב,קָרוֹב,nearby
+d094,adverb,רחוק,רָחוֹק,far away
+d095,adverb,ליד,לְיַד,next to / near
+d096,adverb,מסביב,מִסָּבִיב,around
+d097,adverb,באמצע,בָּאֶמְצַע,in the middle
+d098,adverb,בצד,בַּצַּד,on the side / aside
+d099,adverb,בכל מקום,בְּכָל מָקוֹם,everywhere
+d100,adverb,בשום מקום,בְּשׁוּם מָקוֹם,nowhere
+d101,adverb,איפשהו,אֵיפֹשֶׁהוּ,somewhere
+d102,adverb,לאן שהוא,לְאָן שֶׁהוּא,(to) somewhere
+d103,adverb,בארץ,בָּאָרֶץ,in Israel
+d104,adverb,"בחו""ל","בְּחוּ""ל",abroad
+d105,adverb,בעיר,בָּעִיר,in town
+d106,adverb,טוב,טוֹב,well
+d107,adverb,רע,רַע,badly
+d108,adverb,ככה,כָּכָה,like this / so-so
+d109,adverb,כך,כָּךְ,thus / so
+d110,adverb,מהר,מַהֵר,quickly
+d111,adverb,לאט,לְאַט,slowly
+d112,adverb,ביחד,בְּיַחַד,together
+d113,adverb,יחד,יַחַד,together
+d114,adverb,לבד,לְבַד,alone / by myself
+d115,adverb,בשקט,בְּשֶׁקֶט,quietly
+d116,adverb,בקול,בְּקוֹל,out loud
+d117,adverb,בקול רם,בְּקוֹל רָם,loudly
+d118,adverb,בזהירות,בִּזְהִירוּת,carefully
+d119,adverb,בקלות,בְּקַלּוּת,easily
+d120,adverb,בקושי,בְּקֹשִׁי,barely / with difficulty
+d121,adverb,בכוונה,בְּכַוָּנָה,on purpose
+d122,adverb,בטעות,בְּטָעוּת,by mistake
+d123,adverb,במקרה,בְּמִקְרֶה,by chance
+d124,adverb,בחינם,בְּחִנָּם,for free
+d125,adverb,בעברית,בְּעִבְרִית,in Hebrew
+d126,adverb,באנגלית,בְּאַנְגְּלִית,in English
+d127,adverb,ברגל,בָּרֶגֶל,on foot
+d128,adverb,באוטובוס,בָּאוֹטוֹבּוּס,by bus
+d129,adverb,במזומן,בִּמְזֻמָּן,in cash
+d130,adverb,באשראי,בְּאַשְׁרַאי,by credit card
+d131,adverb,בתשלומים,בְּתַשְׁלוּמִים,in installments
+d132,adverb,אחרת,אַחֶרֶת,otherwise / differently
+d133,adverb,בדיוק,בְּדִיּוּק,exactly
+d134,adverb,בערך,בְּעֵרֶךְ,approximately
+d135,adverb,ביושר,בְּיֹשֶׁר,honestly
+d136,adverb,בנחת,בְּנַחַת,leisurely / at ease
+d137,adverb,בשמחה,בְּשִׂמְחָה,gladly
+d138,adverb,ברצינות,בִּרְצִינוּת,seriously
+d139,adverb,באמת,בֶּאֱמֶת,really / truly
+d140,adverb,בטח,בֶּטַח,sure / of course
+d141,adverb,כמובן,כַּמּוּבָן,of course
+d142,adverb,אולי,אוּלַי,maybe
+d143,adverb,בטוח,בָּטוּחַ,for sure
+d144,adverb,כנראה,כַּנִּרְאֶה,apparently / probably
+d145,adverb,בעצם,בְּעֶצֶם,actually
+d146,adverb,דווקא,דַּוְקָא,actually / specifically / just to spite
+d147,adverb,פשוט,פָּשׁוּט,simply / just
+d148,adverb,סתם,סְתָם,just / for no reason / kidding
+d149,adverb,ממש,מַמָּשׁ,really / very
+d150,adverb,לגמרי,לְגַמְרֵי,completely
+d151,adverb,בכלל,בִּכְלָל,at all / in general
+d152,adverb,בעיקר,בְּעִקָּר,mainly
+d153,adverb,במיוחד,בִּמְיֻחָד,especially
+d154,adverb,בכל זאת,בְּכָל זֹאת,nevertheless / still
+d155,adverb,בינינו,בֵּינֵינוּ,between us
+d156,adverb,בחזרה,בַּחֲזָרָה,back (returning)
+d157,adverb,מאוד,מְאוֹד,very
+d158,adverb,קצת,קְצָת,a little
+d159,adverb,הרבה,הַרְבֵּה,a lot / many
+d160,adverb,מעט,מְעַט,few / little
+d161,adverb,יותר,יוֹתֵר,more
+d162,adverb,פחות,פָּחוֹת,less
+d163,adverb,הכי,הֲכִי,the most
+d164,adverb,מדי,מִדַּי,too (much)
+d165,adverb,יותר מדי,יוֹתֵר מִדַּי,too much
+d166,adverb,כל כך,כָּל כָּךְ,so (much)
+d167,adverb,די,דַּי,quite / enough
+d168,adverb,מספיק,מַסְפִּיק,enough
+d169,adverb,רק,רַק,only
+d170,adverb,גם,גַּם,also / too
+d171,adverb,אפילו,אֲפִלּוּ,even
+d172,adverb,כמעט,כִּמְעַט,almost
+d173,adverb,לפחות,לְפָחוֹת,at least
+d174,adverb,לכל היותר,לְכָל הַיּוֹתֵר,at most
+d175,adverb,חצי,חֲצִי,half
+d176,adverb,טיפה,טִפָּה,a tiny bit
+d177,adverb,בהחלט,בְּהֶחְלֵט,definitely
+d178,adverb,פי שניים,פִּי שְׁנַיִם,twice as much
+d179,adverb,לכן,לָכֵן,therefore
+d180,adverb,בגלל זה,בִּגְלַל זֶה,because of that
+d181,adverb,בכל מקרה,בְּכָל מִקְרֶה,in any case
+d182,adverb,דרך אגב,דֶּרֶךְ אַגַּב,by the way
+d183,adverb,לדוגמה,לְדֻגְמָה,for example
+d184,adverb,כלומר,כְּלוֹמַר,that is / I mean
+d185,adverb,בנוסף,בְּנוֹסָף,in addition
+d186,adverb,למרות זאת,לַמְרוֹת זֹאת,despite that
+d187,adverb,לעומת זאת,לְעֻמַּת זֹאת,on the other hand
+d188,adverb,מצד אחד,מִצַּד אֶחָד,on one hand
+d189,adverb,מצד שני,מִצַּד שֵׁנִי,on the other hand
+d190,adverb,קודם כל,קֹדֶם כֹּל,first of all
+d191,adverb,בסך הכול,בְּסַךְ הַכֹּל,all in all / in total
+d192,adverb,לדעתי,לְדַעְתִּי,in my opinion
+d193,adverb,לצערי,לְצַעֲרִי,unfortunately
+d194,adverb,למזלי,לְמַזָּלִי,luckily for me
+d195,adverb,בעיקרון,בְּעִקָּרוֹן,basically / in principle
+d196,adverb,אגב,אַגַּב,by the way
+d197,adverb,חוץ מזה,חוּץ מִזֶּה,besides that
+d198,adverb,ככה ככה,כָּכָה כָּכָה,so-so
+d199,adverb,יחסית,יַחֲסִית,relatively
+d200,adverb,עוד לא,עוֹד לֹא,not yet
+d201,adverb,כבר לא,כְּבָר לֹא,no longer
+d202,adverb,בחודש הבא,בַּחֹדֶשׁ הַבָּא,next month
+s001,small,אני,אֲנִי,I
+s002,small,אתה,אַתָּה,you (m)
+s003,small,את,אַתְּ,you (f)
+s004,small,הוא,הוּא,he / it
+s005,small,היא,הִיא,she / it
+s006,small,אנחנו,אֲנַחְנוּ,we
+s007,small,אתם,אַתֶּם,you (m pl)
+s008,small,אתן,אַתֶּן,you (f pl)
+s009,small,הם,הֵם,they (m)
+s010,small,הן,הֵן,they (f)
+s011,small,זה,זֶה,this / it (m)
+s012,small,זאת,זֹאת,this (f)
+s013,small,זו,זוֹ,"this (f, formal)"
+s014,small,אלה,אֵלֶּה,these
+s015,small,האלה,הָאֵלֶּה,these (after a noun)
+s016,small,ההוא,הַהוּא,that (m)
+s017,small,ההיא,הַהִיא,that (f)
+s018,small,ההם,הָהֵם,those (m)
+s019,small,אותו,אוֹתוֹ,the same (m)
+s020,small,אותה,אוֹתָהּ,the same (f)
+s021,small,מה,מָה,what
+s022,small,מי,מִי,who
+s023,small,איפה,אֵיפֹה,where
+s024,small,לאן,לְאָן,where to
+s025,small,מאיפה,מֵאֵיפֹה,where from
+s026,small,מתי,מָתַי,when
+s027,small,למה,לָמָּה,why
+s028,small,איך,אֵיךְ,how
+s029,small,כמה,כַּמָּה,how much / how many
+s030,small,איזה,אֵיזֶה,which (m)
+s031,small,איזו,אֵיזוֹ,which (f)
+s032,small,אילו,אֵילוּ,which (pl)
+s033,small,של מי,שֶׁל מִי,whose
+s034,small,עם מי,עִם מִי,with whom
+s035,small,מה שלומך,מַה שְּׁלוֹמְךָ,how are you?
+s036,small,האם,הַאִם,(yes/no question marker)
+s037,small,ב,בְּ,in / at
+s038,small,ל,לְ,to / for
+s039,small,מ,מִ,from
+s040,small,של,שֶׁל,of / belonging to
+s041,small,את,אֶת,(marks a definite object)
+s042,small,עם,עִם,with
+s043,small,בלי,בְּלִי,without
+s044,small,על,עַל,on / about
+s045,small,אל,אֶל,to / toward
+s046,small,אצל,אֵצֶל,at (someone's place)
+s047,small,בשביל,בִּשְׁבִיל,for
+s048,small,לפני,לִפְנֵי,before / ago
+s049,small,אחרי,אַחֲרֵי,after
+s050,small,עד,עַד,until / up to
+s051,small,מאז,מֵאָז,since
+s052,small,בין,בֵּין,between
+s053,small,ליד,לְיַד,next to
+s054,small,מול,מוּל,opposite / facing
+s055,small,מתחת ל,מִתַּחַת לְ,under
+s056,small,מעל,מֵעַל,above
+s057,small,בתוך,בְּתוֹךְ,inside
+s058,small,כמו,כְּמוֹ,like / as
+s059,small,בגלל,בִּגְלַל,because of
+s060,small,חוץ מ,חוּץ מִ,except
+s061,small,במקום,בִּמְקוֹם,instead of
+s062,small,לגבי,לְגַבֵּי,regarding
+s063,small,לפי,לְפִי,according to
+s064,small,דרך,דֶּרֶךְ,via / through
+s065,small,ו,וְ,and
+s066,small,אבל,אֲבָל,but
+s067,small,או,אוֹ,or
+s068,small,כי,כִּי,because
+s069,small,ש,שֶׁ,that / which / who
+s070,small,אם,אִם,if
+s071,small,גם... וגם,גַּם... וְגַם,both... and
+s072,small,לא... ולא,לֹא... וְלֹא,neither... nor
+s073,small,אז,אָז,so
+s074,small,כש,כְּשֶׁ,when (not a question)
+s075,small,כדי,כְּדֵי,in order to
+s076,small,כדי ש,כְּדֵי שֶׁ,so that
+s077,small,למרות ש,לַמְרוֹת שֶׁ,even though
+s078,small,אחרי ש,אַחֲרֵי שֶׁ,after (+ sentence)
+s079,small,לפני ש,לִפְנֵי שֶׁ,before (+ sentence)
+s080,small,עד ש,עַד שֶׁ,until (+ sentence)
+s081,small,בזמן ש,בִּזְמַן שֶׁ,while
+s082,small,כאילו,כְּאִלּוּ,as if / like (filler)
+s083,small,אלא,אֶלָּא,but rather
+s084,small,אלא אם כן,אֶלָּא אִם כֵּן,unless
+s085,small,כן,כֵּן,yes
+s086,small,לא,לֹא,no / not
+s087,small,יש,יֵשׁ,there is / have
+s088,small,אין,אֵין,there isn't / don't have
+s089,small,אפשר,אֶפְשָׁר,it's possible / may I
+s090,small,אי אפשר,אִי אֶפְשָׁר,it's impossible
+s091,small,צריך,צָרִיךְ,need to / must (m)
+s092,small,צריכה,צְרִיכָה,need to / must (f)
+s093,small,חייב,חַיָּב,have to (m)
+s094,small,חייבת,חַיֶּבֶת,have to (f)
+s095,small,מותר,מֻתָּר,allowed
+s096,small,אסור,אָסוּר,forbidden / not allowed
+s097,small,כדאי,כְּדַאי,worth it / you should
+s098,small,לא כדאי,לֹא כְּדַאי,better not
+s099,small,יכול,יָכוֹל,can (m)
+s100,small,יכולה,יְכוֹלָה,can (f)
+s101,small,כל,כָּל,every / all
+s102,small,כל ה,כָּל הַ,all the / the whole
+s103,small,כולם,כֻּלָּם,everyone
+s104,small,הכול,הַכֹּל,everything
+s105,small,כלום,כְּלוּם,nothing
+s106,small,אף אחד,אַף אֶחָד,nobody
+s107,small,מישהו,מִישֶׁהוּ,someone
+s108,small,משהו,מַשֶּׁהוּ,something
+s109,small,כמה,כַּמָּה,a few / some
+s110,small,כמה ש,כַּמָּה שֶׁ,as much as
+s111,small,שום,שׁוּם,no / none (any)
+s112,small,אחד,אֶחָד,one / someone
+s113,small,עוד אחד,עוֹד אֶחָד,another one
+s114,small,אפס,אֶפֶס,zero
+s115,small,אחת,אַחַת,one (f)
+s116,small,שתיים,שְׁתַּיִם,two (f)
+s117,small,שלוש,שָׁלוֹשׁ,three (f)
+s118,small,ארבע,אַרְבַּע,four (f)
+s119,small,חמש,חָמֵשׁ,five (f)
+s120,small,שש,שֵׁשׁ,six (f)
+s121,small,שבע,שֶׁבַע,seven (f)
+s122,small,שמונה,שְׁמוֹנֶה,eight
+s123,small,תשע,תֵּשַׁע,nine (f)
+s124,small,עשר,עֶשֶׂר,ten (f)
+s125,small,שניים,שְׁנַיִם,two (m)
+s126,small,שלושה,שְׁלוֹשָׁה,three (m)
+s127,small,ארבעה,אַרְבָּעָה,four (m)
+s128,small,חמישה,חֲמִשָּׁה,five (m)
+s129,small,עשרה,עֲשָׂרָה,ten (m)
+s130,small,אחת עשרה,אַחַת עֶשְׂרֵה,eleven (f)
+s131,small,שתים עשרה,שְׁתֵּים עֶשְׂרֵה,twelve (f)
+s132,small,עשרים,עֶשְׂרִים,twenty
+s133,small,שלושים,שְׁלוֹשִׁים,thirty
+s134,small,ארבעים,אַרְבָּעִים,forty
+s135,small,חמישים,חֲמִשִּׁים,fifty
+s136,small,מאה,מֵאָה,hundred
+s137,small,מאתיים,מָאתַיִם,two hundred
+s138,small,אלף,אֶלֶף,thousand
+s139,small,מיליון,מִילְיוֹן,million
+s140,small,חצי,חֲצִי,half
+s141,small,רבע,רֶבַע,quarter
+p001,phrase,שלום,שָׁלוֹם,hello / goodbye
+p002,phrase,היי,הַיי,hi
+p003,phrase,ביי,בַּיי,bye
+p004,phrase,בוקר טוב,בֹּקֶר טוֹב,good morning
+p005,phrase,ערב טוב,עֶרֶב טוֹב,good evening
+p006,phrase,לילה טוב,לַיְלָה טוֹב,good night
+p007,phrase,שבת שלום,שַׁבָּת שָׁלוֹם,Shabbat shalom
+p008,phrase,חג שמח,חַג שָׂמֵחַ,happy holiday
+p009,phrase,מזל טוב,מַזָּל טוֹב,congratulations
+p010,phrase,תודה,תּוֹדָה,thank you
+p011,phrase,תודה רבה,תּוֹדָה רַבָּה,thank you very much
+p012,phrase,בבקשה,בְּבַקָּשָׁה,please / you're welcome
+p013,phrase,סליחה,סְלִיחָה,sorry / excuse me
+p014,phrase,בסדר,בְּסֵדֶר,OK / fine
+p015,phrase,אין בעיה,אֵין בְּעָיָה,no problem
+p016,phrase,אין דבר,אֵין דָּבָר,never mind / it's nothing
+p017,phrase,יאללה,יַאללָה,let's go / come on
+p018,phrase,סבבה,סַבָּבָה,cool / OK (slang)
+p019,phrase,בהצלחה,בְּהַצְלָחָה,good luck
+p020,phrase,בתיאבון,בְּתֵאָבוֹן,enjoy your meal
+p021,phrase,לחיים,לְחַיִּים,cheers
+p022,phrase,רפואה שלמה,רְפוּאָה שְׁלֵמָה,get well soon
+p023,phrase,להתראות,לְהִתְרָאוֹת,see you / goodbye
+p024,phrase,נתראה,נִתְרָאֶה,see you
+p025,phrase,מה נשמע,מַה נִּשְׁמָע,what's up?
+p026,phrase,מה קורה,מַה קּוֹרֶה,what's happening?
+p027,phrase,הכול טוב,הַכֹּל טוֹב,all good
+p028,phrase,אני לא מבין,אֲנִי לֹא מֵבִין,I don't understand (m)
+p029,phrase,אני לא מבינה,אֲנִי לֹא מְבִינָה,I don't understand (f)
+p030,phrase,לאט בבקשה,לְאַט בְּבַקָּשָׁה,"slowly, please"
+p031,phrase,אפשר לחזור על זה,אֶפְשָׁר לַחֲזֹר עַל זֶה,can you repeat that?
+p032,phrase,באמת,בֶּאֱמֶת,really?
+p033,phrase,נו,נוּ,well? / come on
+p034,phrase,וואלה,וַואלָּה,really? / wow (slang)
+p035,phrase,בעזרת השם,בְּעֶזְרַת הַשֵּׁם,God willing
+p036,phrase,ברוך השם,בָּרוּךְ הַשֵּׁם,thank God
+p037,phrase,תתחדש,תִּתְחַדֵּשׁ,enjoy your new item (m)
+p038,phrase,כל הכבוד,כָּל הַכָּבוֹד,well done
+p039,phrase,חבל,חֲבָל,too bad / what a shame
+p040,phrase,חבל על הזמן,חֲבָל עַל הַזְּמַן,amazing (slang)
+s142,small,לי,לִי,to me
+s143,small,לך,לְךָ,to you (m)
+s144,small,לך,לָךְ,to you (f)
+s145,small,לו,לוֹ,to him
+s146,small,לה,לָהּ,to her
+s147,small,לנו,לָנוּ,to us
+s148,small,לכם,לָכֶם,to you (m pl)
+s149,small,לכן,לָכֶן,to you (f pl)
+s150,small,להם,לָהֶם,to them (m)
+s151,small,להן,לָהֶן,to them (f)
+s152,small,שלי,שֶׁלִּי,my / mine
+s153,small,שלך,שֶׁלְּךָ,your (m) / yours
+s154,small,שלך,שֶׁלָּךְ,your (f) / yours
+s155,small,שלו,שֶׁלּוֹ,his
+s156,small,שלה,שֶׁלָּהּ,her / hers
+s157,small,שלנו,שֶׁלָּנוּ,our / ours
+s158,small,שלכם,שֶׁלָּכֶם,your (m pl) / yours
+s159,small,שלכן,שֶׁלָּכֶן,your (f pl) / yours
+s160,small,שלהם,שֶׁלָּהֶם,their (m) / theirs
+s161,small,שלהן,שֶׁלָּהֶן,their (f) / theirs
+s162,small,אותי,אוֹתִי,me (object)
+s163,small,אותך,אוֹתְךָ,you (m) (object)
+s164,small,אותך,אוֹתָךְ,you (f) (object)
+s165,small,אותו,אוֹתוֹ,him (object)
+s166,small,אותה,אוֹתָהּ,her (object)
+s167,small,אותנו,אוֹתָנוּ,us (object)
+s168,small,אתכם,אֶתְכֶם,you (m pl) (object)
+s169,small,אתכן,אֶתְכֶן,you (f pl) (object)
+s170,small,אותם,אוֹתָם,them (m) (object)
+s171,small,אותן,אוֹתָן,them (f) (object)
+s172,small,איתי,אִתִּי,with me
+s173,small,איתך,אִתְּךָ,with you (m)
+s174,small,איתך,אִתָּךְ,with you (f)
+s175,small,איתו,אִתּוֹ,with him
+s176,small,איתה,אִתָּהּ,with her
+s177,small,איתנו,אִתָּנוּ,with us
+s178,small,איתכם,אִתְּכֶם,with you (m pl)
+s179,small,איתכן,אִתְּכֶן,with you (f pl)
+s180,small,איתם,אִתָּם,with them (m)
+s181,small,איתן,אִתָּן,with them (f)
+s182,small,בי,בִּי,in me
+s183,small,בך,בְּךָ,in you (m)
+s184,small,בך,בָּךְ,in you (f)
+s185,small,בו,בּוֹ,in him
+s186,small,בה,בָּהּ,in her
+s187,small,בנו,בָּנוּ,in us
+s188,small,בכם,בָּכֶם,in you (m pl)
+s189,small,בכן,בָּכֶן,in you (f pl)
+s190,small,בהם,בָּהֶם,in them (m)
+s191,small,בהן,בָּהֶן,in them (f)
+s192,small,אצלי,אֶצְלִי,at my place
+s193,small,אצלך,אֶצְלְךָ,at your (m) place
+s194,small,אצלך,אֶצְלֵךְ,at your (f) place
+s195,small,אצלו,אֶצְלוֹ,at his place
+s196,small,אצלה,אֶצְלָהּ,at her place
+s197,small,אצלנו,אֶצְלֵנוּ,at our place
+s198,small,אצלכם,אֶצְלְכֶם,at your (m pl) place
+s199,small,אצלכן,אֶצְלְכֶן,at your (f pl) place
+s200,small,אצלם,אֶצְלָם,at their (m) place
+s201,small,אצלן,אֶצְלָן,at their (f) place
+s202,small,בשבילי,בִּשְׁבִילִי,for me
+s203,small,בשבילך,בִּשְׁבִילְךָ,for you (m)
+s204,small,בשבילך,בִּשְׁבִילֵךְ,for you (f)
+s205,small,בשבילו,בִּשְׁבִילוֹ,for him
+s206,small,בשבילה,בִּשְׁבִילָהּ,for her
+s207,small,בשבילנו,בִּשְׁבִילֵנוּ,for us
+s208,small,בשבילכם,בִּשְׁבִילְכֶם,for you (m pl)
+s209,small,בשבילכן,בִּשְׁבִילְכֶן,for you (f pl)
+s210,small,בשבילם,בִּשְׁבִילָם,for them (m)
+s211,small,בשבילן,בִּשְׁבִילָן,for them (f)
+s212,small,ממני,מִמֶּנִּי,from me
+s213,small,ממך,מִמְּךָ,from you (m)
+s214,small,ממך,מִמֵּךְ,from you (f)
+s215,small,ממנו,מִמֶּנּוּ,from him
+s216,small,ממנה,מִמֶּנָּה,from her
+s217,small,מאיתנו,מֵאִתָּנוּ,from us
+s218,small,מכם,מִכֶּם,from you (m pl)
+s219,small,מכן,מִכֶּן,from you (f pl)
+s220,small,מהם,מֵהֶם,from them (m)
+s221,small,מהן,מֵהֶן,from them (f)
+s222,small,עליי,עָלַי,about me
+s223,small,עליך,עָלֶיךָ,about you (m)
+s224,small,עלייך,עָלַיִךְ,about you (f)
+s225,small,עליו,עָלָיו,about him
+s226,small,עליה,עָלֶיהָ,about her
+s227,small,עלינו,עָלֵינוּ,about us
+s228,small,עליכם,עֲלֵיכֶם,about you (m pl)
+s229,small,עליכן,עֲלֵיכֶן,about you (f pl)
+s230,small,עליהם,עֲלֵיהֶם,about them (m)
+s231,small,עליהן,עֲלֵיהֶן,about them (f)

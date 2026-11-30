@@ -126,6 +126,10 @@ button:disabled{opacity:.45;cursor:default}
 .listTitle{font-weight:700;margin-bottom:6px;text-align:center}
 .levels{display:flex;gap:4px;background:var(--seg);border-radius:10px;padding:3px;margin:0 auto 16px;max-width:360px}
 .levels button{flex:1;min-width:0;border:0;background:transparent;color:var(--muted);padding:7px 4px;border-radius:8px;font-size:.8rem;font-weight:600;cursor:pointer}
+.levels button .lvName{display:block;font-size:.6rem;letter-spacing:-.01em;font-weight:500;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#levels{margin-bottom:6px;max-width:420px}
+#levels button{padding:7px 1px}
+.levelInfo{text-align:center;color:var(--muted);font-size:.78rem;line-height:1.35;max-width:420px;margin:0 auto 16px}
 .levels button.active{background:var(--card);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
 .tabs.main{margin-bottom:18px}
 .tabs.main button{font-size:1rem;padding:12px}
@@ -286,3 +290,96 @@ button.drillAnswer{font-size:1.8rem}
 button.kbtoggle{display:block;margin:8px auto 0;flex:none;min-width:0;padding:6px 12px;font-size:.78rem}
 .emptyMsg{color:var(--muted);font-size:.95rem;line-height:1.5;margin:6px 0 16px}
 
+
+/* ---------- New session (setup) screen ---------- */
+.setupCard{display:flex;flex-direction:column;gap:6px;text-align:left}
+@media (max-width:420px){.setupCard{padding:20px 14px}}
+.setupCard .topicPick{width:100%;max-width:none;margin:0 0 14px}
+.topicBlurb{color:var(--muted);font-size:.82rem;margin:8px 4px 0}
+.setupLabel{margin:0 0 2px 4px}
+.setupCard .levels{width:100%;max-width:none;margin:0 0 4px}
+.setupCard .levelInfo{max-width:none;margin:0 0 16px}
+#startSession{width:100%}
+
+/* ---------- session bar on the practice screen ---------- */
+.sessBar{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 auto 14px}
+.sessTitle{font-weight:600;font-size:.9rem;width:100%}
+#sessEnd{color:var(--bad);border-color:var(--bad)}
+
+/* ---------- Session history ---------- */
+.histRow{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:start;padding:14px 16px;border-radius:16px;margin-bottom:8px;font-weight:500}
+.hrMain,.hrStats{display:flex;flex-direction:column;gap:3px;min-width:0}
+.hrStats{align-items:flex-end;text-align:end;flex:none}
+.histRow span{font-size:.78rem;color:var(--muted)}
+.hrStats b{font-size:1.05rem}
+.histRow .good,.hiScore.good{color:var(--ok)} .histRow .mid{color:var(--accent)} .histRow .low,.hiScore.low{color:var(--bad)}
+.histHead{margin-bottom:12px;padding:16px 18px}
+.histHead b{font-size:1.15rem}
+.hhSub{color:var(--muted);font-size:.84rem;margin-top:4px}
+.histChips{display:flex;justify-content:center;gap:8px;margin:0 0 12px}
+.histItem{margin-bottom:12px;padding:16px 18px}
+.histItem .top{margin-bottom:10px;gap:10px}
+.hiEnglish{background:var(--bg);border-radius:12px;padding:12px;font-size:1rem;line-height:1.45;margin-bottom:12px}
+.histItem .label{margin-top:8px;margin-bottom:2px}
+.hiCorrect{color:var(--ok)}
+.histItem>button.ghost{width:100%;margin-top:6px}
+.histDel{width:100%;margin-top:8px;color:var(--bad)}
+.hhScore{font-size:2.4rem;font-weight:800;margin:12px 0 0;line-height:1.1}
+.hhScore.good{color:var(--ok)} .hhScore.mid{color:var(--accent)} .hhScore.low{color:var(--bad)}
+.hhFacts{font-size:.86rem;margin-top:10px}
+.hhReview{width:100%;margin-top:16px}
+.hhNote{color:var(--muted);font-size:.8rem;margin-top:8px;line-height:1.4}
+.hiScore.mid{color:var(--accent)} .hiScore.skip{color:var(--muted)}
+.hiHints{color:var(--accent);background:var(--accent-soft);border-radius:10px;padding:6px 10px;font-size:.8rem;margin:-4px 0 10px;line-height:1.35}
+.levelInfo b{display:block;color:var(--ink);font-size:.86rem;margin-bottom:2px}
+.levelInfo .liRule{margin-top:2px;font-style:italic}
+.levelScale{color:var(--muted);font-size:.76rem;line-height:1.35;margin:0 4px 8px}
+.levelInfo div{line-height:1.45}
+
+/* ---------- word progress (progress.js) ---------- */
+#levels button.locked{opacity:.55}
+#levels button.locked .lvName::after{content:" \1F512";font-size:.55rem}
+.levelProg{background:var(--bg);border-radius:14px;padding:12px 14px;margin:0 0 16px;text-align:left}
+.lpHead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:.84rem;margin-bottom:8px}
+.lpHead span{color:var(--muted)}
+.lpBar{position:relative;height:10px;border-radius:999px;background:var(--seg);overflow:visible}
+.lpFill{height:100%;border-radius:999px;background:var(--ok);transition:width .4s ease}
+.lpMark{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink);opacity:.35;border-radius:2px}
+.lpStrip,.lpTypes{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.74rem;color:var(--muted);margin-top:9px}
+.lpStrip span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:0}
+.lpS0::before{background:var(--line)} .lpS1::before{background:var(--bad)} .lpS2::before{background:var(--accent)} .lpS3::before{background:var(--ok)}
+.lpTypes{margin-top:4px}
+#startSession:disabled{background:var(--seg);border-color:var(--seg);color:var(--muted);opacity:1;font-size:.86rem}
+.wordOutcome{direction:ltr;margin-top:6px}
+.woRow{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.woChip{display:flex;flex-direction:column;align-items:center;gap:2px;border:1px solid var(--line);border-radius:12px;padding:6px 12px;background:var(--card);font-size:.74rem;color:var(--muted)}
+.woChip b{font-size:1.05rem;color:var(--ink);font-family:"Noto Sans Hebrew","Arial Hebrew",Arial,sans-serif}
+.wo-right{border-color:var(--ok)} .wo-right span{color:var(--ok)}
+.wo-wrong{border-color:var(--bad)} .wo-wrong span{color:var(--bad)}
+.wo-hint{border-color:var(--accent)} .wo-hint span{color:var(--accent)}
+.lvUp{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(10,12,20,.55);animation:fadeUp .25s ease-out}
+.lvUpCard{max-width:360px;width:100%;text-align:center}
+.lvUpBig{font-size:2rem;font-weight:800;color:var(--ok);margin-bottom:4px}
+.lvUpCard b{display:block;font-size:1.2rem;margin-bottom:10px}
+.lvUpText{color:var(--muted);font-size:.9rem;line-height:1.45;margin-bottom:10px}
+.lvUpCard button{width:100%;margin-top:6px}
+.lpNote{color:var(--muted);font-size:.76rem;margin-top:9px;line-height:1.4}
+/* the Level part of the setup card is centered */
+.setupCard .setupLabel,.setupCard .levelScale{text-align:center;margin-left:0;margin-right:0}
+.setupCard .levelProg{text-align:center}
+.setupCard .lpHead{flex-direction:column;align-items:center;gap:2px}
+.setupCard .lpStrip,.setupCard .lpTypes{justify-content:center}
+
+/* ---------- sentence rating (ratings.js): computer only ---------- */
+.rateBox{position:absolute;top:8px;left:8px;z-index:2;display:flex;gap:4px}
+.rateBox button{flex:none;min-width:0;width:30px;height:30px;padding:0;border-radius:50%;font-size:.85rem;line-height:1;background:var(--card);border:1px solid var(--line);opacity:.55;filter:grayscale(1)}
+.rateBox button:hover,.rateBox button.on{opacity:1;filter:none}
+.rateBox button.on{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
+.rateBox[data-state="saving"]{opacity:.4;pointer-events:none}
+.rateNote{display:flex;gap:8px;margin:-8px 0 16px}
+.rateNote input{flex:1;min-width:0;padding:9px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:.88rem;outline:none}
+.rateNote input:focus{border-color:var(--accent)}
+.rateNote button{flex:none;min-width:0;padding:9px 14px;font-size:.85rem}
+@media not ((hover: hover) and (pointer: fine)){.rateBox,.rateNote{display:none!important}}
+.engWrap.withRate .english{padding-left:84px;padding-right:84px}
+.lpOwn{color:var(--muted);font-size:.76rem;margin-top:8px;padding-top:8px;border-top:1px solid var(--line);line-height:1.4}
