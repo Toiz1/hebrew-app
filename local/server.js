@@ -1,11 +1,12 @@
 /*
   Local helper for testing Hebrew App 3 on your own computer.
 
-  It does two jobs:
+  It does three jobs:
     1. Serves the app's files at http://localhost:5173 (so the app can load its data files).
     2. Passes the app's AI requests (make a sentence, check my Hebrew) to Claude Code,
        which uses your Claude Pro login. No API key, no extra cost: it counts toward
        your normal Pro usage limits.
+    3. Saves your 👍 / 👎 sentence ratings in data/sentence-ratings.json.
 
   Start it from the "Hebrew App 3" folder with:   node local/server.js
   Stop it with Ctrl+C.
@@ -136,8 +137,38 @@ function handleAI(req, res){
   });
 }
 
+/* ---------- 3. save sentence ratings ---------- */
+const RATINGS_FILE = path.join(APP_FOLDER, 'data', 'sentence-ratings.json');
+const RATING_FIELDS = ['rid', 'rating', 'note', 'ratedAt', 'level', 'cefr', 'topic', 'topicName', 'english', 'hebrew', 'shaped',
+  'context', 'note_he', 'verb', 'verbEn', 'person', 'tense', 'kind', 'wordIds', 'words'];
+function handleRating(req, res){
+  const origin = req.headers.origin;
+  const okOrigin = !origin || origin === `http://localhost:${PORT}` || origin === `http://${HOST}:${PORT}`;
+  if (!okOrigin || req.headers['x-hebrew-app'] !== '1') { res.writeHead(403); res.end('Forbidden'); return; }
+  let body = '';
+  req.on('data', d => { body += d; if (body.length > 50000) req.destroy(); });
+  req.on('end', () => {
+    const reply = (status, obj) => { res.writeHead(status, {'Content-Type': 'application/json; charset=utf-8'}); res.end(JSON.stringify(obj)); };
+    try {
+      const raw = JSON.parse(body || '{}');
+      if (!/^r[0-9a-z]+$/.test(String(raw.rid)) || !['good', 'bad'].includes(raw.rating) || !raw.english || !raw.hebrew) { reply(400, {code: 'bad_request'}); return; }
+      const rec = {};
+      RATING_FIELDS.forEach(k => { if (raw[k] !== undefined) rec[k] = raw[k]; });
+      let list = [];
+      try { list = JSON.parse(fs.readFileSync(RATINGS_FILE, 'utf8')); } catch (_) {}
+      if (!Array.isArray(list)) list = [];
+      const i = list.findIndex(r => r.rid === rec.rid); /* rating the same sentence again replaces it */
+      if (i >= 0) list[i] = rec; else list.push(rec);
+      fs.writeFileSync(RATINGS_FILE, '[\n' + list.map(r => '  ' + JSON.stringify(r)).join(',\n') + '\n]\n');
+      console.log(`Rated ${rec.rating === 'good' ? '👍' : '👎'}: ${rec.english}`);
+      reply(200, {ok: true, count: list.length});
+    } catch (e) { reply(400, {code: 'bad_request', message: e.message}); }
+  });
+}
+
 http.createServer((req, res) => {
   if (req.method === 'POST' && req.url === '/api/claude') handleAI(req, res);
+  else if (req.method === 'POST' && req.url === '/api/rating') handleRating(req, res);
   else if (req.method === 'GET' || req.method === 'HEAD') serveFile(req, res);
   else { res.writeHead(405); res.end(); }
 }).listen(PORT, HOST, () => {

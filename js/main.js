@@ -65,22 +65,27 @@ $('check').onclick = check;
 $('shapedBtn').onclick = () => {
   const box = $('shaped'), show = box.hidden;
   box.textContent = '';
-  if (show) { box.appendChild(el('b', '', 'In Hebrew order')); box.appendChild(document.createTextNode(current.shaped || '')); }
+  if (show) { noteHint('Hebrew word order'); box.appendChild(el('b', '', 'In Hebrew order')); box.appendChild(document.createTextNode(current.shaped || '')); }
   box.hidden = !show;
   $('shapedBtn').textContent = show ? 'Hide hint' : 'Hint: how Hebrew says it';
 };
 $('clear').onclick = () => { resetBox(''); setFix(null); $('ans').focus(); };
-$('next').onclick = () => nextItem();
+$('next').onclick = () => { noteSkip(); nextItem(); }; /* not checked = skipped, so it comes back in the review */
 /* the small circle on the sentence: a new sentence with the same verb */
 $('regen').onclick = () => { if (curVerb) nextItem(curVerb, true); };
-$('topicSel').onchange = e => chooseTopic(e.target.value);
 $('gen').onclick = () => nextItem();
 $('tabPractice').onclick = () => showView('practice');
 $('tabList').onclick = () => showView('list');
 
 /* ---------- home screen and Back button ---------- */
-$('backHome').onclick = () => showMain('home');
-$('homePractice').onclick = () => showMain('verbs');
+$('backHome').onclick = goBack;
+$('homePractice').onclick = () => { renderTopics(); renderLevels(); showMain('setup'); };
+
+/* ---------- practice sessions ---------- */
+$('startSession').onclick = () => startSession();
+$('homeHistory').onclick = () => openHistory(null, 'home');
+$('topicSel').onchange = e => { topicId = e.target.value; renderSetupSummary(); renderLevels(); }; /* levels and progress are per category */
+$('sessEnd').onclick = endSession;
 $('homeVocab').onclick = () => showMain('vocab');
 $('homeShon').onclick = () => showMain('shon');
 $('homeBinyanim').onclick = () => { showMain('binyan'); showBinyanList(); };
@@ -138,7 +143,10 @@ document.addEventListener('pointerdown', e => {
     setStatus('This app cannot listen directly. Tap Speak to open your keyboard, then tap its microphone and pick Hebrew. Or open the page in Chrome for the built-in mic.');
   }
   if (!claudeSample) setStatus('Grading is not available in this view.');
-  renderChips();
+  setupRating();
+  storeWatch('session', onSessions); /* storage.js tells these when saved data arrives */
+  storeWatch('progress', onProgress);
+  renderTopics();
   renderLevels();
   renderGender();
   renderList();

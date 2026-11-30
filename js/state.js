@@ -4,11 +4,11 @@
    in one place. (Each file keeps its own private variables at its top.)
    ============================================================ */
 
-/* topicId: the chosen topic. level: 1 Basic, 2 Medium, 3 Hard.
+/* topicId: the chosen topic. level: 1 to 5 (see LEVELS in verbs-and-topics.js).
    view: "practice" or "list" (the Verb lists tab, hidden for now).
    hasItem: is a sentence on screen? reqId: goes up with every new sentence,
    so answers that arrive late for an older sentence are ignored. */
-let topicId = "eating out", level = 1, view = "practice", hasItem = false, reqId = 0;
+let topicId = "core", level = 1, view = "practice", hasItem = false, reqId = 0;
 const topic = () => topics.find(t => t.id === topicId);
 const verbsNow = () => topic().levels[level - 1];
 

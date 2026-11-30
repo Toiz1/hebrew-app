@@ -31,4 +31,10 @@
      return null, so the app uses its fallbacks: My vocab saves in this browser, and the mic uses
      the browser's own speech recognition (works in Chrome). */
   window.claude = {use: async name => (name === 'sample' ? sample : null)};
+  /* Sentence ratings (js/ratings.js): the helper saves them in data/sentence-ratings.json. */
+  window.localRating = async rec => {
+    const res = await fetch('/api/rating', {method: 'POST', headers: {'Content-Type': 'application/json', 'X-Hebrew-App': '1'}, body: JSON.stringify(rec)});
+    if (!res.ok) throw new Error('helper error ' + res.status);
+    return res.json();
+  };
 })();

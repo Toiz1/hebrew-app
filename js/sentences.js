@@ -10,29 +10,36 @@
    ============================================================ */
 
 /* ---------- quality rules ---------- */
-const LEVEL_WORDS = [[6, 9], [10, 14], [16, 24]];
 const WORD_SLACK = 2;
 const MAX_TRIES = 3;
 const CHECK_NAMES = ["Hebrew grammar", "Native phrasing", "Verb conjugation", "Gender and number agreement", "Prepositions", "Logical meaning", "Natural English", "Meaning match", "Difficulty level", "Vocabulary in context", "Target verb clear in English"];
 const CONSTITUTION = APP_DATA.constitution; /* from data/constitution.txt */
 
 /* ---------- items ---------- */
-function itemPrompt(v, p, t, kind, prevProblems){
+/* ing: the sentence's ingredients; ing.wordIds are the practice word ids (target verb first), ing.extra the other practice words. */
+function itemPrompt(v, p, t, kind, prevProblems, ing){
+  const extra = (ing && ing.extra) || [];
+  const ids = ((ing && ing.wordIds) || []).map(id => wordById(id)).filter(Boolean);
+  const known = WORDS.length ? knownWords(topicId, level, 30).filter(w => !ids.includes(w)) : [];
   return `${CONSTITUTION}
 
 ---
 
 THIS REQUEST
 Learner's gender: ${gender === 'female' ? 'female' : 'male'} (the learner is the speaker of every "I" sentence).
-Target verb: ${v.inf} (English "${v.en}").
+Target verb: ${v.inf} (English "${v.en}").${extra.length ? `
+Also use ${extra.length === 1 ? 'this word' : 'these words'} naturally, in whatever form fits (any gender, number, tense or prefix): ${extra.map(w => `${w.vowels || w.he} ("${w.en}")`).join(', ')}.` : ''}${known.length ? `
+Where it sounds natural, build the rest of the sentence from words the learner already knows: ${known.map(w => w.he).join(', ')}. Every other word should be very common.` : ''}
 Setting: ${topic().setting}.
 Preferred subject: ${p}. Preferred tense: ${t}.
-Level: ${levelNames[level - 1]}, which means ${levelRule()}.
+Level: ${level} of 5, ${levelNames[level - 1]} (CEFR ${LEVELS[level - 1].cefr}), which means ${levelRule()}.
+Tenses allowed at this level: ${levelTenses().join(', ')}. Never switch to any other tense.
 Sentence type: ${kind}.${prevProblems ? '\nA previous attempt was rejected for: ' + prevProblems + '. Write a different sentence that fixes this.' : ''}
 
 Respond with ONLY a JSON object, no preamble and no markdown fences, with the fields in this order:
-{"skip": false, "skip_reason": "", "context": "<who talks to whom>", "person": "<one of: I, you (masc.), you (fem.), he, she, we, they>", "tense": "<past, present, or future>", "hebrew": "<the Hebrew sentence, written first>", "english": "<what a native English speaker would naturally say>", "hebrew_shaped": "<English that follows the Hebrew word by word>", "words": [{"en": "<a word or short phrase exactly as it appears in the English line>", "he": "<its Hebrew equivalent as used in your Hebrew sentence, in dictionary form (singular noun, infinitive verb, masculine singular adjective), with full niqqud>", "type": "<noun, verb, adjective, phrase, or other>"}], "note": "<short note on formal vs everyday Hebrew, or empty>", "checks": [<11 booleans, one per quality-control check, in order>]}
+{"skip": false, "skip_reason": "", "context": "<who talks to whom>", "person": "<one of: I, you (masc.), you (fem.), he, she, we, they>", "tense": "<past, present, or future>", "hebrew": "<the Hebrew sentence, written first>", "english": "<what a native English speaker would naturally say>", "hebrew_shaped": "<English that follows the Hebrew word by word>", "words": [{"en": "<a word or short phrase exactly as it appears in the English line>", "he": "<its Hebrew equivalent as used in your Hebrew sentence, in dictionary form (singular noun, infinitive verb, masculine singular adjective), with full niqqud>", "type": "<noun, verb, adjective, phrase, or other>"}], "word_ids": [<the ids of the practice words below that your Hebrew sentence really uses>], "note": "<short note on formal vs everyday Hebrew, or empty>", "checks": [<11 booleans, one per quality-control check, in order>]}
 "words": word help for the learner. Always include the English word for the target verb first, with "type": "verb" and "he" set to the target verb's infinitive. Then list 1 to 3 more words or short phrases from the English line that a learner may not know how to say in Hebrew: nouns first, then useful adjectives or phrases. Leave out pronouns, articles, and tiny words such as "is", "to", "at", "the". Each "en" must appear exactly, letter for letter, in the English line.
+Practice words and their ids: ${ids.length ? ids.map(w => `${w.he} = "${w.id}"`).join(', ') : 'none'}.
 If you skip, return the same JSON with "skip": true and a short "skip_reason"; the other fields may be empty.`;
 }
 /* Rules the app checks itself, without asking Claude. Returns a list of problems (empty = passed). */
@@ -44,10 +51,11 @@ function codeProblems(o, kind){
   if (/[A-Za-z]/.test(he)) out.push('English letters in the Hebrew');
   if (/[֐-׿]/.test(en)) out.push('Hebrew letters in the English');
   const heQ = /\?["'”׳]*\s*$/.test(he), enQ = /\?["'”]*\s*$/.test(en);
+  if (o.tense && !levelTenses().includes(o.tense)) out.push(`${o.tense} tense (this level uses only ${levelTenses().join(' and ')})`);
   if (kind === 'question' && (!heQ || !enQ)) out.push('should be a question ending with "?"');
   if (kind === 'statement' && (heQ || enQ)) out.push('should be a statement, not a question');
   const n = en.split(/\s+/).filter(w => /[A-Za-z0-9]/.test(w)).length;
-  const [lo, hi] = LEVEL_WORDS[level - 1];
+  const [lo, hi] = LEVELS[level - 1].words;
   if (n < lo - WORD_SLACK || n > hi + WORD_SLACK) out.push(`${n} English words (this level needs ${lo} to ${hi})`);
   const shaped = String((o && o.hebrew_shaped) || '').trim();
   if (!shaped) out.push('missing the Hebrew-style English line');
@@ -57,19 +65,33 @@ function codeProblems(o, kind){
   checks.slice(0, CHECK_NAMES.length).forEach((c, i) => { if (c !== true) out.push('failed check: ' + CHECK_NAMES[i].toLowerCase()); });
   return out;
 }
-/* keepVerb: switching level keeps the same verb and only makes a new sentence. */
+/* The next sentence's ingredients: verb, subject, tense, kind, and the practice words.
+   The words come from progress.js (pickTargets): mostly words due for review, some new, some known.
+   keepVerb: keep that verb (the "new sentence, same verb" button). */
+let lastWords = [];
 function pickIngredients(keepVerb){
-  let v, p, t, key, tries = 0;
+  /* "to be" has no present-tense form in Hebrew, so it sits out levels that use only the present */
+  const beOk = levelTenses().some(t => t !== 'present');
+  const usable = a => beOk ? a : a.filter(v => v.en !== 'to be');
+  if (keepVerb && !usable([keepVerb]).length) keepVerb = null;
+  const tg = WORDS.length ? pickTargets(topicId, level, lastWords) : {verb: null, other: null};
+  let v = keepVerb;
+  if (!v && tg.verb) v = VERB_DATA.find(x => x.inf === tg.verb.he) || {inf: tg.verb.he, en: tg.verb.en, binyan: '', tier: 3, tags: tg.verb.topics, fits: '*'};
+  if (!v) { /* no word list: the topic's verbs, 65% its own and 35% core verbs that fit it */
+    const pool = verbsNow(), own = usable(pool.own || []), core = usable(pool.core || []);
+    v = rand(own.length && core.length ? (Math.random() < 0.65 ? own : core) : usable(pool));
+  }
+  const vw = findWord(v.inf);
+  const extra = tg.other && (!vw || tg.other.id !== vw.id) ? [tg.other] : [];
+  let p, t, key, tries = 0;
   do {
-    const pool = verbsNow();
-    /* 65% the topic's own verbs, 35% core verbs that fit it */
-    v = keepVerb || rand(pool.own && pool.own.length && pool.core && pool.core.length ? (Math.random() < 0.65 ? pool.own : pool.core) : pool);
     tries++;
     p = pickPerson(); t = pickTense();
     key = v.en + p + t;
-  } while ((key === lastKey && tries < 20) || (v.en === "to be" && t === "present"));
+  } while ((key === lastKey && tries < 20) || (v.en === "to be" && t === "present" && tries < 60));
   lastKey = key;
-  return {v, p, t, kind: Math.random() < 0.4 ? 'question' : 'statement'};
+  lastWords = [vw && vw.id].concat(extra.map(w => w.id)).filter(Boolean);
+  return {v, p, t, kind: Math.random() < 0.4 ? 'question' : 'statement', wordIds: lastWords.slice(), extra};
 }
 function showIngredients(c){
   hideWord();
@@ -86,7 +108,16 @@ const BANK = APP_DATA.bank; /* {topic id: [sentences]}, one file per topic in da
 Object.keys(BANK).forEach(k => { BANK[k] = BANK[k].filter(s => VERB_DATA.some(v => v.inf === s.verb)); });
 const bankUsed = {};
 let lastBank = null;
-const bankList = () => gender === 'male' && BANK[topicId] ? BANK[topicId].filter(s => s.level === level) : [];
+/* A level needs at least BANK_MIN ready-made sentences, or they would repeat too often; with fewer, Claude writes them live. */
+const BANK_MIN = 10;
+/* Ready-made sentences are switched off for now: every sentence is written by Claude.
+   Set this back to true once the new 5-level sentence bank is ready. */
+const USE_BANK = false;
+const bankList = () => {
+  if (!USE_BANK) return [];
+  const list = gender === 'male' && BANK[topicId] ? BANK[topicId].filter(s => s.level === level && levelTenses().includes(s.tense)) : [];
+  return list.length >= BANK_MIN ? list : [];
+};
 /* keepVerb: prefer that verb. strict: only that verb (the "new sentence, same verb" button); none left means live. */
 function pickBank(keepVerb, strict){
   const list = bankList();
@@ -117,7 +148,7 @@ async function makeItem(keepVerb, startIng, stale, onSkip){
   for (let i = 0; i < MAX_TRIES; i++) {
     let o;
     try {
-      const r = await claudeSample(itemPrompt(ing.v, ing.p, ing.t, ing.kind, prev), {cache: false});
+      const r = await claudeSample(itemPrompt(ing.v, ing.p, ing.t, ing.kind, prev, ing), {cache: false});
       if (stale()) return null;
       o = parseJSON(r.text);
     } catch (err) {
@@ -136,7 +167,7 @@ async function makeItem(keepVerb, startIng, stale, onSkip){
 }
 let preWait = 0, busyMain = 0;
 function startPrefetch(){
-  if (!claudeSample || !gender || pre || Date.now() < preWait || bankList().length) return; /* bank topics need no background loading */
+  if (reviewQueue || !claudeSample || !gender || pre || Date.now() < preWait || bankList().length) return; /* bank topics need no background loading */
   const key = preKey(), ing = pickIngredients(null);
   const entry = {key, ing, promise: null};
   const timeout = new Promise(res => setTimeout(() => res(null), 45000)); /* never wait on a stuck call */
@@ -160,14 +191,19 @@ async function nextItemInner(keepVerb, strict){
   const myReq = ++reqId;
   hasItem = true; syncPractice();
   $('count').textContent = `${topic().name} · Level ${level}`;
-  const bs = pickBank(keepVerb, strict); /* a ready-made sentence, if this topic and level have one */
+  /* In a review session the sentences are the saved ones; when they run out, the session ends. */
+  const rv = reviewQueue ? nextReviewItem() : null;
+  if (reviewQueue && !rv) { endSession(); return; }
+  if (rv) $('count').textContent = 'Review';
+  const bs = rv ? null : pickBank(keepVerb, strict); /* a ready-made sentence, if this topic and level have one */
   if (bs) $('count').textContent += ' · instant';
-  const ready = !bs && !keepVerb && pre && pre.key === preKey() ? pre : null; /* the sentence we already started making */
+  const ready = !rv && !bs && !keepVerb && pre && pre.key === preKey() ? pre : null; /* the sentence we already started making */
   pre = null;
-  let ing = bs ? bankIng(bs) : ready ? ready.ing : pickIngredients(keepVerb);
+  let ing = rv ? rv.ing : bs ? bankIng(bs) : ready ? ready.ing : pickIngredients(keepVerb);
   curVerb = ing.v;
   showIngredients(ing);
   $('english').textContent = 'Creating a sentence…';
+  hideRating();
   hideWord(); $('wordHint').hidden = true;
   $('ctx').textContent = '';
   $('shapedBtn').hidden = true; $('shaped').hidden = true;
@@ -177,6 +213,7 @@ async function nextItemInner(keepVerb, strict){
   { const pv = $('practiceView'), top = pv.getBoundingClientRect().top; if (top < 0) window.scrollTo({top: window.scrollY + top - 12, behavior: 'smooth'}); }
   $('next').disabled = false; /* always allowed: a newer request makes older ones ignore their results (reqId) */
   current = Object.assign({english: '', hebrew: '', note: '', context: ''}, ing);
+  if (rv) { applyItem({o: rv.o, ing, problems: []}); return; }
   if (bs) { applyItem({o: bankReply(bs), ing, problems: []}); return; }
   if (!claudeSample) { $('english').textContent = 'Practice sentences need permission to use Claude. Allow it and try again.'; $('next').disabled = false; return; }
 
@@ -199,6 +236,14 @@ async function nextItemInner(keepVerb, strict){
   }
   applyItem(best);
 }
+/* The practice words this sentence really uses: the target verb, plus any other
+   practice word Claude says it used (word_ids). */
+function sentenceWordIds(g, o){
+  const vw = g.v && findWord(g.v.inf);
+  const planned = g.wordIds || (vw ? [vw.id] : []);
+  const used = Array.isArray(o.word_ids) ? o.word_ids.map(String) : null;
+  return planned.filter((id, i) => i === 0 && vw && id === vw.id || !used || used.includes(id));
+}
 /* Show a finished sentence, whether it came from the bank or from Claude. */
 function applyItem(best){
   const o = best.o, g = best.ing;
@@ -211,12 +256,14 @@ function applyItem(best){
     hebrew: String(o.hebrew || '').trim(),
     note: String(o.note || '').trim(),
     shaped: String(o.hebrew_shaped || '').trim(),
-    words: cleanWords(o.words, String(o.english || ''))
+    words: cleanWords(o.words, String(o.english || '')),
+    wordIds: sentenceWordIds(g, o)
   };
   showIngredients(current);
   $('ctx').textContent = current.context;
   showEnglish(current.english, current.words);
   if (current.shaped) { $('shapedBtn').textContent = 'Hint: how Hebrew says it'; $('shapedBtn').hidden = false; }
+  showRating(); /* 👍 / 👎 in the corner, on a computer running locally */
   if (best.problems.length) setStatus('Heads up: this sentence did not pass every check (' + best.problems.join(', ') + '). Treat it with caution, or tap Next sentence after checking.');
   startPrefetch();
 }

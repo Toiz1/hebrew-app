@@ -80,7 +80,7 @@ function lockWord(btn){
     const box = $('english');
     const pill = el('button', 'reviewPill', 'Review card →');
     pill.id = 'reviewPill';
-    pill.onclick = e => { e.stopPropagation(); openCard(btn.dataset.he); };
+    pill.onclick = e => { e.stopPropagation(); noteHint(`reviewed "${btn.textContent}"`, btn.dataset.he); openCard(btn.dataset.he); };
     pill.style.left = (btn.offsetLeft + btn.offsetWidth / 2) + 'px';
     pill.style.top = (btn.offsetTop + btn.offsetHeight + 6) + 'px';
     box.appendChild(pill);
@@ -95,6 +95,7 @@ function toggleWord(w, btn, popId, buttonsOnly){
   openTip = btn; btn.classList.add('on');
   const pop = $(popId || 'wordPop');
   if (!buttonsOnly) {
+    noteHint(`looked up "${w.en}"`, w.he); /* a hint, not a mistake */
     pop.appendChild(el('div', 'wpHe', w.he));
     pop.appendChild(el('div', 'wpEn', w.en + (w.type ? ' · ' + w.type : '')));
   }

@@ -28,9 +28,19 @@ Go word by word through the learner's sentence. A word is wrong if it is ungramm
 CONSISTENCY: "corrected" must be built from exactly the "correct" spellings you give in your_words (standard full spelling, for example צילמתי with a yod), same letters, same order. "corrected_vowels" must be that same sentence with niqqud added and no letter changed.
 SPELLING TIPS: if a word is right in meaning, grammar and pronunciation and differs from the standard spelling ONLY by a missing or extra yod or vav (full vs. short spelling) or by missing niqqud, it is NOT a mistake. Set "ok": true for it, do not count it in mistake_count, and add an entry to "spelling_tips" with the learner's word, the standard spelling, and a one-sentence tip. Use an empty array if there are none.
 
+${practiceWordsBlock()}
 Respond with ONLY a JSON object, no preamble and no markdown fences, in exactly this shape:
-{"mistake_count": <integer>, "word_count": <integer, number of words in the correct sentence>, "your_words": [{"word": "<each word the learner wrote, in order>", "ok": true or false, "correct": "<the correct word, or the same word if ok>"}], "missing_words": ["<any correct words the learner left out>"], "corrected": "<the correct Hebrew sentence>", "corrected_vowels": "<the same correct sentence written with full niqqud (vowel marks) on every word, exactly as it should be pronounced, for example מַיִם (mayim) and never מים>", "corrected_translation": "<English meaning>", "mistakes": [{"problem": "<what the learner did wrong>", "fix": "<the correct form>", "why": "<the grammar rule in one or two sentences>"}], "verb_lesson": null or {"root": "<root letters of the target verb, separated by hyphens>", "learner_form": "<the verb form the learner used, or an empty string if they left it out>", "correct_form": "<the correct form with niqqud>", "rule": "<see above>", "forms": [{"tense": "past", "model": "<פ-ע-ל form>", "verb": "<target verb form>"}, {"tense": "present", "model": "...", "verb": "..."}, {"tense": "future", "model": "...", "verb": "..."}], "note": "<irregular root note or empty string>"}, "spelling_tips": [{"word": "<the learner's spelling>", "correct": "<the standard spelling>", "tip": "<one short sentence>"}], "encouragement": "<one short sentence>"}
+{"mistake_count": <integer>, "word_count": <integer, number of words in the correct sentence>, "your_words": [{"word": "<each word the learner wrote, in order>", "ok": true or false, "correct": "<the correct word, or the same word if ok>"}], "missing_words": ["<any correct words the learner left out>"], "corrected": "<the correct Hebrew sentence>", "corrected_vowels": "<the same correct sentence written with full niqqud (vowel marks) on every word, exactly as it should be pronounced, for example מַיִם (mayim) and never מים>", "corrected_translation": "<English meaning>", "mistakes": [{"problem": "<what the learner did wrong>", "fix": "<the correct form>", "why": "<the grammar rule in one or two sentences>"}], "verb_lesson": null or {"root": "<root letters of the target verb, separated by hyphens>", "learner_form": "<the verb form the learner used, or an empty string if they left it out>", "correct_form": "<the correct form with niqqud>", "rule": "<see above>", "forms": [{"tense": "past", "model": "<פ-ע-ל form>", "verb": "<target verb form>"}, {"tense": "present", "model": "...", "verb": "..."}, {"tense": "future", "model": "...", "verb": "..."}], "note": "<irregular root note or empty string>"}, "spelling_tips": [{"word": "<the learner's spelling>", "correct": "<the standard spelling>", "tip": "<one short sentence>"}], "word_results": [{"id": "<practice word id>", "ok": true or false}], "encouragement": "<one short sentence>"}
 Use an empty array for mistakes if there are none. Write all explanations in English.`;
+}
+
+/* The words this sentence practices (progress.js keeps their strength). */
+function practiceWordsBlock(){
+  const ws = (current.wordIds || []).map(wordById).filter(Boolean);
+  if (!ws.length) return 'PRACTICE WORDS: none. Set "word_results" to an empty array.\n';
+  return `PRACTICE WORDS: for each of these words, say whether the learner used it correctly: the right word, correctly formed for this sentence (any form is fine if it is right here). A word that is missing, wrong, or replaced by a different word is "ok": false. Spelling slips that the spelling-tip rule forgives are fine.
+${ws.map(w => `- id "${w.id}": ${w.vowels || w.he} ("${w.en}")`).join('\n')}
+`;
 }
 
 function setFix(obj){
@@ -38,11 +48,18 @@ function setFix(obj){
   body.textContent = '';
   if (!obj) { body.className = 'placeholder'; body.textContent = 'Your corrections will appear here after you check your sentence.'; return; }
   body.className = '';
+  fixView(obj, current ? {inf: current.v.inf, p: current.p, t: current.t, note: current.note} : null, body);
+}
+
+/* Draws the corrections for one checked sentence into "body".
+   it: the sentence's target verb, person, tense and note. Used on the practice
+   screen and again in Session history. */
+function fixView(obj, it, body){
 
   const mc = Math.max(0, Math.round(Number(obj.mistake_count) || 0));
   const wc = Math.max(1, Math.round(Number(obj.word_count) || 1));
   const ratio = (wc - mc) / wc;
-  body.appendChild(el('div', 'sum ' + (ratio >= .85 ? 'good' : ratio >= .6 ? 'mid' : 'low'), `${mc} mistake${mc === 1 ? '' : 's'} out of ${wc} words`));
+  body.appendChild(el('div', 'sum ' + (ratio >= .85 ? 'good' : ratio >= .6 ? 'mid' : 'low'), `Score ${Math.max(1, 10 - mc)}/10 · ${mc} mistake${mc === 1 ? '' : 's'} out of ${wc} words`));
 
   const words = Array.isArray(obj.your_words) ? obj.your_words : [];
   body.appendChild(el('div', 'sec', 'Your sentence (wrong words in red)'));
@@ -102,29 +119,29 @@ function setFix(obj){
     body.appendChild(d);
   });
   const vl = obj.verb_lesson;
-  if (vl && typeof vl === 'object' && Array.isArray(vl.forms) && vl.forms.length) body.appendChild(verbLesson(vl));
-  if (current && current.note) {
+  if (it && vl && typeof vl === 'object' && Array.isArray(vl.forms) && vl.forms.length) body.appendChild(verbLesson(vl, it));
+  if (it && it.note) {
     body.appendChild(el('div', 'sec', 'Note'));
-    body.appendChild(el('div', 'trans', current.note));
+    body.appendChild(el('div', 'trans', it.note));
   }
   if (obj.encouragement) body.appendChild(el('div', 'enc', obj.encouragement));
 
 }
 
 /* Binyan lesson shown when the learner got the target verb wrong */
-function verbLesson(vl){
-  const [bEn, bHe] = binyanOf(current.v.inf);
+function verbLesson(vl, it){
+  const [bEn, bHe] = binyanOf(it.inf);
   const d = el('div', 'vlesson');
   d.appendChild(el('div', 'vlh', `Verb lesson · Binyan ${bEn} (${bHe})`));
-  d.appendChild(el('div', 'vlsub', `${current.v.inf} · root ${vl.root || '?'} · ${personLabel(current.p)}, ${current.t} tense`));
+  d.appendChild(el('div', 'vlsub', `${it.inf} · root ${vl.root || '?'} · ${personLabel(it.p)}, ${it.t} tense`));
   if (vl.correct_form) d.appendChild(el('div', 'vlsub', (vl.learner_form ? `You said ${vl.learner_form} → ` : 'Missing verb → ') + `correct: ${vl.correct_form}`));
   if (vl.rule) d.appendChild(el('div', 'vlrule', vl.rule));
   const tb = el('table');
   const hr = el('tr');
-  ['Tense', `Model פ-ע-ל (${bEn})`, current.v.inf].forEach(h => hr.appendChild(el('th', '', h)));
+  ['Tense', `Model פ-ע-ל (${bEn})`, it.inf].forEach(h => hr.appendChild(el('th', '', h)));
   tb.appendChild(hr);
   vl.forms.forEach(f => {
-    const tr = el('tr', String(f.tense).toLowerCase() === current.t ? 'need' : '');
+    const tr = el('tr', String(f.tense).toLowerCase() === it.t ? 'need' : '');
     tr.appendChild(el('td', '', f.tense || ''));
     tr.appendChild(el('td', 'h', f.model || ''));
     tr.appendChild(el('td', 'h', f.verb || ''));
@@ -175,17 +192,46 @@ async function check(){
     if (myReq !== reqId) return;
     setStatus('');
     setFix(obj);
+    /* word strengths: only the first check of a sentence counts */
+    if (!current.wordsDone) {
+      current.wordsDone = true;
+      current.wordOutcome = applyWordResults(current.wordIds, obj.word_results, current.hintIds);
+      showWordOutcome(current.wordOutcome);
+    }
+    recordCheck(text, obj); /* saved to this session's history */
     $('fixbox').scrollIntoView({behavior: 'smooth', block: 'nearest'});
     $('next').disabled = false;
     const mc = Math.max(0, Math.round(Number(obj.mistake_count) || 0));
     const wc = Math.max(1, Math.round(Number(obj.word_count) || 1));
     totalMistakes += mc; totalWords += wc; graded++;
-    $('avg').textContent = `${Math.round(100 * (totalWords - totalMistakes) / totalWords)}% correct`;
-    $('tally').textContent = `${graded} graded · ${totalMistakes} mistakes in ${totalWords} words`;
+    const sc = session ? sessionScore(session) : null;
+    $('avg').textContent = sc == null ? '' : `Session ${sc}/10`;
+    $('tally').textContent = `${graded} checked · ${totalMistakes} mistakes in ${totalWords} words`;
   } catch (e) {
     setStatus(e && e.code === 'not_granted' ? 'Grading needs your permission. Allow it and try again.' : e && e.code === 'rate_limited' ? 'Claude is busy, or a usage limit may have been reached. Wait a bit and try again.' : 'Could not check that one. Try again.');
   } finally {
     btn.disabled = false;
     btn.textContent = 'Check my sentence';
   }
+}
+
+/* Under the corrections: what happened to each practice word. */
+const OUTCOME = {right: '✓ right', wrong: '✗ not yet', hint: 'used help'};
+function wordOutcomeView(list){
+  const box = el('div', 'wordOutcome');
+  box.appendChild(el('div', 'sec', 'Words you practiced'));
+  const row = el('div', 'woRow');
+  list.forEach(r => {
+    const w = wordById(r.id);
+    if (!w) return;
+    const chip = el('span', 'woChip wo-' + r.result);
+    chip.appendChild(el('b', 'heb', w.vowels || w.he));
+    chip.appendChild(el('span', '', `${OUTCOME[r.result]} · ${STRENGTHS[r.strength]}`));
+    row.appendChild(chip);
+  });
+  box.appendChild(row);
+  return box;
+}
+function showWordOutcome(list){
+  if (list && list.length) $('fixbody').appendChild(wordOutcomeView(list));
 }

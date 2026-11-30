@@ -1,5 +1,5 @@
 [
-  {"id":"core","name":"Everyday core","blurb":"The verbs you use everywhere","setting":"everyday life in Israel: home, friends, errands, and daily conversations"},
+  {"id":"core","name":"Everyday","blurb":"The verbs you use everywhere","setting":"everyday life in Israel: home, friends, errands, and daily conversations"},
   {"id":"eating out","name":"Restaurant","blurb":"Cafés, restaurants, and ordering","setting":"ordering, eating, and paying at a café or restaurant in Israel, talking with the waiter or friends at the table"},
   {"id":"shopping","name":"Shopping","blurb":"Stores, the shuk, and the makolet","setting":"shopping at a store, the shuk, a supermarket, or the corner makolet, talking with the seller or cashier"},
   {"id":"getting around","name":"Getting around","blurb":"Buses, trains, cabs, and directions","setting":"getting around in Israel by bus, train, taxi, car, or on foot, asking drivers, passengers, and passers-by for help and directions"},

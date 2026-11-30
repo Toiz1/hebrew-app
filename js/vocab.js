@@ -17,6 +17,7 @@ function saveLocal(){
 }
 function useLocal(msg){
   vcol = null;
+  storeStart(null);
   vwords = loadLocal();
   setV(msg);
   renderVocab();
@@ -28,6 +29,7 @@ async function initVocab(){
   if (!vdb || !uid) { useLocal('Saved on this device only (cloud saving is not available here).'); return; }
   try {
     vcol = vdb.collection('data/users/' + uid);
+    storeStart(vcol);
     const timer = setTimeout(() => setV('Still loading your words…'), 10000);
     vcol.where('kind', '==', 'vocab').onSnapshot(snap => {
       clearTimeout(timer);

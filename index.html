@@ -17,16 +17,20 @@
     <div class="homeCards">
       <button class="homeCard primary" id="homePractice">
         <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z"/></svg></span>
-        <b>Start practicing</b><span class="hcSub">Pick a topic, say the sentence, get instant corrections</span>
+        <b>Start practicing</b><span class="hcSub">Pick a category and level, say the sentence, get instant corrections</span>
+      </button>
+      <button class="homeCard" id="homeVocab">
+        <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z M5 17a3 3 0 0 1 3-3h11"/></svg></span>
+        <b>My vocab</b><span class="hcSub" id="homeVocabCount">0 words saved</span>
       </button>
       <button class="homeCard" id="homeBinyanim">
         <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4z M13 4h7v7h-7z M4 13h7v7H4z M13 13h7v7h-7z"/></svg></span>
         <b>Binyanim</b><span class="hcSub">The 7 verb patterns · practice every verb</span>
       </button>
       <div class="homeRow">
-        <button class="homeCard" id="homeVocab">
-          <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z M5 17a3 3 0 0 1 3-3h11"/></svg></span>
-          <b>My vocab</b><span class="hcSub" id="homeVocabCount">0 words saved</span>
+        <button class="homeCard" id="homeHistory">
+          <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 7v5l3 2"/><path d="M3.5 12a8.5 8.5 0 1 0 2.5-6"/><path d="M3 4v4h4"/></svg></span>
+          <b>Session history</b><span class="hcSub" id="homeHistoryCount">No sessions yet</span>
         </button>
         <button class="homeCard" id="homeShon">
           <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg></span>
@@ -38,6 +42,24 @@
 
   <div id="binyanSection" style="display:none"></div>
 
+  <!-- "Start practicing" opens this: choose a category and a level, then start a session. -->
+  <div id="setupSection" style="display:none">
+    <div class="card setupCard">
+      <div class="topicPick"><label class="pickLabel" for="topicSel">Category</label><div class="selWrap"><select id="topicSel" aria-label="Category"></select></div><div class="topicBlurb" id="topicBlurb"></div></div>
+      <div class="pickLabel setupLabel">Level</div>
+      <div class="levelScale">Levels follow CEFR, the official international scale for language ability, from A1 (beginner) up toward C2 (mastery).</div>
+      <div class="levels" id="levels"></div>
+      <div class="levelInfo" id="levelInfo"></div>
+      <div class="levelProg" id="levelProg"></div>
+      <button class="primary" id="startSession">Start session</button>
+    </div>
+  </div>
+
+  <!-- Session history: every past session and the sentences checked in it. -->
+  <div id="historySection" style="display:none">
+    <div id="historyBody"></div>
+  </div>
+
   <div id="shonSection" style="display:none">
     <div class="card">
       <h2>Coming Soon!</h2>
@@ -45,15 +67,17 @@
   </div>
 
   <div id="verbSection" style="display:none">
-  <div class="sub">Pick a topic, read the English sentence, then say or type its Hebrew. Checking only happens when you tap Check my sentence.</div>
+  <div class="sub">Read the English sentence, then say or type its Hebrew. Checking only happens when you tap Check my sentence.</div>
 
   <!-- Verb lists tab hidden for now: verbs stay in the background and learners collect new ones as flashcards. -->
   <div class="tabs" hidden>
     <button id="tabPractice" class="active">Practice</button>
     <button id="tabList">Verb lists</button>
   </div>
-  <div class="topicPick"><label class="pickLabel" for="topicSel">Topic</label><div class="selWrap"><select id="topicSel" aria-label="Topic"></select></div></div>
-  <div class="levels" id="levels"></div>
+  <div class="sessBar">
+    <span class="sessTitle" id="sessTitle"></span>
+    <button class="chip" id="sessEnd" type="button">End session</button>
+  </div>
   <!-- "You speak as" picker hidden for now; sentences use masculine first-person forms. -->
   <div class="label" style="margin-bottom:6px" hidden>You speak as</div>
   <div class="levels" id="genderSel" hidden></div>
@@ -75,8 +99,17 @@
 
     <div class="ctx" id="ctx"></div>
     <div class="engWrap">
+      <!-- 👍 / 👎 sentence rating: only on a computer running the app locally (ratings.js) -->
+      <div class="rateBox" id="rateBox" hidden>
+        <button type="button" id="rateGood" aria-label="Good sentence">👍</button>
+        <button type="button" id="rateBad" aria-label="Bad sentence">👎</button>
+      </div>
       <div class="english" id="english">Creating a sentence…</div>
       <button class="regen" id="regen" type="button" title="New sentence, same verb" aria-label="New sentence with the same verb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg></button>
+    </div>
+    <div class="rateNote" id="rateNote" hidden>
+      <input id="rateText" placeholder="What's wrong with this sentence? (optional)" autocomplete="off">
+      <button type="button" class="primary" id="rateSave">Save 👎</button>
     </div>
     <div class="wordHint" id="wordHint" hidden>Tap a word to see it in Hebrew</div>
     <div class="wordPop" id="wordPop" hidden></div>
@@ -174,11 +207,11 @@
     await Promise.all(Object.entries(bankIndex).map(([topic, file]) =>
       get('data/bank/' + file).then(list => { bank[topic] = list; }).catch(() => {})));
     /* Conjugation tables and roots (made by tools/make-conjugations.js). Missing files just mean "none yet". */
-    const [conjugations, binyanModels, roots] = await Promise.all([
+    const [conjugations, binyanModels, roots, words] = await Promise.all([
       get('data/conjugations.json').catch(() => ({})), get('data/binyan-models.json').catch(() => ({})),
-      get('data/roots.json').catch(() => ({}))
+      get('data/roots.json').catch(() => ({})), get('data/words.json').catch(() => [])
     ]);
-    window.APP_DATA = {verbs, topics, constitution: constitution.trim(), bank, conjugations, binyanModels, roots};
+    window.APP_DATA = {verbs, topics, constitution: constitution.trim(), bank, conjugations, binyanModels, roots, words};
     const loadScript = src => new Promise((ok, fail) => {
       const s = document.createElement('script');
       s.src = src; s.onload = ok; s.onerror = fail;
@@ -191,9 +224,9 @@
     /* The app's code, one file per job. Order matters: each file can use what the
        files above it define, and main.js (last) wires up the buttons and starts the app. */
     const APP_FILES = [
-      'helpers.js', 'state.js', 'verbs-and-topics.js', 'speech-input.js', 'sentences.js',
-      'word-help.js', 'grading.js', 'screens.js', 'vocab.js', 'flashcards.js',
-      'vocab-mic.js', 'keyboard.js', 'conjugations.js', 'binyanim.js', 'main.js'
+      'helpers.js', 'state.js', 'verbs-and-topics.js', 'words.js', 'storage.js', 'progress.js', 'speech-input.js', 'sentences.js',
+      'word-help.js', 'grading.js', 'history.js', 'screens.js', 'vocab.js', 'flashcards.js',
+      'vocab-mic.js', 'keyboard.js', 'conjugations.js', 'binyanim.js', 'ratings.js', 'main.js'
     ];
     try {
       for (const f of APP_FILES) await loadScript('js/' + f);
