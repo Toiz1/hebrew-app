@@ -175,18 +175,18 @@ function compareBox(answer, form, isRight){
   if (!isRight) box.appendChild(el('div', 'drillCmpKey', 'Red: letters that should not be there · Green: letters you missed'));
   return box;
 }
-/* "+ Add to My vocab" for a verb you don't know yet. It goes into your word list and
+/* "+ Add to My words" for a verb you don't know yet. It goes into your word list and
    flashcards (vocab.js), like words added from sentence practice. */
 function vocabButton(v){
   const he = voweled(v.inf);
-  const btn = el('button', 'drillVocab', '+ Add to My vocab');
-  const added = () => { btn.textContent = '✓ In My vocab'; btn.classList.add('added'); btn.onclick = null; };
+  const btn = el('button', 'drillVocab', '+ Add to My words');
+  const added = () => { btn.textContent = '✓ In My words'; btn.classList.add('added'); btn.onclick = null; };
   btn.onclick = async () => {
     btn.disabled = true;
     const b = binyanById(v.binyan);
     const ok = await saveVocab({kind: 'vocab', he, en: v.en, type: 'verb', note: 'From Binyanim' + (b ? ': ' + b.en : ''), createdAt: Date.now()});
     btn.disabled = false;
-    if (ok === true || ok === 'Already in My vocab') added();
+    if (ok === true || ok === 'Already in My words') added();
     else btn.textContent = ok;
   };
   if (inVocab(he)) added();

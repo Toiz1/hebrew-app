@@ -1,0 +1,106 @@
+id,Hebrew,Vowels,English,Type,Level,Topics
+n515,ממשלה,מֶמְשָׁלָה,government,noun,4,news & society
+n516,בחירות,בְּחִירוֹת,elections,noun,4,news & society
+n517,מפלגה,מִפְלָגָה,(political) party,noun,4,news & society
+n518,כנסת,כְּנֶסֶת,Knesset (parliament),noun,4,news & society
+n519,שר,שַׂר,minister,noun,4,news & society
+n520,חוק,חוֹק,law,noun,4,news & society
+n521,תקציב,תַּקְצִיב,budget,noun,4,"news & society, money & bank"
+n522,הפגנה,הַפְגָּנָה,demonstration,noun,4,news & society
+n523,שביתה,שְׁבִיתָה,strike,noun,4,"news & society, work"
+n524,מחאה,מְחָאָה,protest,noun,4,news & society
+n525,יוקר המחיה,יֹקֶר הַמִּחְיָה,cost of living,noun,4,"news & society, money & bank"
+n526,משכנתא,מַשְׁכַּנְתָּא,mortgage,noun,4,"money & bank, renting & moving"
+n527,אחריות,אַחְרָיוּת,responsibility,noun,4,"conversation, work"
+n528,השפעה,הַשְׁפָּעָה,influence,noun,4,"conversation, news & society"
+n529,הזדמנות,הִזְדַּמְנוּת,opportunity,noun,4,"conversation, work"
+n530,ביקורת,בִּקֹּרֶת,criticism,noun,4,"conversation, news & society"
+n531,פתרון,פִּתָּרוֹן,solution,noun,4,"conversation, work"
+n532,זכות,זְכוּת,right (entitlement),noun,4,news & society
+n533,אזרח,אֶזְרָח,citizen,noun,4,"news & society, offices & paperwork"
+n534,תוצאה,תּוֹצָאָה,result,noun,4,conversation
+n535,הסבר,הֶסְבֵּר,explanation,noun,4,"conversation, studies"
+n536,נושא,נוֹשֵׂא,topic / subject,noun,4,conversation
+n537,עובדה,עֻבְדָּה,fact,noun,4,conversation
+n538,יתרון,יִתְרוֹן,advantage,noun,4,"conversation, work"
+n539,חיסרון,חִסָּרוֹן,disadvantage,noun,4,"conversation, work"
+n540,עדיפות,עֲדִיפוּת,priority,noun,4,"conversation, work"
+n541,כתבה,כַּתָּבָה,(news) article / report,noun,4,news & society
+a202,הוגן,הוֹגֵן,fair,adjective,4,conversation
+a203,מוצדק,מֻצְדָּק,justified,adjective,4,conversation
+a204,סביר,סָבִיר,reasonable / likely,adjective,4,conversation
+a205,פוליטי,פּוֹלִיטִי,political,adjective,4,news & society
+a206,כלכלי,כַּלְכָּלִי,economic,adjective,4,"news & society, money & bank"
+a207,חברתי,חֶבְרָתִי,social,adjective,4,"news & society, relationships & friends"
+a208,מוגזם,מֻגְזָם,exaggerated / over the top,adjective,4,conversation
+d203,בקיצור,בְּקִצּוּר,in short,adverb,4,conversation
+d204,למעשה,לְמַעֲשֶׂה,in fact / in practice,adverb,4,conversation
+p041,בסופו של דבר,בְּסוֹפוֹ שֶׁל דָּבָר,in the end,phrase,4,conversation
+p042,באופן כללי,בְּאֹפֶן כְּלָלִי,in general,phrase,4,conversation
+p043,זה תלוי,זֶה תָּלוּי,it depends,phrase,4,conversation
+p044,מה שבטוח,מַה שֶּׁבָּטוּחַ,one thing's for sure,phrase,4,conversation
+p045,מבחינתי,מִבְּחִינָתִי,as far as I'm concerned,phrase,4,conversation
+p046,בנוגע ל,בְּנוֹגֵעַ לְ,regarding / concerning,phrase,4,"conversation, offices & paperwork"
+p047,תכל'ס,תַּכְלֶ'ס,bottom line / in practice (slang),phrase,4,conversation
+p048,בקטנה,בִּקְטַנָּה,no big deal (slang),phrase,4,conversation
+n542,מדיניות,מְדִינִיּוּת,policy,noun,5,news & society
+n543,שחיתות,שְׁחִיתוּת,corruption,noun,5,news & society
+n544,פשרה,פְּשָׁרָה,compromise,noun,5,"news & society, conversation"
+n545,הסכם,הֶסְכֵּם,agreement,noun,5,"news & society, work"
+n546,דעת קהל,דַּעַת קָהָל,public opinion,noun,5,news & society
+n547,"בג""ץ","בָּגָ""ץ",High Court of Justice,noun,5,news & society
+n548,מגמה,מְגַמָּה,trend,noun,5,"news & society, work"
+n549,תופעה,תּוֹפָעָה,phenomenon,noun,5,news & society
+n550,השלכה,הַשְׁלָכָה,consequence / implication,noun,5,"news & society, conversation"
+n551,אתגר,אֶתְגָּר,challenge,noun,5,"conversation, work"
+n552,פער,פַּעַר,gap,noun,5,news & society
+n553,שיח,שִׂיחַ,(public) discourse,noun,5,news & society
+n554,טענה,טַעֲנָה,claim / argument,noun,5,"conversation, news & society"
+n555,ראיה,רְאָיָה,evidence / proof,noun,5,"conversation, news & society"
+n556,נימוק,נִמּוּק,reason / justification,noun,5,conversation
+n557,גישה,גִּישָׁה,approach / attitude,noun,5,"conversation, work"
+n558,השקפה,הַשְׁקָפָה,outlook / worldview,noun,5,"conversation, news & society"
+n559,ערך,עֵרֶךְ,value,noun,5,"conversation, news & society"
+n560,זהות,זֶהוּת,identity,noun,5,news & society
+n561,אמון,אֵמוּן,trust,noun,5,"conversation, news & society"
+n562,חשש,חֲשָׁשׁ,concern / worry,noun,5,"conversation, feelings"
+n563,סתירה,סְתִירָה,contradiction,noun,5,conversation
+n564,עמדה,עֶמְדָּה,position / stance,noun,5,"conversation, news & society"
+n565,דמוקרטיה,דֵּמוֹקְרַטְיָה,democracy,noun,5,news & society
+n566,קואליציה,קוֹאָלִיצְיָה,coalition,noun,5,news & society
+n567,אופוזיציה,אוֹפּוֹזִיצְיָה,opposition,noun,5,news & society
+n568,רפורמה,רֵפוֹרְמָה,reform,noun,5,news & society
+n569,יציבות,יַצִּיבוּת,stability,noun,5,news & society
+n570,אחדות,אַחְדוּת,unity,noun,5,news & society
+n571,קיטוב,קִטּוּב,polarization,noun,5,news & society
+a209,קיצוני,קִיצוֹנִי,extreme,adjective,5,news & society
+a210,מתון,מָתוּן,moderate,adjective,5,news & society
+a211,שנוי במחלוקת,שָׁנוּי בְּמַחְלֹקֶת,controversial,adjective,5,news & society
+a212,עקבי,עִקְבִי,consistent,adjective,5,conversation
+a213,מכריע,מַכְרִיעַ,decisive,adjective,5,news & society
+a214,צבוע,צָבוּעַ,hypocritical,adjective,5,conversation
+a215,מעורפל,מְעֻרְפָּל,vague,adjective,5,conversation
+a216,משכנע,מְשַׁכְנֵעַ,convincing,adjective,5,conversation
+d205,אמנם,אָמְנָם,admittedly,adverb,5,conversation
+d206,לכאורה,לִכְאוֹרָה,supposedly / allegedly,adverb,5,news & society
+d207,בדיעבד,בְּדִיעֲבַד,in hindsight,adverb,5,conversation
+p049,יתרה מזאת,יְתֵרָה מִזֹּאת,moreover,phrase,5,conversation
+p050,לטענתו,לְטַעֲנָתוֹ,according to him / he claims,phrase,5,"news & society, conversation"
+p051,בהתחשב ב,בְּהִתְחַשֵּׁב בְּ,considering,phrase,5,conversation
+p052,אי לכך,אִי לְכָךְ,therefore (formal),phrase,5,"conversation, offices & paperwork"
+p053,על אף,עַל אַף,despite,phrase,5,conversation
+p054,במידה ש,בְּמִדָּה שֶׁ,if / to the extent that,phrase,5,"conversation, offices & paperwork"
+p055,ככל הנראה,כְּכָל הַנִּרְאֶה,most likely / apparently,phrase,5,"conversation, news & society"
+p056,מן הסתם,מִן הַסְּתָם,presumably,phrase,5,conversation
+p057,על הפנים,עַל הַפָּנִים,awful (slang),phrase,5,"conversation, feelings"
+p058,לשבור את הראש,לִשְׁבֹּר אֶת הָרֹאשׁ,to rack your brain,phrase,5,conversation
+p059,על קצה המזלג,עַל קְצֵה הַמַּזְלֵג,in a nutshell,phrase,5,conversation
+p060,בין הפטיש לסדן,בֵּין הַפַּטִּישׁ לַסַּדָּן,between a rock and a hard place,phrase,5,"conversation, feelings"
+p061,לצאת ידי חובה,לָצֵאת יְדֵי חוֹבָה,to do the bare minimum,phrase,5,"conversation, work"
+p062,להוריד את הכובע,לְהוֹרִיד אֶת הַכּוֹבַע,to take your hat off (to someone),phrase,5,conversation
+p063,לגלגל עיניים,לְגַלְגֵּל עֵינַיִם,to roll your eyes,phrase,5,"conversation, feelings"
+p064,לקחת ללב,לָקַחַת לַלֵּב,to take to heart,phrase,5,"conversation, feelings"
+p065,לשים פס,לָשִׂים פַּס,to not care about / blow off (slang),phrase,5,conversation
+p066,דוגרי,דּוּגְרִי,straight talk / blunt,phrase,5,conversation
+p067,אין מה לעשות,אֵין מָה לַעֲשׂוֹת,nothing can be done,phrase,5,conversation
+p068,זה לא סוף העולם,זֶה לֹא סוֹף הָעוֹלָם,it's not the end of the world,phrase,5,"conversation, feelings"

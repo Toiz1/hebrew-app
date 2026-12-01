@@ -35,6 +35,8 @@ function onProgress(list){
   const r = list.find(x => x.key === 'words');
   wordProg = Object.assign({}, (r && r.words) || {});
   if (typeof renderLevels === 'function' && $('levels')) renderLevels();
+  if (typeof renderVocab === 'function') renderVocab(); /* My words includes every word you've practiced */
+  if (typeof renderHome === 'function') renderHome();
 }
 function saveProgress(){
   return storeSave('progress', {key: 'words', words: wordProg, updated: Date.now()}).catch(() => {});
@@ -105,22 +107,30 @@ function verbWordsFor(topic, lvl){
   });
   return own.concat(fits);
 }
-/* One word from the pool: 60% due, 20% new, 20% known (falls back to whatever exists). */
-function drawWord(pool){
+/* One word from the pool (falls back to whatever exists):
+     55% due for review (the most overdue few),
+     25% new from YOUR level (or the highest level below it that still has new words),
+     10% check-up: a word from a lower level you haven't met yet, to catch gaps,
+     10% a word you already know.
+   Picking a level means you know the levels below, so lower words are check-ups, not new words.
+   (App 3 took new words from the lowest level first, so level 5 kept serving level 1 words.) */
+function drawWord(pool, lvl){
   if (!pool.length) return null;
-  const due = pool.filter(w => isDue(w.id)).sort((a, b) => progOf(a.id).due - progOf(b.id).due);
-  const fresh = pool.filter(w => !isSeen(w.id)).sort((a, b) => a.level - b.level);
+  const due = pool.filter(w => isDue(w.id)).sort((a, b) => progOf(a.id).due - progOf(b.id).due).slice(0, 5);
+  const unseen = pool.filter(w => !isSeen(w.id));
+  const topLevel = unseen.reduce((m, w) => Math.max(m, w.level), 0);
+  const fresh = unseen.filter(w => w.level === Math.min(lvl, topLevel));
+  const checkup = unseen.filter(w => w.level < Math.min(lvl, topLevel));
   const known = pool.filter(w => isSeen(w.id) && !isDue(w.id));
   const r = Math.random();
-  const order = r < .6 ? [due, fresh, known] : r < .8 ? [fresh, due, known] : [known, due, fresh];
-  const list = order.find(l => l.length);
-  /* due: the most overdue few; new: any from the lowest level that still has new words; known: any */
-  const top = list === due ? list.slice(0, 5) : list === fresh ? list.filter(w => w.level === list[0].level) : list;
-  return rand(top);
+  const order = r < .55 ? [due, fresh, checkup, known] : r < .8 ? [fresh, due, checkup, known]
+    : r < .9 ? [checkup, fresh, due, known] : [known, due, fresh, checkup];
+  return rand(order.find(l => l.length));
 }
-/* The words for the next sentence: a verb (the target verb) and one more word that is not a verb
-   (a noun, adjective, adverb, phrase or small word). Each is the category's own word OWN_SHARE of
-   the time, otherwise any word up to this level.
+/* The words for the next sentence: a verb (the target verb) and more words that are not verbs
+   (nouns, adjectives, adverbs, phrases or small words): one more at grammar levels, two more at
+   word levels (LEVELS[].practice counts the verb too). Each is the category's own word OWN_SHARE
+   of the time, otherwise any word up to this level. "Mix" has no own words: every word is equal.
    avoid: word ids to skip if possible (the last sentence's words). */
 const OWN_SHARE = 2 / 3;
 function pickTargets(topic, lvl, avoid){
@@ -128,11 +138,19 @@ function pickTargets(topic, lvl, avoid){
   const ok = w => !(presentOnly && w.en === 'to be'); /* "to be" has no present tense in Hebrew */
   const fresh = list => { const a = list.filter(w => ok(w) && !(avoid || []).includes(w.id)); return a.length ? a : list.filter(ok); };
   const upTo = WORDS.filter(w => w.level <= lvl);
-  const pickPool = (own, all) => (own.length && Math.random() < OWN_SHARE ? own : all);
-  const verb = drawWord(fresh(pickPool(verbWordsFor(topic, lvl), upTo.filter(w => w.type === 'verb'))));
-  const other = drawWord(fresh(pickPool(wordsFor(topic, lvl).filter(w => w.type !== 'verb'), upTo.filter(w => w.type !== 'verb')))
-    .filter(w => !verb || w.id !== verb.id));
-  return {verb, other};
+  const mix = topic === 'mix';
+  const pickPool = (own, all) => (!mix && own.length && Math.random() < OWN_SHARE ? own : all);
+  const verb = drawWord(fresh(pickPool(mix ? [] : verbWordsFor(topic, lvl), upTo.filter(w => w.type === 'verb'))), lvl);
+  const others = [];
+  const n = Math.max(1, (LEVELS[lvl - 1].practice || 2) - 1);
+  for (let i = 0; i < n; i++) {
+    const taken = [verb, ...others].filter(Boolean).map(w => w.id);
+    const pool = fresh(pickPool(wordsFor(topic, lvl).filter(w => w.type !== 'verb'), upTo.filter(w => w.type !== 'verb')))
+      .filter(w => !taken.includes(w.id));
+    const w = drawWord(pool, lvl);
+    if (w) others.push(w);
+  }
+  return {verb, others, other: others[0] || null};
 }
 /* Up to n words the learner already knows (from any category), to build the rest of a sentence from.
    The category's own words come first. */
@@ -155,7 +173,7 @@ function applyWordResults(wordIds, results, hintIds){
     updateWord(id, res);
     out.push({id, result: res, strength: strength(id)});
   });
-  if (out.length) saveProgress();
+  if (out.length) { saveProgress(); if (typeof renderVocab === 'function') renderVocab(); }
   const after = unlockedLevel();
   if (after > before) showLevelUp(after);
   return out;
@@ -169,7 +187,7 @@ function renderLevelProgress(){
   box.textContent = '';
   const st = levelStats(level), L = LEVELS[level - 1];
   const head = el('div', 'lpHead');
-  head.appendChild(el('b', '', `Level ${level} · ${L.cefr}`));
+  head.appendChild(el('b', '', levelTitle(level)));
   head.appendChild(el('span', '', st.total ? `${st.known} of ${st.total} word${st.total === 1 ? '' : 's'} known` : 'No words in this level yet'));
   box.appendChild(head);
   const bar = el('div', 'lpBar');
@@ -188,7 +206,8 @@ function renderLevelProgress(){
   const types = el('div', 'lpTypes');
   WORD_TYPES.forEach(([t, name]) => { const x = st.byType[t]; if (x) types.appendChild(el('span', '', `${name} ${x.known}/${x.total}`)); });
   box.appendChild(types);
-  /* the chosen category's own words in this level */
+  /* the chosen category's own words in this level (Mix uses every word equally) */
+  if (topicId === 'mix') return;
   const own = levelStats(level, topicId);
   box.appendChild(el('div', 'lpOwn', own.total
     ? `${topic().name} words: ${own.known} of ${own.total} known · they come up most in ${topic().name} sessions`
@@ -198,9 +217,9 @@ function showLevelUp(n){
   const L = LEVELS[n - 1];
   const wrap = el('div', 'lvUp');
   const card = el('div', 'card lvUpCard');
-  card.appendChild(el('div', 'lvUpBig', `Level ${n} · ${L.cefr}`));
+  card.appendChild(el('div', 'lvUpBig', levelTitle(n)));
   card.appendChild(el('b', '', 'Unlocked!'));
-  card.appendChild(el('div', 'lvUpText', `You know ${Math.round(LEVEL_UP * 100)}% of the Level ${n - 1} words. Level ${n} is ${L.who.charAt(0).toLowerCase() + L.who.slice(1)}`));
+  card.appendChild(el('div', 'lvUpText', `You know ${Math.round(LEVEL_UP * 100)}% of the Level ${n - 1} words. ${L.who}`));
   card.appendChild(el('div', 'lvUpText', `The Level ${n - 1} words you're still learning will keep coming back in reviews.`));
   const ok = el('button', 'primary', 'Nice!');
   ok.onclick = () => wrap.remove();

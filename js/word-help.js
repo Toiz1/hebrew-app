@@ -1,6 +1,6 @@
 /* ============================================================
    word-help.js: tap a word in the English sentence to see its Hebrew,
-   hear it, and add it to My vocab. Words already in My vocab stay
+   hear it, and add it to My words. Words already in My words stay
    hidden (you should recall them) and offer "Review card" instead.
    ============================================================ */
 
@@ -69,8 +69,9 @@ function hideWord(){
   const pill = document.getElementById('reviewPill');
   if (pill && pill.parentNode) pill.parentNode.removeChild(pill);
 }
-const inVocab = he => vwords.some(v => plainHe(v.he) === plainHe(he));
-/* A word already in My vocab no longer shows its Hebrew: the learner should recall it. */
+/* In My words: one of your own words, or a master-list word you have practiced. */
+const inVocab = he => vwords.some(v => plainHe(v.he) === plainHe(he)) || (() => { const m = findWord(he); return !!(m && isSeen(m.id)); })();
+/* A word already in My words no longer shows its Hebrew: the learner should recall it. */
 function lockWord(btn){
   btn.onclick = () => {
     if (openTip === btn) { hideWord(); return; }
@@ -102,7 +103,7 @@ function toggleWord(w, btn, popId, buttonsOnly){
   const row = el('div', 'wpRow');
   const hear = el('button', '', 'Hear it');
   hear.onclick = () => speak(w.he);
-  const add = el('button', 'primary', '+ Add to My vocab');
+  const add = el('button', 'primary', '+ Add to My words');
   const markAdded = () => {
     add.textContent = '✓ Review this card'; add.className = 'added'; add.disabled = false;
     add.onclick = () => openCard(w.he);

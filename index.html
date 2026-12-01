@@ -1,5 +1,5 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Hebrew App 3</title>
+<title>Hebrew App 4</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="styles.css">
 <div class="wrap">
@@ -15,42 +15,52 @@
       <div class="sub">Speak real Hebrew for real life in Israel. Say it, get corrected, and keep the words you learn.</div>
     </div>
     <div class="homeCards">
-      <button class="homeCard primary" id="homePractice">
-        <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z"/></svg></span>
-        <b>Start practicing</b><span class="hcSub">Pick a category and level, say the sentence, get instant corrections</span>
+      <!-- Your place on the path: one tap continues at your level and focus. -->
+      <div class="continueCard" id="homeContinue">
+        <div class="ccTop">
+          <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z"/></svg></span>
+          <div class="ccText"><b id="hcLevel"></b><span id="hcFocus"></span></div>
+        </div>
+        <div class="ccBar"><div class="ccFill" id="hcFill"></div></div>
+        <div class="ccProg" id="hcProg"></div>
+        <div class="ccDaily" id="hcDaily"><span class="ccDots" id="hcDots"></span><span id="hcDailyText"></span></div>
+        <button class="primary" id="homePractice">Continue practicing</button>
+        <button class="linkBtn" id="homeSetup" type="button">Change level or focus</button>
+      </div>
+      <button class="homeCard" id="homeReview">
+        <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h12v12H4z M8 3h12v12"/></svg></span>
+        <span class="hrText"><b>Review words</b><span class="hcSub" id="homeReviewCount">Nothing due right now</span></span>
       </button>
-      <button class="homeCard" id="homeVocab">
-        <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z M5 17a3 3 0 0 1 3-3h11"/></svg></span>
-        <b>My vocab</b><span class="hcSub" id="homeVocabCount">0 words saved</span>
-      </button>
-      <button class="homeCard" id="homeBinyanim">
-        <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4z M13 4h7v7h-7z M4 13h7v7H4z M13 13h7v7h-7z"/></svg></span>
-        <b>Binyanim</b><span class="hcSub">The 7 verb patterns · practice every verb</span>
-      </button>
-      <div class="homeRow">
-        <button class="homeCard" id="homeHistory">
-          <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 7v5l3 2"/><path d="M3.5 12a8.5 8.5 0 1 0 2.5-6"/><path d="M3 4v4h4"/></svg></span>
-          <b>Session history</b><span class="hcSub" id="homeHistoryCount">No sessions yet</span>
+      <div class="homeRow three">
+        <button class="homeCard small" id="homeVocab">
+          <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z M5 17a3 3 0 0 1 3-3h11"/></svg></span>
+          <b>My words</b><span class="hcSub" id="homeVocabCount">0 words</span>
         </button>
-        <button class="homeCard" id="homeShon">
-          <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg></span>
-          <b>Tsav Rishon</b><span class="hcSub">Coming soon</span>
+        <button class="homeCard small" id="homeBinyanim">
+          <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4z M13 4h7v7h-7z M4 13h7v7H4z M13 13h7v7h-7z"/></svg></span>
+          <b>Binyanim</b><span class="hcSub">7 verb patterns</span>
+        </button>
+        <button class="homeCard small" id="homeHistory">
+          <span class="hcIcon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 7v5l3 2"/><path d="M3.5 12a8.5 8.5 0 1 0 2.5-6"/><path d="M3 4v4h4"/></svg></span>
+          <b>History</b><span class="hcSub" id="homeHistoryCount">No sessions yet</span>
         </button>
       </div>
+      <!-- Tsav Rishon is parked (see the App 4 brief); its screen is kept below, with no way in for now. -->
+      <button class="homeCard" id="homeShon" hidden>Tsav Rishon</button>
     </div>
   </div>
 
   <div id="binyanSection" style="display:none"></div>
 
-  <!-- "Start practicing" opens this: choose a category and a level, then start a session. -->
+  <!-- "Change level or focus" opens this: your place on the path, and an optional focus. -->
   <div id="setupSection" style="display:none">
     <div class="card setupCard">
-      <div class="topicPick"><label class="pickLabel" for="topicSel">Category</label><div class="selWrap"><select id="topicSel" aria-label="Category"></select></div><div class="topicBlurb" id="topicBlurb"></div></div>
-      <div class="pickLabel setupLabel">Level</div>
-      <div class="levelScale">Levels follow CEFR, the official international scale for language ability, from A1 (beginner) up toward C2 (mastery).</div>
-      <div class="levels" id="levels"></div>
+      <div class="pickLabel">Your level</div>
+      <div class="levelScale">One path: levels 1 to 3 build your grammar, levels 4 and 5 grow your words. Picking a level means you know the ones below; their words still come up now and then as check-ups.</div>
+      <div class="path" id="levels"></div>
       <div class="levelInfo" id="levelInfo"></div>
       <div class="levelProg" id="levelProg"></div>
+      <div class="topicPick"><label class="pickLabel setupLabel" for="topicSel">Focus</label><div class="selWrap"><select id="topicSel" aria-label="Focus"></select></div><div class="topicBlurb" id="topicBlurb"></div></div>
       <button class="primary" id="startSession">Start session</button>
     </div>
   </div>
@@ -95,6 +105,7 @@
     <div class="verbHe heb" id="verbHe"></div>
     <div class="verbEn" id="verbEn"></div>
     <div class="wordPop" id="verbPop" hidden></div>
+    <div class="wordChips" id="wordChips" hidden></div>
     <div class="who" id="who"></div>
 
     <div class="ctx" id="ctx"></div>
@@ -164,9 +175,9 @@
     </div>
 
     <div id="listView2">
-    <div class="sub">Your own word list. Add nouns, verbs, phrases, or anything you learn. It saves automatically.</div>
+    <div class="sub">Every word you practice joins this list by itself, and comes back for review when it's due. You can also add your own words.</div>
     <div class="card">
-      <div class="label">Add a word</div>
+      <div class="label">Add your own word</div>
       <div class="vin"><input class="v" id="vHe" dir="rtl" lang="he" placeholder="Hebrew" autocomplete="off"><button class="vmic" id="vHeMic">Speak</button></div>
       <button type="button" class="kbtoggle" id="vkbToggle"></button>
       <div class="hkb" id="vhkb" style="display:none"></div>
@@ -182,7 +193,7 @@
       <div id="vStatus" style="color:var(--muted);font-size:.84rem;margin-top:10px;line-height:1.4"></div>
     </div>
     <div class="card" style="margin-top:14px">
-      <div class="vfield" style="margin-top:0"><input class="v" id="vSearch" placeholder="Search your words" autocomplete="off"></div>
+      <div class="vfield" style="margin-top:0"><input class="v" id="vSearch" placeholder="Search My words" autocomplete="off"></div>
       <div class="chips" id="vChips" style="margin:12px 0 0"></div>
       <div class="vcount" id="vCount"></div>
       <div id="vList"></div>
