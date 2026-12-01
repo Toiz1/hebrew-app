@@ -49,6 +49,29 @@ function setFix(obj){
   if (!obj) { body.className = 'placeholder'; body.textContent = 'Your corrections will appear here after you check your sentence.'; return; }
   body.className = '';
   fixView(obj, current ? {inf: current.v.inf, p: current.p, t: current.t, note: current.note} : null, body);
+  if (current && current.english) body.appendChild(sayAgainBox());
+}
+/* "Say it again": right after the corrections, say the correct sentence yourself, from memory.
+   The corrections hide until you check again. This try is practice: it never changes the
+   sentence's score, its word strengths or whether it comes back in a review. */
+function sayAgainBox(){
+  const box = el('div', 'sayAgain');
+  box.appendChild(el('div', 'saText', 'Now say the corrected sentence yourself. Saying it right, right away, is what makes it stick.'));
+  const b = el('button', 'primary', 'Say it again');
+  b.type = 'button';
+  b.onclick = () => {
+    current.retryMode = true;
+    resetBox('');
+    const body = $('fixbody');
+    body.textContent = '';
+    body.className = 'placeholder';
+    body.textContent = 'Say the corrected sentence from memory, then tap Check my sentence.';
+    setStatus('');
+    $('practiceView').scrollIntoView({behavior: 'smooth', block: 'start'});
+    setTimeout(() => $('ans').focus({preventScroll: true}), 300);
+  };
+  box.appendChild(b);
+  return box;
 }
 
 /* Draws the corrections for one checked sentence into "body".
@@ -74,9 +97,14 @@ function fixView(obj, it, body){
   body.appendChild(el('div', 'sec', 'Corrected sentence'));
   body.appendChild(el('div', 'line', obj.corrected_vowels || obj.corrected || ''));
   body.appendChild(el('div', 'trans', obj.corrected_translation || ''));
+  const say = obj.corrected_vowels || obj.corrected || '';
+  const hearRow = el('div', 'row hearRow');
   const hear = el('button', '', 'Hear correction');
-  hear.onclick = () => speak(obj.corrected_vowels || obj.corrected || '');
-  body.appendChild(hear);
+  hear.onclick = () => speak(say);
+  const slow = el('button', '', 'Hear slowly');
+  slow.onclick = () => speak(say, SLOW_RATE);
+  hearRow.appendChild(hear); hearRow.appendChild(slow);
+  body.appendChild(hearRow);
 
   body.appendChild(el('div', 'sec', 'Word by word (arrow points to the correct word)'));
   const pairs = el('div', 'pairs');
@@ -149,6 +177,14 @@ function verbLesson(vl, it){
   });
   d.appendChild(tb);
   if (vl.note) d.appendChild(el('div', 'vlnote', vl.note));
+  /* the loop: a verb mistake leads straight to practicing its binyan, then back */
+  const bid = Object.keys(BINYANIM).find(k => BINYANIM[k][0] === bEn);
+  if (bid && binyanById(bid)) {
+    const go = el('button', 'ghost vlGo', `Practice ${bEn} →`);
+    go.type = 'button';
+    go.onclick = () => { binyanReturn = true; showMain('binyan'); showBinyanPage(bid); };
+    d.appendChild(go);
+  }
   return d;
 }
 
@@ -193,6 +229,7 @@ async function check(){
     setStatus('');
     setFix(obj);
     /* word strengths: only the first check of a sentence counts */
+    const firstCheck = !current.wordsDone && !current.retryMode;
     if (!current.wordsDone) {
       current.wordsDone = true;
       current.wordOutcome = applyWordResults(current.wordIds, obj.word_results, current.hintIds);
@@ -203,10 +240,13 @@ async function check(){
     $('next').disabled = false;
     const mc = Math.max(0, Math.round(Number(obj.mistake_count) || 0));
     const wc = Math.max(1, Math.round(Number(obj.word_count) || 1));
-    totalMistakes += mc; totalWords += wc; graded++;
+    if (!current.retryMode) { totalMistakes += mc; totalWords += wc; graded++; } /* "Say it again" tries are practice */
     const sc = session ? sessionScore(session) : null;
     $('avg').textContent = sc == null ? '' : `Session ${sc}/10`;
-    $('tally').textContent = `${graded} checked · ${totalMistakes} mistakes in ${totalWords} words`;
+    const before = dailyCount();
+    if (firstCheck) bumpDaily();
+    $('tally').textContent = `${graded} checked · ${totalMistakes} mistakes in ${totalWords} words · today ${Math.min(dailyCount(), DAILY_GOAL)} of ${DAILY_GOAL}`;
+    if (before < DAILY_GOAL && dailyCount() >= DAILY_GOAL) setStatus(`Daily goal reached: ${DAILY_GOAL} sentences today. Nice work!`);
   } catch (e) {
     setStatus(e && e.code === 'not_granted' ? 'Grading needs your permission. Allow it and try again.' : e && e.code === 'rate_limited' ? 'Claude is busy, or a usage limit may have been reached. Wait a bit and try again.' : 'Could not check that one. Try again.');
   } finally {
@@ -233,5 +273,7 @@ function wordOutcomeView(list){
   return box;
 }
 function showWordOutcome(list){
-  if (list && list.length) $('fixbody').appendChild(wordOutcomeView(list));
+  if (!list || !list.length) return;
+  const body = $('fixbody'), sa = body.querySelector('.sayAgain'); /* keep "Say it again" last */
+  body.insertBefore(wordOutcomeView(list), sa);
 }

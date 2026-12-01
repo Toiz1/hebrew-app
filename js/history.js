@@ -27,7 +27,8 @@ const SESS_MAX = 30; /* only the newest 30 sessions are kept */
 let session = null, reviewQueue = null, sessions = [], histView = null, histFilter = 'all', histReturn = 'home';
 
 /* ---------- scores ---------- */
-const lastTry = it => it.attempts[it.attempts.length - 1];
+/* The last real try. Tries after "Say it again" (retry) are practice and never change the score. */
+const lastTry = it => { const a = it.attempts.filter(x => !x.retry); return a.length ? a[a.length - 1] : it.attempts[it.attempts.length - 1]; };
 const tryScore = a => Math.max(1, 10 - (a.mistakes || 0));
 const itemScore = it => it.attempts.length ? tryScore(lastTry(it)) : null; /* null = skipped */
 const itemHints = it => it.attempts.length ? (lastTry(it).hints || []) : [];
@@ -78,6 +79,7 @@ function startSession(review){
   if (review) session.reviewOf = review.sid;
   reviewQueue = items ? items.slice() : null;
   session.reviewTotal = items ? items.length : 0;
+  if (!review) savePath(); /* remember this level and focus for the home screen's Continue card */
   count = 0; totalMistakes = 0; totalWords = 0; graded = 0;
   $('avg').textContent = ''; $('tally').textContent = '';
   $('regen').hidden = !!review; /* a review uses the saved sentences, so no "new sentence, same verb" */
@@ -88,8 +90,7 @@ function startSession(review){
 }
 function renderSessionBar(){
   if (!session) return;
-  const L = LEVELS[session.level - 1];
-  const name = `${topicName(session.topic)} · Level ${session.level} · ${L.cefr}`;
+  const name = `${topicName(session.topic)} · ${levelTitle(session.level)}`;
   if (session.reviewOf) {
     const done = session.reviewTotal - (reviewQueue ? reviewQueue.length : 0);
     $('sessTitle').textContent = `Review: ${name} · ${Math.min(done, session.reviewTotal)} of ${session.reviewTotal}`;
@@ -134,7 +135,7 @@ function recordCheck(answer, obj){
   const it = current.histItem || newItem();
   it.skipped = false;
   const mistakes = Math.max(0, Math.round(Number(obj.mistake_count) || 0));
-  it.attempts.push({answer, mistakes, words: Math.max(1, Math.round(Number(obj.word_count) || 1)),
+  it.attempts.push({answer, retry: !!current.retryMode, mistakes, words: Math.max(1, Math.round(Number(obj.word_count) || 1)),
     score: Math.max(1, 10 - mistakes), hints: (current.hints || []).slice(), fix: obj, at: Date.now(),
     wordOutcome: it.attempts.length ? null : (current.wordOutcome || null)});
   session.updated = Date.now();
@@ -158,6 +159,16 @@ function noteHint(label, he){
   const w = he && findWord(he);
   if (w) { const ids = current.hintIds || (current.hintIds = []); if (!ids.includes(w.id)) ids.push(w.id); }
 }
+
+/* ---------- daily goal ----------
+   How many sentences you checked today (the first check of each sentence), on this device.
+   Shown on the home screen's Continue card. */
+const DAILY_GOAL = 10, DAILY_KEY = 'hebrewDailyV1';
+const todayKey = () => { const d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); };
+function dailyCount(){
+  try { const r = JSON.parse(localStorage.getItem(DAILY_KEY) || 'null'); return r && r.day === todayKey() ? r.n || 0 : 0; } catch (_) { return 0; }
+}
+function bumpDaily(){ try { localStorage.setItem(DAILY_KEY, JSON.stringify({day: todayKey(), n: dailyCount() + 1})); } catch (_) {} }
 
 /* ---------- saving (through storage.js) ---------- */
 const sortSessions = () => sessions.sort((a, b) => b.started - a.started);
@@ -205,7 +216,7 @@ function refreshHistory(){
 }
 const fmtDate = t => new Date(t).toLocaleString(undefined, {weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit'});
 const topicName = id => { const t = topics.find(x => x.id === id); return t ? t.name : id; };
-const levelLabel = n => LEVELS[n - 1] ? `Level ${n} · ${LEVELS[n - 1].cefr}` : `Level ${n}`;
+const levelLabel = n => LEVELS[n - 1] ? levelTitle(n) : `Level ${n}`;
 const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
 function renderHistory(){
   const box = $('historyBody');
@@ -306,7 +317,9 @@ function historyItem(it, n){
     c.appendChild(el('div', 'label', 'Correct'));
     c.appendChild(el('div', 'line hiCorrect', right));
   }
-  if (it.attempts.length > 1) c.appendChild(el('div', 'trans', `Checked ${it.attempts.length} times; showing your last try.`));
+  const real = it.attempts.filter(x => !x.retry).length, again = it.attempts.filter(x => x.retry);
+  if (real > 1) c.appendChild(el('div', 'trans', `Checked ${real} times; showing your last try.`));
+  if (again.length) { const g = again[again.length - 1]; c.appendChild(el('div', 'trans', `Said it again from memory: ${fmtScore(tryScore(g))}`)); }
   const wo = it.attempts.length && it.attempts[0].wordOutcome;
   if (wo && wo.length) c.appendChild(wordOutcomeView(wo));
   if (a && a.fix) {

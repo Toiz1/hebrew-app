@@ -8,30 +8,40 @@
    Verbs: data/verbs.json, built from the master sheet "Hebrew verbs (500)". */
 const VERB_DATA = APP_DATA.verbs.map(v => ({inf: v.hebrew, en: v.english, binyan: v.binyan, tier: v.common, tags: v.tags, fits: v.fits}));
 const TOPIC_INFO = APP_DATA.topics;
-/* The 5 levels follow CEFR, the international scale for language fluency
-   (A1 beginner to C1 almost fluent).
-   Each level sets: which tenses come up, sentence length in English words,
-   which verbs are in the pool (own/core = highest "common" tier allowed;
-   3 = every verb), and the instruction Claude gets.
-   who: who the level is for and why (shown under the level buttons).
-   On screen a level is called by its number and CEFR code (Level 1 · A1); name is only used inside the prompt. */
+/* The 5 levels are one path (see the App 4 brief).
+   Levels 1-3 focus on GRAMMAR: building sentences, conjugating the target verb.
+   Levels 4-5 focus on WORDS: more vocabulary, explaining your thinking, nuance.
+   No level claims fluency; the CEFR code is only a rough guide.
+   Each level sets: its name on screen (title), its focus, which tenses come up,
+   sentence length in English words, which verbs are in the pool when there is
+   no word list (own/core = highest "common" tier allowed; 3 = every verb),
+   how many practice words each sentence has (practice), and the instruction Claude gets.
+   who: what the level is for (shown on the setup screen). */
 const LEVELS = [
-  {name: "Beginner", who: "For complete beginners: you know the alphabet and a handful of words, but can't build sentences yet. Sentences stay in the present tense with the most common verbs, so you lock in the basic Hebrew sentence pattern before anything else.", cefr: "A1", tenses: ["present"], words: [4, 7], own: 1, core: 1,
-   info: "Short, simple sentences. Present tense only, the most common verbs.",
+  {name: "Beginner", title: "First sentences", focus: "grammar", practice: 2, cefr: "A1", tenses: ["present"], words: [4, 7], own: 1, core: 1,
+   who: "Build your first real sentences. Present tense only, with the most common words, so the basic Hebrew sentence pattern becomes automatic.",
+   info: "Short, simple sentences. Present tense only.",
    rule: "a very short, basic English sentence of 4 to 7 words: one simple clause in the present tense with only the most common everyday words, the kind of line a learner says in their first weeks"},
-  {name: "Elementary", who: "For learners who can handle simple routine exchanges, like ordering food or asking a price. Sentences stay short but now use past and future too, because saying what you did and what you'll do is what daily life asks for next.", cefr: "A2", tenses: ["present", "past", "future"], words: [6, 9], own: 2, core: 1,
-   info: "Short everyday sentences in all three tenses, common verbs.",
+  {name: "Elementary", title: "Getting around", focus: "grammar", practice: 2, cefr: "A2", tenses: ["present", "past", "future"], words: [6, 9], own: 2, core: 1,
+   who: "Handle daily life: shops, buses, appointments, ordering. Past and future join in, because errands are about what you did and what you'll do.",
+   info: "Short everyday sentences in all three tenses.",
    rule: "a short, simple English sentence of 6 to 9 words with one clause and very common words; it may add a simple time word or join two ideas with \"and\" or \"but\""},
-  {name: "Intermediate", who: "For learners who get by in Israel but run out of words quickly. Sentences add a reason, a time or a condition (because, when, if): the step that turns survival Hebrew into real conversation.", cefr: "B1", tenses: ["present", "past", "future"], words: [9, 13], own: 2, core: 2,
-   info: "All three tenses. Adds a reason, a time or a condition.",
+  {name: "Intermediate", title: "Real conversations", focus: "grammar", practice: 2, cefr: "B1", tenses: ["present", "past", "future"], words: [9, 13], own: 2, core: 2,
+   who: "Turn survival Hebrew into conversation. Sentences add a reason, a time or a condition (because, when, if), and every binyan comes up.",
+   info: "Adds a reason, a time or a condition.",
    rule: "an everyday English sentence of 9 to 13 words that adds one extra detail, such as a reason, a time, or a condition (because, when, if)"},
-  {name: "Upper-intermediate", who: "For learners who already hold conversations and want to sound less basic. Longer sentences link ideas and give opinions and plans, so you practice the connecting words that make speech flow.", cefr: "B2", tenses: ["present", "past", "future"], words: [13, 18], own: 3, core: 2,
-   info: "Longer sentences with linked ideas, opinions and plans.",
-   rule: "a fuller English sentence of 13 to 18 words with a subordinate clause (that, which, so that, although, before, after) that expresses an opinion, a plan, a wish, or a cause, using wider everyday vocabulary"},
-  {name: "Advanced", who: "For near-fluent speakers. Complex sentences with richer words, idioms and a more formal tone, so you can handle work, offices and subtle conversations the way Israelis do.", cefr: "C1", tenses: ["present", "past", "future"], words: [16, 24], own: 3, core: 3,
-   info: "Almost fluent: complex, natural speech with richer, idiomatic words.",
-   rule: "a complex, natural English sentence of 16 to 24 words with one or two subordinate clauses, richer and more precise vocabulary, and, where it fits, a common Hebrew idiom, a hypothetical (would / would have), or a more formal register, the way a near-fluent speaker talks"}
+  {name: "Upper-intermediate", title: "Opinions & ideas", focus: "words", practice: 3, cefr: "B2", tenses: ["present", "past", "future"], words: [13, 18], own: 3, core: 2,
+   who: "Grammar is in place, so the focus moves to words. Explain what you think and why, follow the news, talk work and money. Each sentence brings three words to learn or recall.",
+   info: "Explain your thinking. Three words per sentence.",
+   rule: "a fuller English sentence of 13 to 18 words with a subordinate clause (that, which, so that, although, before, after) in which the speaker explains an opinion, a reason, a plan, or a cause, using wider everyday vocabulary"},
+  {name: "Advanced", title: "Nuance", focus: "words", practice: 3, cefr: "C1", tenses: ["present", "past", "future"], words: [16, 24], own: 3, core: 3,
+   who: "Say exactly what you mean. Weigh both sides, use formal connectors and everyday idioms, and talk about society the way Israelis do. Three words per sentence.",
+   info: "Precise, idiomatic, sometimes formal. Three words per sentence.",
+   rule: "a complex, natural English sentence of 16 to 24 words with one or two subordinate clauses and precise vocabulary, in which the speaker weighs, contrasts, or argues a point; where it fits, use a common Hebrew idiom, a hypothetical (would / would have), or a more formal register"}
 ];
+/* Grammar levels show the big target verb; word levels show the sentence's practice words. */
+const wordFocus = n => LEVELS[(n || level) - 1].focus === 'words';
+const levelTitle = n => `Level ${n} · ${LEVELS[n - 1].title}`;
 const levelNames = LEVELS.map(l => l.name);
 
 /* A topic's verbs = its own tagged verbs + the core verbs that fit it.
@@ -51,6 +61,7 @@ function buildTopic(t){
   return {id: t.id, name: t.name, setting: t.setting, levels};
 }
 const topics = TOPIC_INFO.map(buildTopic);
+if (!topics.some(t => t.id === topicId)) topicId = 'mix'; /* a saved focus that no longer exists */
 const VERB_BINYAN = Object.fromEntries(VERB_DATA.map(v => [v.inf, v.binyan]));
 
 /* ---------- binyan ---------- */
@@ -87,10 +98,11 @@ const pickTense = () => { const ok = levelTenses(); let t; do { const r = Math.r
 
 /* Topics grouped for the dropdown and the home screen. Every topic id appears once. */
 const TOPIC_GROUPS = [
+  ["Recommended", ["mix"]],
   ["Start here", ["core"]],
   ["Out and about", ["eating out", "shopping", "getting around", "travel", "leisure & sports"]],
   ["Admin, money & work", ["offices & paperwork", "money & bank", "renting & moving", "work", "studies", "phone & tech"]],
   ["Daily life", ["home", "cooking", "personal care", "health", "weather"]],
-  ["People & feelings", ["conversation", "relationships & friends", "family & kids", "feelings", "jewish life"]],
+  ["People & ideas", ["conversation", "news & society", "relationships & friends", "family & kids", "feelings", "jewish life"]],
   ["Other", ["army", "emergencies & safety"]]
 ];

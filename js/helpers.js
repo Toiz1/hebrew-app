@@ -34,13 +34,15 @@ function parseJSON(text){
 }
 
 /* ---------- reading Hebrew out loud ---------- */
-function speak(text){
+/* rate: speed, 1 = normal. 0.85 is the usual; "Hear slowly" uses SLOW_RATE. */
+const SLOW_RATE = 0.55;
+function speak(text, rate){
   if (!text) return;
   if (!('speechSynthesis' in window)) { notify('Playing audio is not supported in this app. Open the page in your phone browser to hear it.'); return; }
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
   u.lang = 'he-IL';
-  u.rate = 0.85;
+  u.rate = rate || 0.85;
   u.onerror = () => notify('The voice could not play here. Open the page in your phone browser to hear it.');
   speechSynthesis.speak(u);
 }

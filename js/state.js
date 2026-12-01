@@ -8,7 +8,16 @@
    view: "practice" or "list" (the Verb lists tab, hidden for now).
    hasItem: is a sentence on screen? reqId: goes up with every new sentence,
    so answers that arrive late for an older sentence are ignored. */
-let topicId = "core", level = 1, view = "practice", hasItem = false, reqId = 0;
+let topicId = "mix", level = 1, view = "practice", hasItem = false, reqId = 0;
+/* Your place on the path (level) and your focus (topic) are remembered on this device,
+   so the home screen's Continue card can start straight away. */
+const PATH_KEY = 'hebrewPathV1';
+try {
+  const saved = JSON.parse(localStorage.getItem(PATH_KEY) || 'null');
+  if (saved && saved.level >= 1 && saved.level <= 5) level = saved.level;
+  if (saved && typeof saved.topic === 'string') topicId = saved.topic;
+} catch (_) {}
+function savePath(){ try { localStorage.setItem(PATH_KEY, JSON.stringify({level, topic: topicId})); } catch (_) {} }
 const topic = () => topics.find(t => t.id === topicId);
 const verbsNow = () => topic().levels[level - 1];
 

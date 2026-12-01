@@ -1,18 +1,42 @@
 /* ============================================================
-   flashcards.js: reviewing My vocab words with spaced repetition.
+   flashcards.js: My words, and reviewing them with spaced repetition.
+
+   My words is ONE list (App 4). It holds:
+     - every word from the master list you have practiced (progress.js keeps its strength), and
+     - words you added yourself that are not in the master list (vocab.js saves them).
+   Both use the same strength scale (STRENGTHS: New, Learning, Getting there, Known)
+   and the same timing (SRS_DAYS), and both come up in the same review.
    ============================================================ */
 
-/* ---------- flashcards with spaced repetition ----------
-   Each word keeps srs = {box, due, seen}. Box 0 = don't know yet, 1-2 = getting there, 3+ = mastered.
-   Know it: one box up, next review further away. Kind of: box 1 at least, again tomorrow.
-   Don't know: back to box 0, seen again this session. */
-const SRS_NAMES = ["Don't know", 'Getting there', 'Mastered'];
+/* ---------- spaced repetition ----------
+   Each word keeps {box, due, seen}. Knew it: one box up, next review further away.
+   Kind of: back to Learning, again tomorrow. Didn't know: back to the start, seen again this session. */
 const SRS_DAYS = [0, 1, 3, 7, 16, 35];
 const DAY = 86400000;
 const srsOf = w => Object.assign({box: 0, due: 0, seen: 0}, w.srs || {});
-const srsLevel = w => { const b = srsOf(w).box; return b >= 3 ? 2 : b >= 1 ? 1 : 0; };
+/* 0 New, 1 Learning, 2 Getting there, 3 Known (the same as strength() in progress.js) */
+const strengthOf = s => !s.seen ? 0 : s.box >= 4 ? 3 : s.box >= 2 ? 2 : 1;
 let fcReturn = false, fcQueue = null, fcIdx = 0, fcShown = false, fcDone = 0, srsPick = null, vview = 'list';
-const dueWords = () => vwords.filter(w => srsOf(w).due <= Date.now()).sort((a, b) => srsOf(a).due - srsOf(b).due || srsOf(a).box - srsOf(b).box);
+
+/* Every word in My words, in one shape:
+   {key, he, en, type, note, custom (your own word) or wid (a master-list id), s: {box, due, seen}} */
+function myWordItems(){
+  const out = vwords.map(w => ({key: 'c:' + w.id, he: w.he, en: w.en, type: w.type, note: w.note, custom: w, s: srsOf(w)}));
+  Object.keys(wordProg).forEach(id => {
+    const w = wordById(id);
+    if (!w || !isSeen(id)) return;
+    out.push({key: 'm:' + id, he: w.vowels || w.he, en: w.en, type: w.type, note: '', wid: id, s: Object.assign({box: 0, due: 0, seen: 0}, progOf(id))});
+  });
+  return out;
+}
+const itemStrength = it => strengthOf(it.s);
+const dueItems = () => myWordItems().filter(it => it.s.due <= Date.now()).sort((a, b) => a.s.due - b.s.due || a.s.box - b.s.box);
+async function rateItem(it, r){
+  if (it.custom) { await rateWord(it.custom, r); it.s = srsOf(it.custom); return; }
+  updateWord(it.wid, r === 2 ? 'right' : r === 1 ? 'hint' : 'wrong');
+  it.s = Object.assign({}, progOf(it.wid));
+  try { await saveProgress(); } catch (_) {}
+}
 
 async function rateWord(w, r){
   const s = srsOf(w);
@@ -31,37 +55,40 @@ function backToSentence(big){
   b.onclick = () => { fcReturn = false; fcQueue = null; showMain('verbs'); };
   return b;
 }
+/* Opens one word as a card (from "Review card" on a practice sentence). */
+const sameWord = (it, he) => plainHe(it.he) === plainHe(he) || (it.wid && findWord(he) && findWord(he).id === it.wid);
 function openCard(he){
-  const w = vwords.find(v => plainHe(v.he) === plainHe(he));
-  if (!w) return;
+  const it = myWordItems().find(x => sameWord(x, he));
+  if (!it) return;
   hideWord();
   showMain('vocab');
-  fcQueue = [w]; fcIdx = 0; fcShown = false; fcDone = 0; fcReturn = true;
+  fcQueue = [it]; fcIdx = 0; fcShown = false; fcDone = 0; fcReturn = true;
   showVocabView('cards');
 }
 function startReview(all){
   fcReturn = false;
-  const list = all ? vwords.slice().sort(() => Math.random() - .5) : dueWords();
+  const list = all ? myWordItems().sort(() => Math.random() - .5) : dueItems();
   fcQueue = list.slice(0, 20); fcIdx = 0; fcShown = false; fcDone = 0;
   renderCards();
 }
 function renderCards(){
   if (vview !== 'cards') return;
-  /* the three lists */
+  const items = myWordItems();
+  /* the four strengths: tap one to list its words */
   const stats = $('srsStats');
   stats.textContent = '';
-  [0, 1, 2].forEach(n => {
+  STRENGTHS.forEach((name, n) => {
     const b = el('button', 'srsStat s' + n + (srsPick === n ? ' sel' : ''));
-    b.appendChild(el('b', '', String(vwords.filter(w => srsLevel(w) === n).length)));
-    b.appendChild(el('span', '', SRS_NAMES[n]));
+    b.appendChild(el('b', '', String(items.filter(it => itemStrength(it) === n).length)));
+    b.appendChild(el('span', '', name));
     b.onclick = () => { srsPick = srsPick === n ? null : n; renderCards(); };
     stats.appendChild(b);
   });
   const sl = $('srsList');
   sl.textContent = '';
   if (srsPick !== null) {
-    const words = vwords.filter(w => srsLevel(w) === srsPick);
-    sl.appendChild(el('div', 'srsListTitle', SRS_NAMES[srsPick] + ' · ' + words.length));
+    const words = items.filter(it => itemStrength(it) === srsPick);
+    sl.appendChild(el('div', 'srsListTitle', STRENGTHS[srsPick] + ' · ' + words.length));
     const card = el('div', 'card');
     if (!words.length) card.appendChild(el('div', 'vempty', 'No words here yet.'));
     words.forEach(w => {
@@ -77,9 +104,9 @@ function renderCards(){
   /* the card */
   const box = $('fcBox');
   box.textContent = '';
-  if (!vwords.length) { setFc('No words yet. Tap a word in a practice sentence and add it, or add one in Word list.'); return; }
+  if (!items.length) { setFc('No words yet. Practice a few sentences: every word you practice joins My words. You can also add your own in Word list.'); return; }
   if (!fcQueue || fcIdx >= fcQueue.length) {
-    const due = dueWords().length;
+    const due = dueItems().length;
     if (fcReturn && fcDone) {
       box.appendChild(el('div', 'fcEn', 'Nice work!'));
       const r = el('div', 'row'); r.appendChild(backToSentence(true)); box.appendChild(r);
@@ -98,7 +125,7 @@ function renderCards(){
   if (fcReturn) box.appendChild(backToSentence());
   const top = el('div', 'fcTop');
   top.appendChild(el('span', '', 'Card ' + (fcIdx + 1) + ' of ' + fcQueue.length));
-  top.appendChild(el('span', '', SRS_NAMES[srsLevel(w)]));
+  top.appendChild(el('span', '', STRENGTHS[itemStrength(w)]));
   box.appendChild(top);
   box.appendChild(el('div', 'fcEn', w.en || ''));
   box.appendChild(el('span', 'fcType', w.type || 'other'));
@@ -117,10 +144,11 @@ function renderCards(){
     const b = el('button', 'r' + r, label);
     b.onclick = async () => {
       rate.querySelectorAll && rate.querySelectorAll('button').forEach(x => x.disabled = true);
-      await rateWord(w, r);
+      await rateItem(w, r);
       if (r === 0 && fcQueue.indexOf(w, fcIdx + 1) < 0) fcQueue.push(w);
       fcIdx++; fcDone++; fcShown = false;
       renderCards();
+      renderVocabList();
     };
     rate.appendChild(b);
   });

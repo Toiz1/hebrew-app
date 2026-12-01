@@ -79,18 +79,21 @@ $('tabList').onclick = () => showView('list');
 
 /* ---------- home screen and Back button ---------- */
 $('backHome').onclick = goBack;
-$('homePractice').onclick = () => { renderTopics(); renderLevels(); showMain('setup'); };
+/* Continue: start right away at your saved level and focus. Change level or focus: the setup screen. */
+$('homePractice').onclick = () => startSession();
+$('homeSetup').onclick = () => { renderTopics(); renderLevels(); showMain('setup'); };
+$('homeReview').onclick = () => { showMain('vocab'); showVocabView('cards'); if (dueItems().length) startReview(false); };
 
 /* ---------- practice sessions ---------- */
 $('startSession').onclick = () => startSession();
 $('homeHistory').onclick = () => openHistory(null, 'home');
-$('topicSel').onchange = e => { topicId = e.target.value; renderSetupSummary(); renderLevels(); }; /* levels and progress are per category */
+$('topicSel').onchange = e => { topicId = e.target.value; renderSetupSummary(); renderLevels(); }; /* progress shows the focus's own words */
 $('sessEnd').onclick = endSession;
 $('homeVocab').onclick = () => showMain('vocab');
 $('homeShon').onclick = () => showMain('shon');
 $('homeBinyanim').onclick = () => { showMain('binyan'); showBinyanList(); };
 
-/* ---------- My vocab ---------- */
+/* ---------- My words ---------- */
 $('vTabCards').onclick = () => showVocabView('cards');
 $('vTabList').onclick = () => showVocabView('list');
 $('vHeMic').onclick = () => vMic('vHe');
@@ -155,4 +158,5 @@ document.addEventListener('pointerdown', e => {
   setupKeyboard('kbToggle', 'hkb', 'ans', hover);
   setupKeyboard('vkbToggle', 'vhkb', 'vHe', false);
   vocabReady = true; initVocab();
+  renderHome();
 })();

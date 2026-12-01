@@ -27,7 +27,8 @@ function itemPrompt(v, p, t, kind, prevProblems, ing){
 
 THIS REQUEST
 Learner's gender: ${gender === 'female' ? 'female' : 'male'} (the learner is the speaker of every "I" sentence).
-Target verb: ${v.inf} (English "${v.en}").${extra.length ? `
+Target verb: ${v.inf} (English "${v.en}").${extra.length && wordFocus() ? `
+At this level the practice words below matter as much as the verb: build the sentence so each one has a clear, natural job in it.` : ''}${extra.length ? `
 Also use ${extra.length === 1 ? 'this word' : 'these words'} naturally, in whatever form fits (any gender, number, tense or prefix): ${extra.map(w => `${w.vowels || w.he} ("${w.en}")`).join(', ')}.` : ''}${known.length ? `
 Where it sounds natural, build the rest of the sentence from words the learner already knows: ${known.map(w => w.he).join(', ')}. Every other word should be very common.` : ''}
 Setting: ${topic().setting}.
@@ -74,7 +75,7 @@ function pickIngredients(keepVerb){
   const beOk = levelTenses().some(t => t !== 'present');
   const usable = a => beOk ? a : a.filter(v => v.en !== 'to be');
   if (keepVerb && !usable([keepVerb]).length) keepVerb = null;
-  const tg = WORDS.length ? pickTargets(topicId, level, lastWords) : {verb: null, other: null};
+  const tg = WORDS.length ? pickTargets(topicId, level, lastWords) : {verb: null, others: []};
   let v = keepVerb;
   if (!v && tg.verb) v = VERB_DATA.find(x => x.inf === tg.verb.he) || {inf: tg.verb.he, en: tg.verb.en, binyan: '', tier: 3, tags: tg.verb.topics, fits: '*'};
   if (!v) { /* no word list: the topic's verbs, 65% its own and 35% core verbs that fit it */
@@ -82,7 +83,7 @@ function pickIngredients(keepVerb){
     v = rand(own.length && core.length ? (Math.random() < 0.65 ? own : core) : usable(pool));
   }
   const vw = findWord(v.inf);
-  const extra = tg.other && (!vw || tg.other.id !== vw.id) ? [tg.other] : [];
+  const extra = (tg.others || []).filter(w => !vw || w.id !== vw.id);
   let p, t, key, tries = 0;
   do {
     tries++;
@@ -95,11 +96,47 @@ function pickIngredients(keepVerb){
 }
 function showIngredients(c){
   hideWord();
+  const ids = (c.wordIds || []).filter(id => wordById(id));
+  const words = wordFocus() && ids.length > 0;
+  /* Grammar levels (1-3): the big target verb with its binyan. */
+  $('verbHe').hidden = words; $('verbEn').hidden = words;
   $('verbHe').textContent = voweled(c.v.inf);
   $('verbHe').onclick = () => toggleWord({he: voweled(c.v.inf), en: c.v.en, type: 'verb'}, $('verbHe'), 'verbPop', true);
   $('verbEn').textContent = c.v.en;
   $('verbEn').appendChild(binyanTag(c.v.inf));
+  /* Word levels (4-5): the sentence's practice words. */
+  showWordChips(words ? ids : []);
   $('who').textContent = `${personLabel(c.p)} · ${c.t} tense` + (c.kind === 'question' ? ' · question' : '');
+}
+/* "Words in this sentence": a new word shows its Hebrew (you're learning it);
+   a word you've met shows only its English: recall it, or tap to peek (counts as a hint). */
+function showWordChips(ids){
+  const box = $('wordChips');
+  box.textContent = '';
+  box.hidden = !ids.length;
+  if (!ids.length) return;
+  box.appendChild(el('div', 'wcLabel', 'Words in this sentence'));
+  const row = el('div', 'wcRow');
+  ids.forEach(id => {
+    const w = wordById(id);
+    const chip = el('button', 'wcChip');
+    chip.type = 'button';
+    const isNew = !isSeen(id);
+    if (isNew) chip.appendChild(el('span', 'wcNew', 'New'));
+    chip.appendChild(el('span', 'wcEn', w.en));
+    const he = el('span', 'wcHe heb', w.vowels || w.he);
+    he.hidden = !isNew;
+    chip.appendChild(he);
+    const peek = el('span', 'wcPeek', 'tap to peek');
+    peek.hidden = isNew;
+    chip.appendChild(peek);
+    chip.onclick = () => {
+      if (he.hidden) { he.hidden = false; peek.hidden = true; noteHint(`peeked at "${w.en}"`, w.he); }
+      speak(w.vowels || w.he);
+    };
+    row.appendChild(chip);
+  });
+  box.appendChild(row);
 }
 /* ---------- ready-made sentence bank: instant, and uses no Claude allowance ----------
    Written and checked ahead of time against the constitution (male speaker).
